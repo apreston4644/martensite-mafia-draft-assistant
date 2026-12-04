@@ -1,5 +1,5 @@
 # MartensiteMafia Sleeper league snapshot
-**Captured (UTC):** 2026-12-04T09:12:22+00:00
+**Captured (UTC):** 2026-12-04T11:40:11+00:00
 **NFL week:** 13 | **League:** Salary Cap League  (1313649591102500864)
 **Data:** Sleeper public read-only API; not live. Check capture time before advice.
 
@@ -136,46 +136,46 @@
 - Najee Harris (RB, FA, Active)
 
 ## Trending additions (48h)
-- Sean Tucker (RB, TB, Active) | adds: 1143441 | AVAILABLE
-- Sam Roush (TE, CHI, Active) | adds: 1091328 | AVAILABLE
-- Brandon McManus (K, LAR, Active) | adds: 812328 | rostered
-- Malachi Fields (WR, NYG, Active) | adds: 587690 | rostered
-- Chimere Dike (WR, TEN, Questionable) | adds: 565299 | AVAILABLE
-- AJ Barner (TE, SEA, Active) | adds: 564768 | AVAILABLE
-- Justin Tucker (K, KC, Active) | adds: 507072 | AVAILABLE
-- Spencer Rattler (QB, NO, Active) | adds: 492168 | AVAILABLE
-- Konata Mumpfield (WR, LAR, Active) | adds: 416736 | AVAILABLE
-- Tampa Bay Buccaneers (DEF, TB) | adds: 414400 | rostered
-- Joe Milton (QB, PHI, Active) | adds: 394020 | AVAILABLE
-- Kyle Pitts Sr. (TE, ATL, Active) | adds: 379834 | AVAILABLE
-- Shedeur Sanders (QB, CLE, Active) | adds: 371600 | AVAILABLE
-- Detroit Lions (DEF, DET) | adds: 370125 | AVAILABLE
-- Jerry Jeudy (WR, CLE, Questionable) | adds: 366381 | AVAILABLE
-- Treylon Burks (WR, WAS, Questionable) | adds: 323911 | AVAILABLE
-- Cooper Kupp (WR, SEA, Questionable) | adds: 317538 | AVAILABLE
-- Sam Darnold (QB, SEA, Active) | adds: 300132 | rostered
-- Jacory Croskey-Merritt (RB, WAS, Active) | adds: 283743 | rostered
-- Devaughn Vele (WR, NO, Active) | adds: 266392 | rostered
-- Washington Commanders (DEF, WAS) | adds: 245623 | AVAILABLE
-- Chase McLaughlin (K, TB, Active) | adds: 243928 | AVAILABLE
-- Jordan Addison (WR, MIN, Questionable) | adds: 217899 | AVAILABLE
-- Trey Smack (K, GB, Active) | adds: 216148 | AVAILABLE
-- Simi Fehoko (WR, ARI, Active) | adds: 204992 | AVAILABLE
-- Tyler Higbee (TE, LAR, Active) | adds: 200619 | AVAILABLE
-- Drew Stevens (K, WAS, Active) | adds: 196200 | rostered
-- Josh Cameron (WR, JAX, Active) | adds: 183702 | AVAILABLE
-- Tyler Allgeier (RB, ARI, Active) | adds: 177370 | rostered
-- Tank Bigsby (RB, PHI, IR) | adds: 172865 | AVAILABLE
-- RJ Harvey (RB, DEN, IR) | adds: 167048 | rostered
-- Samaje Perine (RB, CIN, Active) | adds: 165220 | AVAILABLE
-- San Francisco 49ers (DEF, SF) | adds: 156531 | rostered
-- Dylan Sampson (RB, CLE, Active) | adds: 153635 | AVAILABLE
-- Austin Ekeler (RB, WAS, Questionable) | adds: 143624 | AVAILABLE
-- Kedon Slovis (QB, ARI, Active) | adds: 142252 | AVAILABLE
-- Will Shipley (RB, PHI, Questionable) | adds: 142064 | AVAILABLE
-- Jadarian Price (RB, SEA, Questionable) | adds: 141471 | rostered
-- Jason Myers (K, SEA, Active) | adds: 125300 | AVAILABLE
-- Pat Bryant (WR, DEN, Active) | adds: 124904 | AVAILABLE
+- Sean Tucker (RB, TB, Active) | adds: 1154286 | AVAILABLE
+- Sam Roush (TE, CHI, Active) | adds: 1001231 | AVAILABLE
+- Brandon McManus (K, LAR, Active) | adds: 765232 | rostered
+- Malachi Fields (WR, NYG, Active) | adds: 542840 | rostered
+- AJ Barner (TE, SEA, Active) | adds: 536388 | AVAILABLE
+- Chimere Dike (WR, TEN, Questionable) | adds: 517059 | AVAILABLE
+- Justin Tucker (K, KC, Active) | adds: 478746 | AVAILABLE
+- Spencer Rattler (QB, NO, Active) | adds: 440848 | AVAILABLE
+- Konata Mumpfield (WR, LAR, Active) | adds: 390879 | AVAILABLE
+- Tampa Bay Buccaneers (DEF, TB) | adds: 387060 | rostered
+- Joe Milton (QB, PHI, Active) | adds: 364344 | AVAILABLE
+- Kyle Pitts Sr. (TE, ATL, Active) | adds: 357378 | AVAILABLE
+- Detroit Lions (DEF, DET) | adds: 353520 | AVAILABLE
+- Shedeur Sanders (QB, CLE, Active) | adds: 339320 | AVAILABLE
+- Jerry Jeudy (WR, CLE, Questionable) | adds: 334368 | AVAILABLE
+- Treylon Burks (WR, WAS, Questionable) | adds: 306012 | AVAILABLE
+- Cooper Kupp (WR, SEA, Questionable) | adds: 301746 | AVAILABLE
+- Sam Darnold (QB, SEA, Active) | adds: 278724 | rostered
+- Jacory Croskey-Merritt (RB, WAS, Active) | adds: 268686 | rostered
+- Devaughn Vele (WR, NO, Active) | adds: 252847 | rostered
+- Washington Commanders (DEF, WAS) | adds: 238476 | AVAILABLE
+- Chase McLaughlin (K, TB, Active) | adds: 234104 | AVAILABLE
+- Trey Smack (K, GB, Active) | adds: 207684 | AVAILABLE
+- Jordan Addison (WR, MIN, Questionable) | adds: 201240 | AVAILABLE
+- Tyler Higbee (TE, LAR, Active) | adds: 196452 | AVAILABLE
+- Simi Fehoko (WR, ARI, Active) | adds: 193296 | AVAILABLE
+- Drew Stevens (K, WAS, Active) | adds: 181198 | rostered
+- Josh Cameron (WR, JAX, Active) | adds: 171698 | AVAILABLE
+- Tyler Allgeier (RB, ARI, Active) | adds: 169200 | rostered
+- Tank Bigsby (RB, PHI, IR) | adds: 167615 | AVAILABLE
+- RJ Harvey (RB, DEN, IR) | adds: 167452 | rostered
+- Samaje Perine (RB, CIN, Active) | adds: 157836 | AVAILABLE
+- Dylan Sampson (RB, CLE, Active) | adds: 148215 | AVAILABLE
+- San Francisco 49ers (DEF, SF) | adds: 144429 | rostered
+- Kedon Slovis (QB, ARI, Active) | adds: 141828 | AVAILABLE
+- Austin Ekeler (RB, WAS, Questionable) | adds: 135396 | AVAILABLE
+- Jadarian Price (RB, SEA, Questionable) | adds: 134865 | rostered
+- Will Shipley (RB, PHI, Questionable) | adds: 125016 | AVAILABLE
+- Pat Bryant (WR, DEN, Active) | adds: 119352 | AVAILABLE
+- Jason Myers (K, SEA, Active) | adds: 116720 | AVAILABLE
 
 ## All league rosters
 ### SenorAJBrown (roster 1)
