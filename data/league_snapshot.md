@@ -1,5 +1,5 @@
 # MartensiteMafia Sleeper league snapshot
-**Captured (UTC):** 2026-12-07T03:37:08+00:00
+**Captured (UTC):** 2026-12-07T04:16:48+00:00
 **NFL week:** 13 | **League:** Salary Cap League  (1313649591102500864)
 **Data:** Sleeper public read-only API; not live. Check capture time before advice.
 
@@ -26,7 +26,7 @@
 - WR: Drake London (WR, ATL, Questionable)
 - WR: Stefon Diggs (WR, WAS, Active)
 - TE: George Kittle (TE, SF, Active)
-- FLEX: Rico Dowdle (RB, PIT, Questionable)
+- FLEX: Rico Dowdle (RB, PIT, Out)
 - K: Evan McPherson (K, CIN, Active)
 - DEF: Buffalo Bills (DEF, BUF)
 - Bench: Derrick Henry (RB, BAL, Active), Hunter Henry (TE, NE, Active), Courtland Sutton (WR, DEN, Active), Deebo Samuel Sr. (WR, SF, Out), Joe Burrow (QB, CIN, Active), Jonathan Taylor (RB, IND, Active), Josh Downs (WR, KC, Active)
@@ -136,46 +136,46 @@
 - Jalen Nailor (WR, LV, Active)
 
 ## Trending additions (48h)
-- Devin Singletary (RB, NYG, Active) | adds: 1719297 | AVAILABLE
-- Emanuel Wilson (RB, SEA, Active) | adds: 1463652 | AVAILABLE
-- Cooper Kupp (WR, SEA, Active) | adds: 387048 | AVAILABLE
-- Pat Bryant (WR, DEN, Active) | adds: 337752 | AVAILABLE
-- AJ Barner (TE, SEA, Active) | adds: 326400 | AVAILABLE
-- Sione Vaki (RB, DET, Active) | adds: 298368 | AVAILABLE
-- Sean Tucker (RB, TB, Active) | adds: 294795 | AVAILABLE
-- Treylon Burks (WR, WAS, Active) | adds: 233436 | AVAILABLE
-- Keenan Allen (WR, SF, Questionable) | adds: 207020 | AVAILABLE
-- Shedeur Sanders (QB, CLE, Active) | adds: 195992 | AVAILABLE
-- Romeo Doubs (WR, NE, Active) | adds: 195288 | AVAILABLE
-- Devaughn Vele (WR, NO, Active) | adds: 191576 | rostered
-- Jerry Jeudy (WR, CLE, Active) | adds: 188631 | AVAILABLE
-- Chris Rodriguez Jr. (RB, JAX, Active) | adds: 173223 | rostered
-- Sam Roush (TE, CHI, Active) | adds: 163058 | AVAILABLE
-- Joe Milton (QB, PHI, Active) | adds: 155440 | AVAILABLE
-- Chase McLaughlin (K, TB, Active) | adds: 154936 | AVAILABLE
-- Jordan Addison (WR, MIN, Active) | adds: 149625 | AVAILABLE
-- Simi Fehoko (WR, ARI, Active) | adds: 141432 | AVAILABLE
-- Ameer Abdullah (RB, JAX, Active) | adds: 139404 | AVAILABLE
-- Detroit Lions (DEF, DET) | adds: 131256 | AVAILABLE
-- Jason Myers (K, SEA, Active) | adds: 130030 | AVAILABLE
-- Trey Smack (K, GB, Active) | adds: 128252 | AVAILABLE
-- Washington Commanders (DEF, WAS) | adds: 116347 | AVAILABLE
-- Kyle Pitts Sr. (TE, ATL, Active) | adds: 113589 | rostered
-- Malachi Fields (WR, NYG, Active) | adds: 110880 | rostered
-- Elic Ayomanor (WR, TEN, Active) | adds: 108688 | AVAILABLE
-- Nate Boerkircher (TE, JAX, Active) | adds: 101732 | AVAILABLE
-- Zach Ertz (TE, PHI, Active) | adds: 94122 | AVAILABLE
-- Khalil Shakir (WR, BUF, Active) | adds: 93744 | AVAILABLE
-- Gunnar Helm (TE, TEN, Active) | adds: 91868 | AVAILABLE
-- Sam Darnold (QB, SEA, Active) | adds: 90315 | rostered
-- Darren Waller (TE, CAR, Active) | adds: 88038 | AVAILABLE
-- RJ Harvey (RB, DEN, Active) | adds: 86420 | rostered
-- Austin Ekeler (RB, WAS, Active) | adds: 85184 | AVAILABLE
-- Arizona Cardinals (DEF, ARI) | adds: 81360 | AVAILABLE
-- Isiah Pacheco (RB, DET, IR) | adds: 81344 | AVAILABLE
-- Andrei Iosivas (WR, CIN, Active) | adds: 80595 | AVAILABLE
-- Eli Raridon (TE, NE, Active) | adds: 78407 | AVAILABLE
-- Jake Elliott (K, PHI, Active) | adds: 76881 | AVAILABLE
+- Devin Singletary (RB, NYG, Active) | adds: 1720215 | AVAILABLE
+- Emanuel Wilson (RB, SEA, Active) | adds: 1470213 | AVAILABLE
+- Cooper Kupp (WR, SEA, Active) | adds: 389052 | AVAILABLE
+- Pat Bryant (WR, DEN, Active) | adds: 346056 | AVAILABLE
+- AJ Barner (TE, SEA, Active) | adds: 327594 | AVAILABLE
+- Sione Vaki (RB, DET, Active) | adds: 302680 | AVAILABLE
+- Sean Tucker (RB, TB, Active) | adds: 294885 | AVAILABLE
+- Treylon Burks (WR, WAS, Active) | adds: 233590 | AVAILABLE
+- Keenan Allen (WR, SF, Questionable) | adds: 208344 | AVAILABLE
+- Shedeur Sanders (QB, CLE, Active) | adds: 200568 | AVAILABLE
+- Romeo Doubs (WR, NE, Active) | adds: 195448 | AVAILABLE
+- Devaughn Vele (WR, NO, Active) | adds: 192899 | rostered
+- Jerry Jeudy (WR, CLE, Active) | adds: 189369 | AVAILABLE
+- Chris Rodriguez Jr. (RB, JAX, Active) | adds: 173331 | rostered
+- Sam Roush (TE, CHI, Active) | adds: 163268 | AVAILABLE
+- Joe Milton (QB, PHI, Active) | adds: 155556 | AVAILABLE
+- Chase McLaughlin (K, TB, Active) | adds: 155224 | AVAILABLE
+- Jordan Addison (WR, MIN, Active) | adds: 149913 | AVAILABLE
+- Simi Fehoko (WR, ARI, Active) | adds: 141448 | AVAILABLE
+- Ameer Abdullah (RB, JAX, Active) | adds: 139770 | AVAILABLE
+- Detroit Lions (DEF, DET) | adds: 131787 | AVAILABLE
+- Jason Myers (K, SEA, Active) | adds: 130735 | AVAILABLE
+- Trey Smack (K, GB, Active) | adds: 128628 | AVAILABLE
+- Washington Commanders (DEF, WAS) | adds: 116361 | AVAILABLE
+- Kyle Pitts Sr. (TE, ATL, Active) | adds: 113869 | rostered
+- Malachi Fields (WR, NYG, Active) | adds: 110915 | rostered
+- Elic Ayomanor (WR, TEN, Active) | adds: 108876 | AVAILABLE
+- Nate Boerkircher (TE, JAX, Active) | adds: 101792 | AVAILABLE
+- Khalil Shakir (WR, BUF, Active) | adds: 94338 | AVAILABLE
+- Zach Ertz (TE, PHI, Active) | adds: 94176 | AVAILABLE
+- Gunnar Helm (TE, TEN, Active) | adds: 91924 | AVAILABLE
+- Sam Darnold (QB, SEA, Active) | adds: 90576 | rostered
+- Darren Waller (TE, CAR, Active) | adds: 89145 | AVAILABLE
+- RJ Harvey (RB, DEN, Active) | adds: 87400 | rostered
+- Austin Ekeler (RB, WAS, Active) | adds: 85236 | AVAILABLE
+- Isiah Pacheco (RB, DET, IR) | adds: 81952 | AVAILABLE
+- Arizona Cardinals (DEF, ARI) | adds: 81376 | AVAILABLE
+- Andrei Iosivas (WR, CIN, Active) | adds: 80730 | AVAILABLE
+- Eli Raridon (TE, NE, Active) | adds: 79975 | AVAILABLE
+- Jake Elliott (K, PHI, Active) | adds: 76965 | AVAILABLE
 
 ## All league rosters
 ### SenorAJBrown (roster 1)
@@ -269,7 +269,7 @@
 - WR: Drake London (WR, ATL, Questionable)
 - WR: Stefon Diggs (WR, WAS, Active)
 - TE: George Kittle (TE, SF, Active)
-- FLEX: Rico Dowdle (RB, PIT, Questionable)
+- FLEX: Rico Dowdle (RB, PIT, Out)
 - K: Evan McPherson (K, CIN, Active)
 - DEF: Buffalo Bills (DEF, BUF)
 - Bench: Derrick Henry (RB, BAL, Active), Hunter Henry (TE, NE, Active), Courtland Sutton (WR, DEN, Active), Deebo Samuel Sr. (WR, SF, Out), Joe Burrow (QB, CIN, Active), Jonathan Taylor (RB, IND, Active), Josh Downs (WR, KC, Active)
