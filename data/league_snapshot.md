@@ -1,5 +1,5 @@
 # MartensiteMafia Sleeper league snapshot
-**Captured (UTC):** 2026-12-11T06:40:03+00:00
+**Captured (UTC):** 2026-12-11T12:19:00+00:00
 **NFL week:** 14 | **League:** Salary Cap League  (1313649591102500864)
 **Data:** Sleeper public read-only API; not live. Check capture time before advice.
 
@@ -136,46 +136,46 @@
 - Devin Neal (RB, WAS, Active)
 
 ## Trending additions (48h)
-- Sione Vaki (RB, DET, Active) | adds: 1422799 | rostered
-- Cleveland Browns (DEF, CLE) | adds: 1121260 | rostered
-- Matt Gay (K, LV, Active) | adds: 720795 | rostered
-- Pat Bryant (WR, DEN, Active) | adds: 705680 | AVAILABLE
-- Isiah Pacheco (RB, DET, IR) | adds: 630448 | AVAILABLE
-- Shedeur Sanders (QB, CLE, Active) | adds: 564000 | rostered
-- Las Vegas Raiders (DEF, LV) | adds: 563280 | AVAILABLE
-- Fernando Mendoza (QB, LV, Active) | adds: 547424 | rostered
-- Darren Waller (TE, CAR, Questionable) | adds: 541467 | AVAILABLE
-- Audric Estime (RB, NO, Active) | adds: 479709 | AVAILABLE
-- Emanuel Wilson (RB, SEA, Questionable) | adds: 354213 | AVAILABLE
-- Jordan Addison (WR, MIN, Active) | adds: 338166 | AVAILABLE
-- Jacksonville Jaguars (DEF, JAX) | adds: 328746 | AVAILABLE
-- Cairo Santos (K, CHI, Active) | adds: 305613 | rostered
-- Brenton Strange (TE, JAX, Active) | adds: 280872 | AVAILABLE
-- Eli Raridon (TE, NE, Active) | adds: 271432 | AVAILABLE
-- Justin Tucker (K, KC, Active) | adds: 268128 | AVAILABLE
-- Omar Cooper Jr. (WR, NYJ, Active) | adds: 259528 | rostered
-- Konata Mumpfield (WR, LAR, Active) | adds: 227556 | AVAILABLE
-- Dylan Sampson (RB, CLE, Active) | adds: 193945 | AVAILABLE
-- Tyler Higbee (TE, LAR, Active) | adds: 182943 | AVAILABLE
-- Seattle Seahawks (DEF, SEA) | adds: 172716 | AVAILABLE
-- AJ Barner (TE, SEA, Active) | adds: 158034 | AVAILABLE
-- Tre Tucker (WR, LV, Active) | adds: 155790 | AVAILABLE
-- Xavier Restrepo (WR, TEN, Active) | adds: 148804 | AVAILABLE
-- Devaughn Vele (WR, NO, Active) | adds: 147217 | rostered
-- Michael Mayer (TE, LV, Active) | adds: 140355 | AVAILABLE
-- Detroit Lions (DEF, DET) | adds: 133047 | AVAILABLE
-- Jake Bates (K, DET, Active) | adds: 131240 | AVAILABLE
-- Bryce Young (QB, CAR, Active) | adds: 130704 | rostered
-- Spencer Shrader (K, IND, Active) | adds: 130610 | rostered
-- Mack Hollins (WR, NE, Active) | adds: 119229 | AVAILABLE
-- Kyle Monangai (RB, CHI, Active) | adds: 118644 | rostered
-- Justice Hill (RB, BAL, Active) | adds: 118107 | AVAILABLE
-- Keaton Mitchell (RB, LAC, Active) | adds: 117981 | AVAILABLE
-- Jason Sanders (K, NYJ, Active) | adds: 111840 | AVAILABLE
-- Cade Otton (TE, TB, Active) | adds: 109596 | AVAILABLE
-- Caleb Douglas (WR, MIA, Active) | adds: 104808 | AVAILABLE
-- Woody Marks (RB, HOU, Active) | adds: 103459 | AVAILABLE
-- Anthony Gould (WR, IND, Active) | adds: 101472 | AVAILABLE
+- Sione Vaki (RB, DET, Active) | adds: 1130374 | rostered
+- Cleveland Browns (DEF, CLE) | adds: 922103 | rostered
+- Matt Gay (K, LV, Active) | adds: 647560 | rostered
+- Isiah Pacheco (RB, DET, IR) | adds: 581976 | AVAILABLE
+- Pat Bryant (WR, DEN, Active) | adds: 548808 | AVAILABLE
+- Las Vegas Raiders (DEF, LV) | adds: 498930 | AVAILABLE
+- Fernando Mendoza (QB, LV, Active) | adds: 494656 | rostered
+- Shedeur Sanders (QB, CLE, Active) | adds: 485480 | rostered
+- Darren Waller (TE, CAR, Questionable) | adds: 465975 | AVAILABLE
+- Audric Estime (RB, NO, Active) | adds: 406320 | AVAILABLE
+- Jordan Addison (WR, MIN, Active) | adds: 315675 | AVAILABLE
+- Emanuel Wilson (RB, SEA, Questionable) | adds: 302247 | AVAILABLE
+- Jacksonville Jaguars (DEF, JAX) | adds: 289668 | AVAILABLE
+- Cairo Santos (K, CHI, Active) | adds: 278327 | rostered
+- Brenton Strange (TE, JAX, Active) | adds: 260604 | AVAILABLE
+- Justin Tucker (K, KC, Active) | adds: 251388 | AVAILABLE
+- Omar Cooper Jr. (WR, NYJ, Active) | adds: 242760 | rostered
+- Eli Raridon (TE, NE, Active) | adds: 240275 | AVAILABLE
+- Konata Mumpfield (WR, LAR, Active) | adds: 210042 | AVAILABLE
+- Dylan Sampson (RB, CLE, Active) | adds: 189050 | AVAILABLE
+- Tyler Higbee (TE, LAR, Active) | adds: 174339 | AVAILABLE
+- Seattle Seahawks (DEF, SEA) | adds: 144820 | AVAILABLE
+- Tre Tucker (WR, LV, Active) | adds: 144078 | AVAILABLE
+- AJ Barner (TE, SEA, Active) | adds: 141912 | AVAILABLE
+- Devaughn Vele (WR, NO, Active) | adds: 127449 | rostered
+- Michael Mayer (TE, LV, Active) | adds: 125748 | AVAILABLE
+- Xavier Restrepo (WR, TEN, Active) | adds: 123476 | AVAILABLE
+- Detroit Lions (DEF, DET) | adds: 122931 | AVAILABLE
+- Jake Bates (K, DET, Active) | adds: 121752 | AVAILABLE
+- Keaton Mitchell (RB, LAC, Active) | adds: 115785 | AVAILABLE
+- Bryce Young (QB, CAR, Active) | adds: 115032 | rostered
+- Spencer Shrader (K, IND, Active) | adds: 113986 | rostered
+- Mack Hollins (WR, NE, Active) | adds: 110496 | AVAILABLE
+- Kyle Monangai (RB, CHI, Active) | adds: 108144 | rostered
+- Justice Hill (RB, BAL, Active) | adds: 106056 | AVAILABLE
+- Woody Marks (RB, HOU, Active) | adds: 103594 | AVAILABLE
+- Jason Sanders (K, NYJ, Active) | adds: 97485 | AVAILABLE
+- Cade Otton (TE, TB, Active) | adds: 96186 | AVAILABLE
+- Anthony Gould (WR, IND, Active) | adds: 92967 | AVAILABLE
+- Caleb Douglas (WR, MIA, Active) | adds: 85272 | AVAILABLE
 
 ## All league rosters
 ### SenorAJBrown (roster 1)
