@@ -1,5 +1,5 @@
 # MartensiteMafia Sleeper league snapshot
-**Captured (UTC):** 2026-12-14T04:27:03+00:00
+**Captured (UTC):** 2026-12-14T06:27:00+00:00
 **NFL week:** 14 | **League:** Salary Cap League  (1313649591102500864)
 **Data:** Sleeper public read-only API; not live. Check capture time before advice.
 
@@ -136,46 +136,46 @@
 - Najee Harris (RB, FA, Active)
 
 ## Trending additions (48h)
-- Raheim Sanders (RB, CLE, Active) | adds: 1689824 | AVAILABLE
-- Isiah Pacheco (RB, DET, Active) | adds: 1023440 | rostered
-- Sione Vaki (RB, DET, Out) | adds: 823879 | rostered
-- Dylan Sampson (RB, CLE, Active) | adds: 445640 | AVAILABLE
-- Brenton Strange (TE, JAX, Active) | adds: 357390 | AVAILABLE
-- Cade Otton (TE, TB, Active) | adds: 266922 | AVAILABLE
-- Salvon Ahmed (RB, CHI, Active) | adds: 262500 | AVAILABLE
-- Kyle Monangai (RB, CHI, Active) | adds: 199728 | rostered
-- Las Vegas Raiders (DEF, LV) | adds: 181146 | AVAILABLE
-- Cleveland Browns (DEF, CLE) | adds: 179942 | rostered
-- Fernando Mendoza (QB, LV, Active) | adds: 167448 | rostered
-- Matt Gay (K, LV, Active) | adds: 156520 | rostered
-- Tyler Higbee (TE, LAR, Active) | adds: 150291 | AVAILABLE
-- Shedeur Sanders (QB, CLE, Active) | adds: 148288 | rostered
-- Konata Mumpfield (WR, LAR, Active) | adds: 143037 | AVAILABLE
-- Tre Tucker (WR, LV, Active) | adds: 138762 | AVAILABLE
-- Xavier Hutchinson (WR, HOU, Active) | adds: 120939 | AVAILABLE
-- Emanuel Wilson (RB, SEA, Active) | adds: 118458 | AVAILABLE
-- Jacksonville Jaguars (DEF, JAX) | adds: 109422 | AVAILABLE
-- Pat Bryant (WR, DEN, Active) | adds: 108968 | AVAILABLE
-- Michael Mayer (TE, LV, Active) | adds: 102033 | AVAILABLE
-- Justin Tucker (K, KC, Active) | adds: 101766 | AVAILABLE
-- Omar Cooper Jr. (WR, NYJ, Active) | adds: 91248 | rostered
-- Cairo Santos (K, CHI, Active) | adds: 78281 | rostered
-- Jaylen Wright (RB, MIA, Active) | adds: 77274 | AVAILABLE
-- Audric Estime (RB, NO, Active) | adds: 76719 | AVAILABLE
-- Keaton Mitchell (RB, LAC, Active) | adds: 72711 | AVAILABLE
-- Josh Cameron (WR, JAX, Active) | adds: 71236 | AVAILABLE
-- Treylon Burks (WR, WAS, Active) | adds: 70476 | AVAILABLE
-- Chris Rodriguez Jr. (RB, JAX, Active) | adds: 69921 | AVAILABLE
-- Quentin Johnston (WR, LAC, Active) | adds: 66654 | AVAILABLE
-- AJ Barner (TE, SEA, Active) | adds: 65736 | AVAILABLE
-- Justice Hill (RB, BAL, Active) | adds: 64656 | AVAILABLE
-- Ted Hurst III (WR, TB, Active) | adds: 61536 | AVAILABLE
-- Tommy Tremble (TE, CAR, Active) | adds: 57472 | AVAILABLE
-- Spencer Rattler (QB, NO, Active) | adds: 54720 | AVAILABLE
-- Jason Myers (K, SEA, Active) | adds: 53800 | AVAILABLE
-- Xavier Restrepo (WR, TEN, Active) | adds: 51812 | AVAILABLE
-- Detroit Lions (DEF, DET) | adds: 51309 | AVAILABLE
-- Jason Sanders (K, NYJ, Active) | adds: 48580 | AVAILABLE
+- Raheim Sanders (RB, CLE, Active) | adds: 1690696 | AVAILABLE
+- Isiah Pacheco (RB, DET, Active) | adds: 1032520 | rostered
+- Sione Vaki (RB, DET, Out) | adds: 819749 | rostered
+- Dylan Sampson (RB, CLE, Active) | adds: 430730 | AVAILABLE
+- Brenton Strange (TE, JAX, Active) | adds: 357939 | AVAILABLE
+- Cade Otton (TE, TB, Active) | adds: 277524 | AVAILABLE
+- Salvon Ahmed (RB, CHI, Active) | adds: 262682 | AVAILABLE
+- Kyle Monangai (RB, CHI, Active) | adds: 199920 | rostered
+- Las Vegas Raiders (DEF, LV) | adds: 178800 | AVAILABLE
+- Cleveland Browns (DEF, CLE) | adds: 177583 | rostered
+- Fernando Mendoza (QB, LV, Active) | adds: 164896 | rostered
+- Matt Gay (K, LV, Active) | adds: 154585 | rostered
+- Shedeur Sanders (QB, CLE, Active) | adds: 149856 | rostered
+- Tyler Higbee (TE, LAR, Active) | adds: 149715 | AVAILABLE
+- Konata Mumpfield (WR, LAR, Active) | adds: 142056 | AVAILABLE
+- Tre Tucker (WR, LV, Active) | adds: 139134 | AVAILABLE
+- Xavier Hutchinson (WR, HOU, Active) | adds: 126483 | AVAILABLE
+- Emanuel Wilson (RB, SEA, Active) | adds: 117648 | AVAILABLE
+- Pat Bryant (WR, DEN, Active) | adds: 111344 | AVAILABLE
+- Jacksonville Jaguars (DEF, JAX) | adds: 108972 | AVAILABLE
+- Justin Tucker (K, KC, Active) | adds: 101214 | AVAILABLE
+- Michael Mayer (TE, LV, Active) | adds: 100845 | AVAILABLE
+- Omar Cooper Jr. (WR, NYJ, Active) | adds: 88912 | rostered
+- Cairo Santos (K, CHI, Active) | adds: 77546 | rostered
+- Audric Estime (RB, NO, Active) | adds: 75510 | AVAILABLE
+- Jaylen Wright (RB, MIA, Active) | adds: 75010 | AVAILABLE
+- Quentin Johnston (WR, LAC, Active) | adds: 74774 | AVAILABLE
+- Josh Cameron (WR, JAX, Active) | adds: 72540 | AVAILABLE
+- Keaton Mitchell (RB, LAC, Active) | adds: 72027 | AVAILABLE
+- Chris Rodriguez Jr. (RB, JAX, Active) | adds: 71937 | AVAILABLE
+- Ted Hurst III (WR, TB, Active) | adds: 70590 | AVAILABLE
+- Treylon Burks (WR, WAS, Active) | adds: 70063 | AVAILABLE
+- Justice Hill (RB, BAL, Active) | adds: 65538 | AVAILABLE
+- AJ Barner (TE, SEA, Active) | adds: 64926 | AVAILABLE
+- Tommy Tremble (TE, CAR, Active) | adds: 62160 | AVAILABLE
+- Spencer Rattler (QB, NO, Active) | adds: 56992 | AVAILABLE
+- Jason Myers (K, SEA, Active) | adds: 53785 | AVAILABLE
+- Jason Sanders (K, NYJ, Active) | adds: 53525 | AVAILABLE
+- Detroit Lions (DEF, DET) | adds: 51066 | AVAILABLE
+- Xavier Restrepo (WR, TEN, Active) | adds: 50666 | AVAILABLE
 
 ## All league rosters
 ### SenorAJBrown (roster 1)
@@ -230,7 +230,7 @@
 - FLEX: Malachi Fields (WR, NYG, Active)
 - K: Tyler Bass (K, BUF, Active)
 - DEF: Tampa Bay Buccaneers (DEF, TB)
-- Bench: Ollie Gordon II (RB, MIA, Out), Jared Goff (QB, DET, Active), Mike Gesicki (TE, CIN, Active), Javonte Williams (RB, DAL, Questionable), George Pickens (WR, DAL, Active), Tank Dell (WR, HOU, Active), Green Bay Packers (DEF, GB)
+- Bench: Ollie Gordon II (RB, MIA, Out), Jared Goff (QB, DET, Active), Mike Gesicki (TE, CIN, Active), Javonte Williams (RB, DAL, Questionable), George Pickens (WR, DAL, Active), Green Bay Packers (DEF, GB)
 - Reserve: De'Zhaun Stribling (WR, SF, IR), Puka Nacua (WR, LAR, IR)
 - Taxi: none
 
