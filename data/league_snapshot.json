@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "Sleeper public read-only API",
-  "updated_at_utc": "2026-12-16T21:50:26+00:00",
+  "updated_at_utc": "2026-12-17T02:33:37+00:00",
   "league": {
     "league_id": "1313649591102500864",
     "name": "Salary Cap League ",
@@ -308,22 +308,6 @@
     ],
     "bench": [
       {
-        "player_id": "11628",
-        "full_name": "Marvin Harrison Jr.",
-        "first_name": "Marvin",
-        "last_name": "Harrison Jr.",
-        "position": "WR",
-        "team": "HOU",
-        "status": "Active",
-        "search_rank": 73,
-        "depth_chart_order": 2,
-        "fantasy_positions": [
-          "WR"
-        ],
-        "active": true,
-        "name": "Marvin Harrison Jr."
-      },
-      {
         "player_id": "12524",
         "full_name": "Shedeur Sanders",
         "first_name": "Shedeur",
@@ -420,6 +404,22 @@
         ],
         "active": true,
         "name": "Jaylen Warren"
+      },
+      {
+        "player_id": "9506",
+        "full_name": "Sean Tucker",
+        "first_name": "Sean",
+        "last_name": "Tucker",
+        "position": "RB",
+        "team": "TB",
+        "status": "Active",
+        "search_rank": 155,
+        "depth_chart_order": 3,
+        "fantasy_positions": [
+          "RB"
+        ],
+        "active": true,
+        "name": "Sean Tucker"
       }
     ],
     "reserve": [
@@ -480,7 +480,6 @@
       "10232",
       "11566",
       "11584",
-      "11628",
       "12518",
       "12524",
       "12527",
@@ -495,6 +494,7 @@
       "7594",
       "8228",
       "9484",
+      "9506",
       "CLE"
     ],
     "settings": {
@@ -780,6 +780,7 @@
         "position": "WR",
         "team": "BAL",
         "status": "Active",
+        "injury_status": "Questionable",
         "search_rank": 40,
         "depth_chart_order": 1,
         "fantasy_positions": [
@@ -928,6 +929,7 @@
             "position": "RB",
             "team": "JAX",
             "status": "Active",
+            "injury_status": "Questionable",
             "search_rank": 44,
             "depth_chart_order": 1,
             "fantasy_positions": [
@@ -1077,6 +1079,7 @@
           "position": "TE",
           "team": "LV",
           "status": "Active",
+          "injury_status": "Questionable",
           "search_rank": 19,
           "depth_chart_order": 1,
           "fantasy_positions": [
@@ -1751,6 +1754,7 @@
             "position": "RB",
             "team": "GB",
             "status": "Active",
+            "injury_status": "Questionable",
             "search_rank": 20,
             "depth_chart_order": 1,
             "fantasy_positions": [
@@ -1869,7 +1873,6 @@
           "position": "WR",
           "team": "DAL",
           "status": "Active",
-          "injury_status": "Questionable",
           "search_rank": 10,
           "depth_chart_order": 1,
           "fantasy_positions": [
@@ -2520,22 +2523,6 @@
       ],
       "bench": [
         {
-          "player_id": "11628",
-          "full_name": "Marvin Harrison Jr.",
-          "first_name": "Marvin",
-          "last_name": "Harrison Jr.",
-          "position": "WR",
-          "team": "HOU",
-          "status": "Active",
-          "search_rank": 73,
-          "depth_chart_order": 2,
-          "fantasy_positions": [
-            "WR"
-          ],
-          "active": true,
-          "name": "Marvin Harrison Jr."
-        },
-        {
           "player_id": "12524",
           "full_name": "Shedeur Sanders",
           "first_name": "Shedeur",
@@ -2632,6 +2619,22 @@
           ],
           "active": true,
           "name": "Jaylen Warren"
+        },
+        {
+          "player_id": "9506",
+          "full_name": "Sean Tucker",
+          "first_name": "Sean",
+          "last_name": "Tucker",
+          "position": "RB",
+          "team": "TB",
+          "status": "Active",
+          "search_rank": 155,
+          "depth_chart_order": 3,
+          "fantasy_positions": [
+            "RB"
+          ],
+          "active": true,
+          "name": "Sean Tucker"
         }
       ],
       "reserve": [
@@ -2692,7 +2695,6 @@
         "10232",
         "11566",
         "11584",
-        "11628",
         "12518",
         "12524",
         "12527",
@@ -2707,6 +2709,7 @@
         "7594",
         "8228",
         "9484",
+        "9506",
         "CLE"
       ],
       "settings": {
@@ -2991,6 +2994,7 @@
           "position": "WR",
           "team": "BAL",
           "status": "Active",
+          "injury_status": "Questionable",
           "search_rank": 40,
           "depth_chart_order": 1,
           "fantasy_positions": [
@@ -3495,20 +3499,20 @@
         {
           "slot": "RB",
           "player": {
-            "player_id": "3198",
-            "full_name": "Derrick Henry",
-            "first_name": "Derrick",
-            "last_name": "Henry",
+            "player_id": "11586",
+            "full_name": "Blake Corum",
+            "first_name": "Blake",
+            "last_name": "Corum",
             "position": "RB",
-            "team": "BAL",
+            "team": "LAR",
             "status": "Active",
-            "search_rank": 7,
+            "search_rank": 68,
             "depth_chart_order": 1,
             "fantasy_positions": [
               "RB"
             ],
             "active": true,
-            "name": "Derrick Henry"
+            "name": "Blake Corum"
           }
         },
         {
@@ -3533,20 +3537,20 @@
         {
           "slot": "WR",
           "player": {
-            "player_id": "9500",
-            "full_name": "Josh Downs",
-            "first_name": "Josh",
-            "last_name": "Downs",
+            "player_id": "2449",
+            "full_name": "Stefon Diggs",
+            "first_name": "Stefon",
+            "last_name": "Diggs",
             "position": "WR",
-            "team": "KC",
+            "team": "WAS",
             "status": "Active",
-            "search_rank": 111,
-            "depth_chart_order": 2,
+            "search_rank": 105,
+            "depth_chart_order": 1,
             "fantasy_positions": [
               "WR"
             ],
             "active": true,
-            "name": "Josh Downs"
+            "name": "Stefon Diggs"
           }
         },
         {
@@ -3571,20 +3575,20 @@
         {
           "slot": "FLEX",
           "player": {
-            "player_id": "11586",
-            "full_name": "Blake Corum",
-            "first_name": "Blake",
-            "last_name": "Corum",
+            "player_id": "3198",
+            "full_name": "Derrick Henry",
+            "first_name": "Derrick",
+            "last_name": "Henry",
             "position": "RB",
-            "team": "LAR",
+            "team": "BAL",
             "status": "Active",
-            "search_rank": 68,
+            "search_rank": 7,
             "depth_chart_order": 1,
             "fantasy_positions": [
               "RB"
             ],
             "active": true,
-            "name": "Blake Corum"
+            "name": "Derrick Henry"
           }
         },
         {
@@ -3638,22 +3642,6 @@
           ],
           "active": true,
           "name": "RJ Harvey"
-        },
-        {
-          "player_id": "2449",
-          "full_name": "Stefon Diggs",
-          "first_name": "Stefon",
-          "last_name": "Diggs",
-          "position": "WR",
-          "team": "WAS",
-          "status": "Active",
-          "search_rank": 105,
-          "depth_chart_order": 1,
-          "fantasy_positions": [
-            "WR"
-          ],
-          "active": true,
-          "name": "Stefon Diggs"
         },
         {
           "player_id": "3214",
@@ -3735,6 +3723,22 @@
           ],
           "active": true,
           "name": "Rico Dowdle"
+        },
+        {
+          "player_id": "9500",
+          "full_name": "Josh Downs",
+          "first_name": "Josh",
+          "last_name": "Downs",
+          "position": "WR",
+          "team": "KC",
+          "status": "Active",
+          "search_rank": 111,
+          "depth_chart_order": 2,
+          "fantasy_positions": [
+            "WR"
+          ],
+          "active": true,
+          "name": "Josh Downs"
         }
       ],
       "reserve": [],
@@ -3784,7 +3788,6 @@
     "11586",
     "11604",
     "11620",
-    "11628",
     "11632",
     "11635",
     "11646",
@@ -3903,6 +3906,7 @@
     "9488",
     "9493",
     "9500",
+    "9506",
     "9509",
     "9753",
     "9758",
@@ -4079,6 +4083,22 @@
       ],
       "active": true,
       "name": "J.K. Dobbins"
+    },
+    {
+      "player_id": "11628",
+      "full_name": "Marvin Harrison Jr.",
+      "first_name": "Marvin",
+      "last_name": "Harrison Jr.",
+      "position": "WR",
+      "team": "HOU",
+      "status": "Active",
+      "search_rank": 73,
+      "depth_chart_order": 2,
+      "fantasy_positions": [
+        "WR"
+      ],
+      "active": true,
+      "name": "Marvin Harrison Jr."
     },
     {
       "player_id": "167",
@@ -4535,7 +4555,7 @@
       "status": "Inactive",
       "injury_status": "IR",
       "search_rank": 105,
-      "depth_chart_order": 5,
+      "depth_chart_order": 7,
       "fantasy_positions": [
         "WR"
       ],
@@ -4756,7 +4776,7 @@
       "status": "Inactive",
       "injury_status": "IR",
       "search_rank": 122,
-      "depth_chart_order": 4,
+      "depth_chart_order": 5,
       "fantasy_positions": [
         "RB"
       ],
@@ -5195,7 +5215,6 @@
       "position": "WR",
       "team": "SEA",
       "status": "Active",
-      "injury_status": "Questionable",
       "search_rank": 150,
       "depth_chart_order": 3,
       "fantasy_positions": [
@@ -5221,22 +5240,6 @@
       "name": "Gunnar Helm"
     },
     {
-      "player_id": "9506",
-      "full_name": "Sean Tucker",
-      "first_name": "Sean",
-      "last_name": "Tucker",
-      "position": "RB",
-      "team": "TB",
-      "status": "Active",
-      "search_rank": 155,
-      "depth_chart_order": 3,
-      "fantasy_positions": [
-        "RB"
-      ],
-      "active": true,
-      "name": "Sean Tucker"
-    },
-    {
       "player_id": "13301",
       "full_name": "Antonio Williams",
       "first_name": "Antonio",
@@ -5246,7 +5249,7 @@
       "status": "Active",
       "injury_status": "Questionable",
       "search_rank": 156,
-      "depth_chart_order": 8,
+      "depth_chart_order": 11,
       "fantasy_positions": [
         "WR"
       ],
@@ -5339,6 +5342,7 @@
       "position": "WR",
       "team": "NYJ",
       "status": "Active",
+      "injury_status": "Questionable",
       "search_rank": 162,
       "depth_chart_order": 2,
       "fantasy_positions": [
@@ -5385,7 +5389,6 @@
       "position": "WR",
       "team": "HOU",
       "status": "Active",
-      "injury_status": "Questionable",
       "search_rank": 164,
       "depth_chart_order": 6,
       "fantasy_positions": [
@@ -5493,6 +5496,7 @@
       "position": "WR",
       "team": "LV",
       "status": "Active",
+      "injury_status": "Questionable",
       "search_rank": 171,
       "depth_chart_order": 3,
       "fantasy_positions": [
@@ -5559,7 +5563,7 @@
       "status": "Inactive",
       "injury_status": "IR",
       "search_rank": 175,
-      "depth_chart_order": 6,
+      "depth_chart_order": 9,
       "fantasy_positions": [
         "WR"
       ],
@@ -5858,6 +5862,7 @@
       "position": "WR",
       "team": "HOU",
       "status": "Active",
+      "injury_status": "Questionable",
       "search_rank": 187,
       "depth_chart_order": 4,
       "fantasy_positions": [
@@ -6204,7 +6209,6 @@
       "position": "WR",
       "team": "BAL",
       "status": "Active",
-      "injury_status": "Questionable",
       "search_rank": 203,
       "depth_chart_order": 8,
       "fantasy_positions": [
@@ -6541,6 +6545,7 @@
       "position": "TE",
       "team": "MIA",
       "status": "Active",
+      "injury_status": "Questionable",
       "search_rank": 230,
       "depth_chart_order": 1,
       "fantasy_positions": [
@@ -7549,7 +7554,6 @@
       "position": "WR",
       "team": "DET",
       "status": "Active",
-      "injury_status": "Questionable",
       "search_rank": 287,
       "depth_chart_order": 5,
       "fantasy_positions": [
@@ -10772,7 +10776,6 @@
       "position": "QB",
       "team": "SF",
       "status": "Active",
-      "injury_status": "Questionable",
       "search_rank": 403,
       "depth_chart_order": 2,
       "fantasy_positions": [
@@ -15670,7 +15673,7 @@
       "status": "Inactive",
       "injury_status": "IR",
       "search_rank": 530,
-      "depth_chart_order": 5,
+      "depth_chart_order": 6,
       "fantasy_positions": [
         "TE"
       ],
@@ -15713,6 +15716,7 @@
       "position": "WR",
       "team": "NYG",
       "status": "Active",
+      "injury_status": "Questionable",
       "search_rank": 531,
       "depth_chart_order": 4,
       "fantasy_positions": [
@@ -15833,7 +15837,7 @@
       "team": "WAS",
       "status": "Active",
       "search_rank": 534,
-      "depth_chart_order": 5,
+      "depth_chart_order": 6,
       "fantasy_positions": [
         "RB"
       ],
@@ -18562,7 +18566,7 @@
       "team": "GB",
       "status": "Active",
       "search_rank": 596,
-      "depth_chart_order": 7,
+      "depth_chart_order": 8,
       "fantasy_positions": [
         "TE"
       ],
@@ -19744,7 +19748,7 @@
       "status": "Active",
       "injury_status": "Out",
       "search_rank": 616,
-      "depth_chart_order": 5,
+      "depth_chart_order": 6,
       "fantasy_positions": [
         "WR"
       ],
@@ -19970,7 +19974,7 @@
       "status": "Inactive",
       "injury_status": "IR",
       "search_rank": 620,
-      "depth_chart_order": 6,
+      "depth_chart_order": 8,
       "fantasy_positions": [
         "WR"
       ],
@@ -20621,6 +20625,7 @@
       "team": "IND",
       "status": "Active",
       "search_rank": 632,
+      "depth_chart_order": 6,
       "fantasy_positions": [
         "TE"
       ],
@@ -21010,7 +21015,7 @@
       "team": "WAS",
       "status": "Active",
       "search_rank": 637,
-      "depth_chart_order": 3,
+      "depth_chart_order": 4,
       "fantasy_positions": [
         "QB"
       ],
@@ -22307,7 +22312,6 @@
       "last_name": "Blackshear",
       "position": "RB",
       "status": "Inactive",
-      "injury_status": "Questionable",
       "search_rank": 654,
       "fantasy_positions": [
         "RB"
@@ -24411,7 +24415,6 @@
       "last_name": "Zylstra",
       "position": "TE",
       "status": "Active",
-      "injury_status": "Questionable",
       "search_rank": 677,
       "fantasy_positions": [
         "TE"
@@ -24472,6 +24475,7 @@
       "position": "TE",
       "team": "WAS",
       "status": "Active",
+      "injury_status": "Questionable",
       "search_rank": 678,
       "depth_chart_order": 4,
       "fantasy_positions": [
@@ -24583,6 +24587,7 @@
       "position": "WR",
       "team": "LAR",
       "status": "Active",
+      "injury_status": "Questionable",
       "search_rank": 678,
       "depth_chart_order": 1,
       "fantasy_positions": [
@@ -24706,6 +24711,7 @@
       "position": "WR",
       "team": "HOU",
       "status": "Active",
+      "injury_status": "Questionable",
       "search_rank": 679,
       "depth_chart_order": 3,
       "fantasy_positions": [
@@ -25801,7 +25807,7 @@
       "status": "Inactive",
       "injury_status": "IR",
       "search_rank": 691,
-      "depth_chart_order": 7,
+      "depth_chart_order": 9,
       "fantasy_positions": [
         "WR"
       ],
@@ -46227,8 +46233,8 @@
   ],
   "trending_adds_48h": [
     {
-      "count": 6688683,
-      "available": true,
+      "count": 6972480,
+      "available": false,
       "player": {
         "player_id": "9506",
         "full_name": "Sean Tucker",
@@ -46247,7 +46253,7 @@
       }
     },
     {
-      "count": 3000762,
+      "count": 3289995,
       "available": true,
       "player": {
         "player_id": "12787",
@@ -46267,7 +46273,7 @@
       }
     },
     {
-      "count": 1865352,
+      "count": 1830128,
       "available": true,
       "player": {
         "player_id": "12472",
@@ -46287,7 +46293,7 @@
       }
     },
     {
-      "count": 1120014,
+      "count": 1144140,
       "available": true,
       "player": {
         "player_id": "13317",
@@ -46307,7 +46313,7 @@
       }
     },
     {
-      "count": 1108092,
+      "count": 1141626,
       "available": true,
       "player": {
         "player_id": "8111",
@@ -46327,7 +46333,7 @@
       }
     },
     {
-      "count": 718788,
+      "count": 775824,
       "available": true,
       "player": {
         "player_id": "WAS",
@@ -46343,27 +46349,7 @@
       }
     },
     {
-      "count": 665616,
-      "available": true,
-      "player": {
-        "player_id": "9754",
-        "full_name": "Quentin Johnston",
-        "first_name": "Quentin",
-        "last_name": "Johnston",
-        "position": "WR",
-        "team": "LAC",
-        "status": "Active",
-        "search_rank": 104,
-        "depth_chart_order": 2,
-        "fantasy_positions": [
-          "WR"
-        ],
-        "active": true,
-        "name": "Quentin Johnston"
-      }
-    },
-    {
-      "count": 662900,
+      "count": 695910,
       "available": true,
       "player": {
         "player_id": "5119",
@@ -46383,7 +46369,27 @@
       }
     },
     {
-      "count": 643192,
+      "count": 676193,
+      "available": true,
+      "player": {
+        "player_id": "9754",
+        "full_name": "Quentin Johnston",
+        "first_name": "Quentin",
+        "last_name": "Johnston",
+        "position": "WR",
+        "team": "LAC",
+        "status": "Active",
+        "search_rank": 104,
+        "depth_chart_order": 2,
+        "fantasy_positions": [
+          "WR"
+        ],
+        "active": true,
+        "name": "Quentin Johnston"
+      }
+    },
+    {
+      "count": 652932,
       "available": true,
       "player": {
         "player_id": "7694",
@@ -46403,7 +46409,7 @@
       }
     },
     {
-      "count": 341910,
+      "count": 358056,
       "available": true,
       "player": {
         "player_id": "3271",
@@ -46423,27 +46429,7 @@
       }
     },
     {
-      "count": 324296,
-      "available": false,
-      "player": {
-        "player_id": "8205",
-        "full_name": "Isiah Pacheco",
-        "first_name": "Isiah",
-        "last_name": "Pacheco",
-        "position": "RB",
-        "team": "DET",
-        "status": "Active",
-        "search_rank": 151,
-        "depth_chart_order": 4,
-        "fantasy_positions": [
-          "RB"
-        ],
-        "active": true,
-        "name": "Isiah Pacheco"
-      }
-    },
-    {
-      "count": 320260,
+      "count": 331940,
       "available": false,
       "player": {
         "player_id": "TB",
@@ -46459,7 +46445,7 @@
       }
     },
     {
-      "count": 308520,
+      "count": 319120,
       "available": false,
       "player": {
         "player_id": "12492",
@@ -46479,7 +46465,27 @@
       }
     },
     {
-      "count": 284004,
+      "count": 311528,
+      "available": false,
+      "player": {
+        "player_id": "8205",
+        "full_name": "Isiah Pacheco",
+        "first_name": "Isiah",
+        "last_name": "Pacheco",
+        "position": "RB",
+        "team": "DET",
+        "status": "Active",
+        "search_rank": 151,
+        "depth_chart_order": 4,
+        "fantasy_positions": [
+          "RB"
+        ],
+        "active": true,
+        "name": "Isiah Pacheco"
+      }
+    },
+    {
+      "count": 281897,
       "available": true,
       "player": {
         "player_id": "10218",
@@ -46489,6 +46495,7 @@
         "position": "WR",
         "team": "HOU",
         "status": "Active",
+        "injury_status": "Questionable",
         "search_rank": 679,
         "depth_chart_order": 3,
         "fantasy_positions": [
@@ -46499,7 +46506,7 @@
       }
     },
     {
-      "count": 258055,
+      "count": 267022,
       "available": true,
       "player": {
         "player_id": "4144",
@@ -46519,27 +46526,7 @@
       }
     },
     {
-      "count": 220320,
-      "available": true,
-      "player": {
-        "player_id": "5995",
-        "full_name": "Justice Hill",
-        "first_name": "Justice",
-        "last_name": "Hill",
-        "position": "RB",
-        "team": "BAL",
-        "status": "Active",
-        "search_rank": 220,
-        "depth_chart_order": 2,
-        "fantasy_positions": [
-          "RB"
-        ],
-        "active": true,
-        "name": "Justice Hill"
-      }
-    },
-    {
-      "count": 218688,
+      "count": 227816,
       "available": false,
       "player": {
         "player_id": "12524",
@@ -46559,7 +46546,27 @@
       }
     },
     {
-      "count": 201479,
+      "count": 226755,
+      "available": true,
+      "player": {
+        "player_id": "5995",
+        "full_name": "Justice Hill",
+        "first_name": "Justice",
+        "last_name": "Hill",
+        "position": "RB",
+        "team": "BAL",
+        "status": "Active",
+        "search_rank": 220,
+        "depth_chart_order": 2,
+        "fantasy_positions": [
+          "RB"
+        ],
+        "active": true,
+        "name": "Justice Hill"
+      }
+    },
+    {
+      "count": 207418,
       "available": false,
       "player": {
         "player_id": "GB",
@@ -46575,7 +46582,7 @@
       }
     },
     {
-      "count": 164709,
+      "count": 173781,
       "available": true,
       "player": {
         "player_id": "8134",
@@ -46595,7 +46602,7 @@
       }
     },
     {
-      "count": 164588,
+      "count": 173604,
       "available": true,
       "player": {
         "player_id": "NYJ",
@@ -46611,27 +46618,7 @@
       }
     },
     {
-      "count": 157128,
-      "available": true,
-      "player": {
-        "player_id": "11562",
-        "full_name": "Spencer Rattler",
-        "first_name": "Spencer",
-        "last_name": "Rattler",
-        "position": "QB",
-        "team": "NO",
-        "status": "Active",
-        "search_rank": 686,
-        "depth_chart_order": 1,
-        "fantasy_positions": [
-          "QB"
-        ],
-        "active": true,
-        "name": "Spencer Rattler"
-      }
-    },
-    {
-      "count": 156348,
+      "count": 170451,
       "available": true,
       "player": {
         "player_id": "421",
@@ -46651,27 +46638,7 @@
       }
     },
     {
-      "count": 154868,
-      "available": true,
-      "player": {
-        "player_id": "13414",
-        "full_name": "Kaelon Black",
-        "first_name": "Kaelon",
-        "last_name": "Black",
-        "position": "RB",
-        "team": "SF",
-        "status": "Active",
-        "search_rank": 161,
-        "depth_chart_order": 2,
-        "fantasy_positions": [
-          "RB"
-        ],
-        "active": true,
-        "name": "Kaelon Black"
-      }
-    },
-    {
-      "count": 153544,
+      "count": 164680,
       "available": false,
       "player": {
         "player_id": "13276",
@@ -46691,7 +46658,47 @@
       }
     },
     {
-      "count": 141417,
+      "count": 159776,
+      "available": true,
+      "player": {
+        "player_id": "11562",
+        "full_name": "Spencer Rattler",
+        "first_name": "Spencer",
+        "last_name": "Rattler",
+        "position": "QB",
+        "team": "NO",
+        "status": "Active",
+        "search_rank": 686,
+        "depth_chart_order": 1,
+        "fantasy_positions": [
+          "QB"
+        ],
+        "active": true,
+        "name": "Spencer Rattler"
+      }
+    },
+    {
+      "count": 159775,
+      "available": true,
+      "player": {
+        "player_id": "13414",
+        "full_name": "Kaelon Black",
+        "first_name": "Kaelon",
+        "last_name": "Black",
+        "position": "RB",
+        "team": "SF",
+        "status": "Active",
+        "search_rank": 161,
+        "depth_chart_order": 2,
+        "fantasy_positions": [
+          "RB"
+        ],
+        "active": true,
+        "name": "Kaelon Black"
+      }
+    },
+    {
+      "count": 146238,
       "available": false,
       "player": {
         "player_id": "SF",
@@ -46707,7 +46714,7 @@
       }
     },
     {
-      "count": 134415,
+      "count": 138321,
       "available": true,
       "player": {
         "player_id": "11435",
@@ -46727,7 +46734,7 @@
       }
     },
     {
-      "count": 126944,
+      "count": 136496,
       "available": true,
       "player": {
         "player_id": "1373",
@@ -46747,27 +46754,7 @@
       }
     },
     {
-      "count": 114138,
-      "available": true,
-      "player": {
-        "player_id": "9756",
-        "full_name": "Jordan Addison",
-        "first_name": "Jordan",
-        "last_name": "Addison",
-        "position": "WR",
-        "team": "MIN",
-        "status": "Active",
-        "search_rank": 99,
-        "depth_chart_order": 2,
-        "fantasy_positions": [
-          "WR"
-        ],
-        "active": true,
-        "name": "Jordan Addison"
-      }
-    },
-    {
-      "count": 108387,
+      "count": 117117,
       "available": false,
       "player": {
         "player_id": "12533",
@@ -46787,7 +46774,27 @@
       }
     },
     {
-      "count": 103765,
+      "count": 116505,
+      "available": true,
+      "player": {
+        "player_id": "9756",
+        "full_name": "Jordan Addison",
+        "first_name": "Jordan",
+        "last_name": "Addison",
+        "position": "WR",
+        "team": "MIN",
+        "status": "Active",
+        "search_rank": 99,
+        "depth_chart_order": 2,
+        "fantasy_positions": [
+          "WR"
+        ],
+        "active": true,
+        "name": "Jordan Addison"
+      }
+    },
+    {
+      "count": 109035,
       "available": true,
       "player": {
         "player_id": "HOU",
@@ -46803,27 +46810,7 @@
       }
     },
     {
-      "count": 91098,
-      "available": true,
-      "player": {
-        "player_id": "11762",
-        "full_name": "Anthony Gould",
-        "first_name": "Anthony",
-        "last_name": "Gould",
-        "position": "WR",
-        "team": "IND",
-        "status": "Active",
-        "search_rank": 573,
-        "depth_chart_order": 2,
-        "fantasy_positions": [
-          "WR"
-        ],
-        "active": true,
-        "name": "Anthony Gould"
-      }
-    },
-    {
-      "count": 91062,
+      "count": 98730,
       "available": true,
       "player": {
         "player_id": "12500",
@@ -46843,27 +46830,7 @@
       }
     },
     {
-      "count": 89523,
-      "available": true,
-      "player": {
-        "player_id": "12502",
-        "full_name": "Gunnar Helm",
-        "first_name": "Gunnar",
-        "last_name": "Helm",
-        "position": "TE",
-        "team": "TEN",
-        "status": "Active",
-        "search_rank": 153,
-        "depth_chart_order": 1,
-        "fantasy_positions": [
-          "TE"
-        ],
-        "active": true,
-        "name": "Gunnar Helm"
-      }
-    },
-    {
-      "count": 89500,
+      "count": 95324,
       "available": false,
       "player": {
         "player_id": "9228",
@@ -46883,7 +46850,27 @@
       }
     },
     {
-      "count": 89048,
+      "count": 94584,
+      "available": true,
+      "player": {
+        "player_id": "11762",
+        "full_name": "Anthony Gould",
+        "first_name": "Anthony",
+        "last_name": "Gould",
+        "position": "WR",
+        "team": "IND",
+        "status": "Active",
+        "search_rank": 573,
+        "depth_chart_order": 2,
+        "fantasy_positions": [
+          "WR"
+        ],
+        "active": true,
+        "name": "Anthony Gould"
+      }
+    },
+    {
+      "count": 93512,
       "available": true,
       "player": {
         "player_id": "4147",
@@ -46903,7 +46890,27 @@
       }
     },
     {
-      "count": 81840,
+      "count": 87843,
+      "available": true,
+      "player": {
+        "player_id": "12502",
+        "full_name": "Gunnar Helm",
+        "first_name": "Gunnar",
+        "last_name": "Helm",
+        "position": "TE",
+        "team": "TEN",
+        "status": "Active",
+        "search_rank": 153,
+        "depth_chart_order": 1,
+        "fantasy_positions": [
+          "TE"
+        ],
+        "active": true,
+        "name": "Gunnar Helm"
+      }
+    },
+    {
+      "count": 86310,
       "available": true,
       "player": {
         "player_id": "6865",
@@ -46923,28 +46930,7 @@
       }
     },
     {
-      "count": 81368,
-      "available": false,
-      "player": {
-        "player_id": "7553",
-        "full_name": "Kyle Pitts Sr.",
-        "first_name": "Kyle",
-        "last_name": "Pitts Sr.",
-        "position": "TE",
-        "team": "ATL",
-        "status": "Active",
-        "injury_status": "Questionable",
-        "search_rank": 67,
-        "depth_chart_order": 1,
-        "fantasy_positions": [
-          "TE"
-        ],
-        "active": true,
-        "name": "Kyle Pitts Sr."
-      }
-    },
-    {
-      "count": 81128,
+      "count": 85008,
       "available": true,
       "player": {
         "player_id": "13296",
@@ -46965,7 +46951,7 @@
       }
     },
     {
-      "count": 79779,
+      "count": 84033,
       "available": false,
       "player": {
         "player_id": "4943",
@@ -46985,23 +46971,28 @@
       }
     },
     {
-      "count": 76000,
+      "count": 82915,
       "available": false,
       "player": {
-        "player_id": "SEA",
-        "first_name": "Seattle",
-        "last_name": "Seahawks",
-        "position": "DEF",
-        "team": "SEA",
+        "player_id": "7553",
+        "full_name": "Kyle Pitts Sr.",
+        "first_name": "Kyle",
+        "last_name": "Pitts Sr.",
+        "position": "TE",
+        "team": "ATL",
+        "status": "Active",
+        "injury_status": "Questionable",
+        "search_rank": 67,
+        "depth_chart_order": 1,
         "fantasy_positions": [
-          "DEF"
+          "TE"
         ],
         "active": true,
-        "name": "Seattle Seahawks"
+        "name": "Kyle Pitts Sr."
       }
     },
     {
-      "count": 75420,
+      "count": 82076,
       "available": true,
       "player": {
         "player_id": "NYG",
@@ -47017,7 +47008,80 @@
       }
     },
     {
-      "count": 75392,
+      "count": 79219,
+      "available": true,
+      "player": {
+        "player_id": "11533",
+        "full_name": "Brandon Aubrey",
+        "first_name": "Brandon",
+        "last_name": "Aubrey",
+        "position": "K",
+        "team": "DAL",
+        "status": "Active",
+        "search_rank": 91,
+        "depth_chart_order": 1,
+        "fantasy_positions": [
+          "K"
+        ],
+        "active": true,
+        "name": "Brandon Aubrey"
+      }
+    },
+    {
+      "count": 78380,
+      "available": false,
+      "player": {
+        "player_id": "SEA",
+        "first_name": "Seattle",
+        "last_name": "Seahawks",
+        "position": "DEF",
+        "team": "SEA",
+        "fantasy_positions": [
+          "DEF"
+        ],
+        "active": true,
+        "name": "Seattle Seahawks"
+      }
+    },
+    {
+      "count": 77805,
+      "available": true,
+      "player": {
+        "player_id": "12718",
+        "full_name": "Konata Mumpfield",
+        "first_name": "Konata",
+        "last_name": "Mumpfield",
+        "position": "WR",
+        "team": "LAR",
+        "status": "Active",
+        "injury_status": "Questionable",
+        "search_rank": 678,
+        "depth_chart_order": 1,
+        "fantasy_positions": [
+          "WR"
+        ],
+        "active": true,
+        "name": "Konata Mumpfield"
+      }
+    },
+    {
+      "count": 76116,
+      "available": false,
+      "player": {
+        "player_id": "PIT",
+        "first_name": "Pittsburgh",
+        "last_name": "Steelers",
+        "position": "DEF",
+        "team": "PIT",
+        "fantasy_positions": [
+          "DEF"
+        ],
+        "active": true,
+        "name": "Pittsburgh Steelers"
+      }
+    },
+    {
+      "count": 76024,
       "available": false,
       "player": {
         "player_id": "2133",
@@ -47038,43 +47102,23 @@
       }
     },
     {
-      "count": 74669,
+      "count": 75375,
       "available": true,
       "player": {
-        "player_id": "11533",
-        "full_name": "Brandon Aubrey",
-        "first_name": "Brandon",
-        "last_name": "Aubrey",
-        "position": "K",
-        "team": "DAL",
-        "status": "Active",
-        "search_rank": 91,
-        "depth_chart_order": 1,
-        "fantasy_positions": [
-          "K"
-        ],
-        "active": true,
-        "name": "Brandon Aubrey"
-      }
-    },
-    {
-      "count": 73005,
-      "available": false,
-      "player": {
-        "player_id": "PIT",
-        "first_name": "Pittsburgh",
-        "last_name": "Steelers",
+        "player_id": "NO",
+        "first_name": "New Orleans",
+        "last_name": "Saints",
         "position": "DEF",
-        "team": "PIT",
+        "team": "NO",
         "fantasy_positions": [
           "DEF"
         ],
         "active": true,
-        "name": "Pittsburgh Steelers"
+        "name": "New Orleans Saints"
       }
     },
     {
-      "count": 71020,
+      "count": 75192,
       "available": false,
       "player": {
         "player_id": "12489",
@@ -47094,23 +47138,7 @@
       }
     },
     {
-      "count": 70995,
-      "available": true,
-      "player": {
-        "player_id": "NO",
-        "first_name": "New Orleans",
-        "last_name": "Saints",
-        "position": "DEF",
-        "team": "NO",
-        "fantasy_positions": [
-          "DEF"
-        ],
-        "active": true,
-        "name": "New Orleans Saints"
-      }
-    },
-    {
-      "count": 69648,
+      "count": 74760,
       "available": true,
       "player": {
         "player_id": "7567",
@@ -47131,7 +47159,28 @@
       }
     },
     {
-      "count": 68544,
+      "count": 69624,
+      "available": true,
+      "player": {
+        "player_id": "11625",
+        "full_name": "Adonai Mitchell",
+        "first_name": "Adonai",
+        "last_name": "Mitchell",
+        "position": "WR",
+        "team": "NYJ",
+        "status": "Active",
+        "injury_status": "Questionable",
+        "search_rank": 162,
+        "depth_chart_order": 2,
+        "fantasy_positions": [
+          "WR"
+        ],
+        "active": true,
+        "name": "Adonai Mitchell"
+      }
+    },
+    {
+      "count": 68112,
       "available": true,
       "player": {
         "player_id": "9480",
@@ -47151,47 +47200,7 @@
       }
     },
     {
-      "count": 67880,
-      "available": true,
-      "player": {
-        "player_id": "11625",
-        "full_name": "Adonai Mitchell",
-        "first_name": "Adonai",
-        "last_name": "Mitchell",
-        "position": "WR",
-        "team": "NYJ",
-        "status": "Active",
-        "search_rank": 162,
-        "depth_chart_order": 2,
-        "fantasy_positions": [
-          "WR"
-        ],
-        "active": true,
-        "name": "Adonai Mitchell"
-      }
-    },
-    {
-      "count": 64899,
-      "available": true,
-      "player": {
-        "player_id": "12718",
-        "full_name": "Konata Mumpfield",
-        "first_name": "Konata",
-        "last_name": "Mumpfield",
-        "position": "WR",
-        "team": "LAR",
-        "status": "Active",
-        "search_rank": 678,
-        "depth_chart_order": 1,
-        "fantasy_positions": [
-          "WR"
-        ],
-        "active": true,
-        "name": "Konata Mumpfield"
-      }
-    },
-    {
-      "count": 61230,
+      "count": 64248,
       "available": true,
       "player": {
         "player_id": "11563",
@@ -47211,27 +47220,7 @@
       }
     },
     {
-      "count": 60876,
-      "available": true,
-      "player": {
-        "player_id": "10213",
-        "full_name": "Tre Tucker",
-        "first_name": "Tre",
-        "last_name": "Tucker",
-        "position": "WR",
-        "team": "LV",
-        "status": "Active",
-        "search_rank": 184,
-        "depth_chart_order": 1,
-        "fantasy_positions": [
-          "WR"
-        ],
-        "active": true,
-        "name": "Tre Tucker"
-      }
-    },
-    {
-      "count": 60280,
+      "count": 61890,
       "available": false,
       "player": {
         "player_id": "13287",
@@ -47252,7 +47241,7 @@
       }
     },
     {
-      "count": 58192,
+      "count": 61624,
       "available": false,
       "player": {
         "player_id": "11566",
@@ -47272,7 +47261,7 @@
       }
     },
     {
-      "count": 57099,
+      "count": 60690,
       "available": false,
       "player": {
         "player_id": "CLE",
@@ -47288,7 +47277,27 @@
       }
     },
     {
-      "count": 48256,
+      "count": 60330,
+      "available": true,
+      "player": {
+        "player_id": "10213",
+        "full_name": "Tre Tucker",
+        "first_name": "Tre",
+        "last_name": "Tucker",
+        "position": "WR",
+        "team": "LV",
+        "status": "Active",
+        "search_rank": 184,
+        "depth_chart_order": 1,
+        "fantasy_positions": [
+          "WR"
+        ],
+        "active": true,
+        "name": "Tre Tucker"
+      }
+    },
+    {
+      "count": 55968,
       "available": false,
       "player": {
         "player_id": "11586",
@@ -47308,7 +47317,7 @@
       }
     },
     {
-      "count": 47384,
+      "count": 54744,
       "available": true,
       "player": {
         "player_id": "13545",
@@ -47328,7 +47337,7 @@
       }
     },
     {
-      "count": 47184,
+      "count": 49272,
       "available": true,
       "player": {
         "player_id": "BAL",
@@ -47344,7 +47353,7 @@
       }
     },
     {
-      "count": 46060,
+      "count": 48352,
       "available": true,
       "player": {
         "player_id": "11576",
@@ -47364,7 +47373,7 @@
       }
     },
     {
-      "count": 45567,
+      "count": 48051,
       "available": false,
       "player": {
         "player_id": "13298",
@@ -47384,7 +47393,27 @@
       }
     },
     {
-      "count": 44406,
+      "count": 47768,
+      "available": true,
+      "player": {
+        "player_id": "1433",
+        "full_name": "Brandon McManus",
+        "first_name": "Brandon",
+        "last_name": "McManus",
+        "position": "K",
+        "team": "LAR",
+        "status": "Active",
+        "search_rank": 674,
+        "depth_chart_order": 1,
+        "fantasy_positions": [
+          "K"
+        ],
+        "active": true,
+        "name": "Brandon McManus"
+      }
+    },
+    {
+      "count": 47205,
       "available": true,
       "player": {
         "player_id": "2505",
@@ -47405,67 +47434,7 @@
       }
     },
     {
-      "count": 42880,
-      "available": true,
-      "player": {
-        "player_id": "1433",
-        "full_name": "Brandon McManus",
-        "first_name": "Brandon",
-        "last_name": "McManus",
-        "position": "K",
-        "team": "LAR",
-        "status": "Active",
-        "search_rank": 674,
-        "depth_chart_order": 1,
-        "fantasy_positions": [
-          "K"
-        ],
-        "active": true,
-        "name": "Brandon McManus"
-      }
-    },
-    {
-      "count": 42558,
-      "available": true,
-      "player": {
-        "player_id": "5947",
-        "full_name": "Jakobi Meyers",
-        "first_name": "Jakobi",
-        "last_name": "Meyers",
-        "position": "WR",
-        "team": "JAX",
-        "status": "Active",
-        "search_rank": 77,
-        "depth_chart_order": 1,
-        "fantasy_positions": [
-          "WR"
-        ],
-        "active": true,
-        "name": "Jakobi Meyers"
-      }
-    },
-    {
-      "count": 40528,
-      "available": false,
-      "player": {
-        "player_id": "1166",
-        "full_name": "Kirk Cousins",
-        "first_name": "Kirk",
-        "last_name": "Cousins",
-        "position": "QB",
-        "team": "MIN",
-        "status": "Active",
-        "search_rank": 260,
-        "depth_chart_order": 1,
-        "fantasy_positions": [
-          "QB"
-        ],
-        "active": true,
-        "name": "Kirk Cousins"
-      }
-    },
-    {
-      "count": 39770,
+      "count": 45376,
       "available": false,
       "player": {
         "player_id": "12185",
@@ -47485,7 +47454,7 @@
       }
     },
     {
-      "count": 39470,
+      "count": 43555,
       "available": false,
       "player": {
         "player_id": "6083",
@@ -47505,7 +47474,47 @@
       }
     },
     {
-      "count": 38534,
+      "count": 42384,
+      "available": false,
+      "player": {
+        "player_id": "1166",
+        "full_name": "Kirk Cousins",
+        "first_name": "Kirk",
+        "last_name": "Cousins",
+        "position": "QB",
+        "team": "MIN",
+        "status": "Active",
+        "search_rank": 260,
+        "depth_chart_order": 1,
+        "fantasy_positions": [
+          "QB"
+        ],
+        "active": true,
+        "name": "Kirk Cousins"
+      }
+    },
+    {
+      "count": 40824,
+      "available": true,
+      "player": {
+        "player_id": "5947",
+        "full_name": "Jakobi Meyers",
+        "first_name": "Jakobi",
+        "last_name": "Meyers",
+        "position": "WR",
+        "team": "JAX",
+        "status": "Active",
+        "search_rank": 77,
+        "depth_chart_order": 1,
+        "fantasy_positions": [
+          "WR"
+        ],
+        "active": true,
+        "name": "Jakobi Meyers"
+      }
+    },
+    {
+      "count": 39604,
       "available": true,
       "player": {
         "player_id": "829",
@@ -47525,7 +47534,7 @@
       }
     },
     {
-      "count": 37375,
+      "count": 39410,
       "available": true,
       "player": {
         "player_id": "8110",
@@ -47546,7 +47555,7 @@
       }
     },
     {
-      "count": 36504,
+      "count": 38056,
       "available": false,
       "player": {
         "player_id": "13424",
@@ -47567,7 +47576,7 @@
       }
     },
     {
-      "count": 36228,
+      "count": 36600,
       "available": true,
       "player": {
         "player_id": "11583",
@@ -47587,27 +47596,7 @@
       }
     },
     {
-      "count": 34000,
-      "available": true,
-      "player": {
-        "player_id": "12469",
-        "full_name": "Dylan Sampson",
-        "first_name": "Dylan",
-        "last_name": "Sampson",
-        "position": "RB",
-        "team": "CLE",
-        "status": "Active",
-        "search_rank": 129,
-        "depth_chart_order": 1,
-        "fantasy_positions": [
-          "RB"
-        ],
-        "active": true,
-        "name": "Dylan Sampson"
-      }
-    },
-    {
-      "count": 32916,
+      "count": 34864,
       "available": true,
       "player": {
         "player_id": "11655",
@@ -47627,7 +47616,47 @@
       }
     },
     {
-      "count": 30961,
+      "count": 34074,
+      "available": true,
+      "player": {
+        "player_id": "1264",
+        "full_name": "Justin Tucker",
+        "first_name": "Justin",
+        "last_name": "Tucker",
+        "position": "K",
+        "team": "KC",
+        "status": "Active",
+        "search_rank": 660,
+        "depth_chart_order": 2,
+        "fantasy_positions": [
+          "K"
+        ],
+        "active": true,
+        "name": "Justin Tucker"
+      }
+    },
+    {
+      "count": 33485,
+      "available": true,
+      "player": {
+        "player_id": "12469",
+        "full_name": "Dylan Sampson",
+        "first_name": "Dylan",
+        "last_name": "Sampson",
+        "position": "RB",
+        "team": "CLE",
+        "status": "Active",
+        "search_rank": 129,
+        "depth_chart_order": 1,
+        "fantasy_positions": [
+          "RB"
+        ],
+        "active": true,
+        "name": "Dylan Sampson"
+      }
+    },
+    {
+      "count": 32767,
       "available": true,
       "player": {
         "player_id": "10236",
@@ -47647,23 +47676,7 @@
       }
     },
     {
-      "count": 30600,
-      "available": true,
-      "player": {
-        "player_id": "DET",
-        "first_name": "Detroit",
-        "last_name": "Lions",
-        "position": "DEF",
-        "team": "DET",
-        "fantasy_positions": [
-          "DEF"
-        ],
-        "active": true,
-        "name": "Detroit Lions"
-      }
-    },
-    {
-      "count": 30490,
+      "count": 32750,
       "available": true,
       "player": {
         "player_id": "3155",
@@ -47683,26 +47696,23 @@
       }
     },
     {
-      "count": 29430,
+      "count": 31707,
       "available": true,
       "player": {
-        "player_id": "1264",
-        "full_name": "Justin Tucker",
-        "first_name": "Justin",
-        "last_name": "Tucker",
-        "position": "K",
-        "team": "KC",
-        "status": "Active",
-        "search_rank": 660,
+        "player_id": "DET",
+        "first_name": "Detroit",
+        "last_name": "Lions",
+        "position": "DEF",
+        "team": "DET",
         "fantasy_positions": [
-          "K"
+          "DEF"
         ],
         "active": true,
-        "name": "Justin Tucker"
+        "name": "Detroit Lions"
       }
     },
     {
-      "count": 29428,
+      "count": 29680,
       "available": true,
       "player": {
         "player_id": "NE",
@@ -47718,67 +47728,7 @@
       }
     },
     {
-      "count": 27349,
-      "available": true,
-      "player": {
-        "player_id": "12482",
-        "full_name": "Savion Williams",
-        "first_name": "Savion",
-        "last_name": "Williams",
-        "position": "WR",
-        "team": "GB",
-        "status": "Active",
-        "search_rank": 679,
-        "depth_chart_order": 3,
-        "fantasy_positions": [
-          "WR"
-        ],
-        "active": true,
-        "name": "Savion Williams"
-      }
-    },
-    {
-      "count": 27072,
-      "available": true,
-      "player": {
-        "player_id": "2359",
-        "full_name": "Ameer Abdullah",
-        "first_name": "Ameer",
-        "last_name": "Abdullah",
-        "position": "RB",
-        "team": "JAX",
-        "status": "Active",
-        "search_rank": 599,
-        "depth_chart_order": 2,
-        "fantasy_positions": [
-          "RB"
-        ],
-        "active": true,
-        "name": "Ameer Abdullah"
-      }
-    },
-    {
-      "count": 26790,
-      "available": false,
-      "player": {
-        "player_id": "5850",
-        "full_name": "Josh Jacobs",
-        "first_name": "Josh",
-        "last_name": "Jacobs",
-        "position": "RB",
-        "team": "GB",
-        "status": "Active",
-        "search_rank": 20,
-        "depth_chart_order": 1,
-        "fantasy_positions": [
-          "RB"
-        ],
-        "active": true,
-        "name": "Josh Jacobs"
-      }
-    },
-    {
-      "count": 26685,
+      "count": 28962,
       "available": false,
       "player": {
         "player_id": "13337",
@@ -47798,7 +47748,48 @@
       }
     },
     {
-      "count": 26405,
+      "count": 28660,
+      "available": false,
+      "player": {
+        "player_id": "5850",
+        "full_name": "Josh Jacobs",
+        "first_name": "Josh",
+        "last_name": "Jacobs",
+        "position": "RB",
+        "team": "GB",
+        "status": "Active",
+        "injury_status": "Questionable",
+        "search_rank": 20,
+        "depth_chart_order": 1,
+        "fantasy_positions": [
+          "RB"
+        ],
+        "active": true,
+        "name": "Josh Jacobs"
+      }
+    },
+    {
+      "count": 28301,
+      "available": true,
+      "player": {
+        "player_id": "12482",
+        "full_name": "Savion Williams",
+        "first_name": "Savion",
+        "last_name": "Williams",
+        "position": "WR",
+        "team": "GB",
+        "status": "Active",
+        "search_rank": 679,
+        "depth_chart_order": 3,
+        "fantasy_positions": [
+          "WR"
+        ],
+        "active": true,
+        "name": "Savion Williams"
+      }
+    },
+    {
+      "count": 27735,
       "available": false,
       "player": {
         "player_id": "8132",
@@ -47818,27 +47809,27 @@
       }
     },
     {
-      "count": 24386,
-      "available": true,
+      "count": 25616,
+      "available": false,
       "player": {
-        "player_id": "7002",
-        "full_name": "Juwan Johnson",
-        "first_name": "Juwan",
-        "last_name": "Johnson",
-        "position": "TE",
-        "team": "NO",
+        "player_id": "13269",
+        "full_name": "Fernando Mendoza",
+        "first_name": "Fernando",
+        "last_name": "Mendoza",
+        "position": "QB",
+        "team": "LV",
         "status": "Active",
-        "search_rank": 103,
+        "search_rank": 108,
         "depth_chart_order": 1,
         "fantasy_positions": [
-          "TE"
+          "QB"
         ],
         "active": true,
-        "name": "Juwan Johnson"
+        "name": "Fernando Mendoza"
       }
     },
     {
-      "count": 24269,
+      "count": 25424,
       "available": true,
       "player": {
         "player_id": "8161",
@@ -47859,67 +47850,7 @@
       }
     },
     {
-      "count": 24136,
-      "available": false,
-      "player": {
-        "player_id": "13269",
-        "full_name": "Fernando Mendoza",
-        "first_name": "Fernando",
-        "last_name": "Mendoza",
-        "position": "QB",
-        "team": "LV",
-        "status": "Active",
-        "search_rank": 108,
-        "depth_chart_order": 1,
-        "fantasy_positions": [
-          "QB"
-        ],
-        "active": true,
-        "name": "Fernando Mendoza"
-      }
-    },
-    {
-      "count": 23938,
-      "available": true,
-      "player": {
-        "player_id": "11643",
-        "full_name": "Jaylen Wright",
-        "first_name": "Jaylen",
-        "last_name": "Wright",
-        "position": "RB",
-        "team": "MIA",
-        "status": "Active",
-        "search_rank": 174,
-        "depth_chart_order": 1,
-        "fantasy_positions": [
-          "RB"
-        ],
-        "active": true,
-        "name": "Jaylen Wright"
-      }
-    },
-    {
-      "count": 23424,
-      "available": false,
-      "player": {
-        "player_id": "13281",
-        "full_name": "Jordyn Tyson",
-        "first_name": "Jordyn",
-        "last_name": "Tyson",
-        "position": "WR",
-        "team": "NO",
-        "status": "Active",
-        "search_rank": 62,
-        "depth_chart_order": 3,
-        "fantasy_positions": [
-          "WR"
-        ],
-        "active": true,
-        "name": "Jordyn Tyson"
-      }
-    },
-    {
-      "count": 23093,
+      "count": 24584,
       "available": false,
       "player": {
         "player_id": "11834",
@@ -47939,7 +47870,108 @@
       }
     },
     {
-      "count": 22455,
+      "count": 24402,
+      "available": true,
+      "player": {
+        "player_id": "11643",
+        "full_name": "Jaylen Wright",
+        "first_name": "Jaylen",
+        "last_name": "Wright",
+        "position": "RB",
+        "team": "MIA",
+        "status": "Active",
+        "search_rank": 174,
+        "depth_chart_order": 1,
+        "fantasy_positions": [
+          "RB"
+        ],
+        "active": true,
+        "name": "Jaylen Wright"
+      }
+    },
+    {
+      "count": 24366,
+      "available": true,
+      "player": {
+        "player_id": "7002",
+        "full_name": "Juwan Johnson",
+        "first_name": "Juwan",
+        "last_name": "Johnson",
+        "position": "TE",
+        "team": "NO",
+        "status": "Active",
+        "search_rank": 103,
+        "depth_chart_order": 1,
+        "fantasy_positions": [
+          "TE"
+        ],
+        "active": true,
+        "name": "Juwan Johnson"
+      }
+    },
+    {
+      "count": 23856,
+      "available": false,
+      "player": {
+        "player_id": "13281",
+        "full_name": "Jordyn Tyson",
+        "first_name": "Jordyn",
+        "last_name": "Tyson",
+        "position": "WR",
+        "team": "NO",
+        "status": "Active",
+        "search_rank": 62,
+        "depth_chart_order": 3,
+        "fantasy_positions": [
+          "WR"
+        ],
+        "active": true,
+        "name": "Jordyn Tyson"
+      }
+    },
+    {
+      "count": 23400,
+      "available": true,
+      "player": {
+        "player_id": "12498",
+        "full_name": "Mason Taylor",
+        "first_name": "Mason",
+        "last_name": "Taylor",
+        "position": "TE",
+        "team": "NYJ",
+        "status": "Active",
+        "search_rank": 138,
+        "depth_chart_order": 1,
+        "fantasy_positions": [
+          "TE"
+        ],
+        "active": true,
+        "name": "Mason Taylor"
+      }
+    },
+    {
+      "count": 23149,
+      "available": false,
+      "player": {
+        "player_id": "12495",
+        "full_name": "Ollie Gordon II",
+        "first_name": "Ollie",
+        "last_name": "Gordon II",
+        "position": "RB",
+        "team": "MIA",
+        "status": "Active",
+        "injury_status": "Questionable",
+        "search_rank": 385,
+        "depth_chart_order": 6,
+        "fantasy_positions": [
+          "RB"
+        ],
+        "active": true,
+        "name": "Ollie Gordon II"
+      }
+    },
+    {
+      "count": 23112,
       "available": false,
       "player": {
         "player_id": "9487",
@@ -47960,88 +47992,7 @@
       }
     },
     {
-      "count": 22436,
-      "available": true,
-      "player": {
-        "player_id": "1945",
-        "full_name": "Chris Boswell",
-        "first_name": "Chris",
-        "last_name": "Boswell",
-        "position": "K",
-        "team": "PIT",
-        "status": "Active",
-        "search_rank": 151,
-        "depth_chart_order": 1,
-        "fantasy_positions": [
-          "K"
-        ],
-        "active": true,
-        "name": "Chris Boswell"
-      }
-    },
-    {
-      "count": 21930,
-      "available": true,
-      "player": {
-        "player_id": "12498",
-        "full_name": "Mason Taylor",
-        "first_name": "Mason",
-        "last_name": "Taylor",
-        "position": "TE",
-        "team": "NYJ",
-        "status": "Active",
-        "search_rank": 138,
-        "depth_chart_order": 1,
-        "fantasy_positions": [
-          "TE"
-        ],
-        "active": true,
-        "name": "Mason Taylor"
-      }
-    },
-    {
-      "count": 21448,
-      "available": false,
-      "player": {
-        "player_id": "12495",
-        "full_name": "Ollie Gordon II",
-        "first_name": "Ollie",
-        "last_name": "Gordon II",
-        "position": "RB",
-        "team": "MIA",
-        "status": "Active",
-        "injury_status": "Questionable",
-        "search_rank": 385,
-        "depth_chart_order": 6,
-        "fantasy_positions": [
-          "RB"
-        ],
-        "active": true,
-        "name": "Ollie Gordon II"
-      }
-    },
-    {
-      "count": 21315,
-      "available": false,
-      "player": {
-        "player_id": "3214",
-        "full_name": "Hunter Henry",
-        "first_name": "Hunter",
-        "last_name": "Henry",
-        "position": "TE",
-        "team": "NE",
-        "status": "Active",
-        "search_rank": 92,
-        "depth_chart_order": 1,
-        "fantasy_positions": [
-          "TE"
-        ],
-        "active": true,
-        "name": "Hunter Henry"
-      }
-    },
-    {
-      "count": 21258,
+      "count": 22941,
       "available": false,
       "player": {
         "player_id": "8150",
@@ -48062,27 +48013,7 @@
       }
     },
     {
-      "count": 21240,
-      "available": false,
-      "player": {
-        "player_id": "12490",
-        "full_name": "Bhayshul Tuten",
-        "first_name": "Bhayshul",
-        "last_name": "Tuten",
-        "position": "RB",
-        "team": "JAX",
-        "status": "Active",
-        "search_rank": 44,
-        "depth_chart_order": 1,
-        "fantasy_positions": [
-          "RB"
-        ],
-        "active": true,
-        "name": "Bhayshul Tuten"
-      }
-    },
-    {
-      "count": 21170,
+      "count": 22595,
       "available": true,
       "player": {
         "player_id": "8408",
@@ -48102,47 +48033,28 @@
       }
     },
     {
-      "count": 20436,
-      "available": false,
+      "count": 22104,
+      "available": true,
       "player": {
-        "player_id": "4993",
-        "full_name": "Mike Gesicki",
-        "first_name": "Mike",
-        "last_name": "Gesicki",
-        "position": "TE",
-        "team": "CIN",
-        "status": "Active",
-        "search_rank": 396,
-        "depth_chart_order": 1,
-        "fantasy_positions": [
-          "TE"
-        ],
-        "active": true,
-        "name": "Mike Gesicki"
-      }
-    },
-    {
-      "count": 19835,
-      "available": false,
-      "player": {
-        "player_id": "7021",
-        "full_name": "Rico Dowdle",
-        "first_name": "Rico",
-        "last_name": "Dowdle",
-        "position": "RB",
+        "player_id": "1945",
+        "full_name": "Chris Boswell",
+        "first_name": "Chris",
+        "last_name": "Boswell",
+        "position": "K",
         "team": "PIT",
         "status": "Active",
-        "search_rank": 65,
-        "depth_chart_order": 2,
+        "injury_status": "Questionable",
+        "search_rank": 151,
+        "depth_chart_order": 1,
         "fantasy_positions": [
-          "RB"
+          "K"
         ],
         "active": true,
-        "name": "Rico Dowdle"
+        "name": "Chris Boswell"
       }
     },
     {
-      "count": 19757,
+      "count": 21425,
       "available": false,
       "player": {
         "player_id": "7839",
@@ -48162,29 +48074,130 @@
       }
     },
     {
-      "count": 18954,
-      "available": true,
+      "count": 21368,
+      "available": false,
       "player": {
-        "player_id": "13405",
-        "full_name": "Kaytron Allen",
-        "first_name": "Kaytron",
-        "last_name": "Allen",
+        "player_id": "12490",
+        "full_name": "Bhayshul Tuten",
+        "first_name": "Bhayshul",
+        "last_name": "Tuten",
         "position": "RB",
-        "team": "MIA",
+        "team": "JAX",
         "status": "Active",
-        "search_rank": 157,
-        "depth_chart_order": 2,
+        "injury_status": "Questionable",
+        "search_rank": 44,
+        "depth_chart_order": 1,
         "fantasy_positions": [
           "RB"
         ],
         "active": true,
-        "name": "Kaytron Allen"
+        "name": "Bhayshul Tuten"
+      }
+    },
+    {
+      "count": 21340,
+      "available": false,
+      "player": {
+        "player_id": "4993",
+        "full_name": "Mike Gesicki",
+        "first_name": "Mike",
+        "last_name": "Gesicki",
+        "position": "TE",
+        "team": "CIN",
+        "status": "Active",
+        "search_rank": 396,
+        "depth_chart_order": 1,
+        "fantasy_positions": [
+          "TE"
+        ],
+        "active": true,
+        "name": "Mike Gesicki"
+      }
+    },
+    {
+      "count": 21252,
+      "available": true,
+      "player": {
+        "player_id": "11648",
+        "full_name": "Kedon Slovis",
+        "first_name": "Kedon",
+        "last_name": "Slovis",
+        "position": "QB",
+        "team": "ARI",
+        "status": "Active",
+        "search_rank": 591,
+        "depth_chart_order": 1,
+        "fantasy_positions": [
+          "QB"
+        ],
+        "active": true,
+        "name": "Kedon Slovis"
+      }
+    },
+    {
+      "count": 20870,
+      "available": true,
+      "player": {
+        "player_id": "3678",
+        "full_name": "Wil Lutz",
+        "first_name": "Wil",
+        "last_name": "Lutz",
+        "position": "K",
+        "team": "DEN",
+        "status": "Active",
+        "search_rank": 177,
+        "depth_chart_order": 1,
+        "fantasy_positions": [
+          "K"
+        ],
+        "active": true,
+        "name": "Wil Lutz"
+      }
+    },
+    {
+      "count": 20145,
+      "available": false,
+      "player": {
+        "player_id": "11635",
+        "full_name": "Ladd McConkey",
+        "first_name": "Ladd",
+        "last_name": "McConkey",
+        "position": "WR",
+        "team": "LAC",
+        "status": "Active",
+        "search_rank": 35,
+        "depth_chart_order": 1,
+        "fantasy_positions": [
+          "WR"
+        ],
+        "active": true,
+        "name": "Ladd McConkey"
+      }
+    },
+    {
+      "count": 20034,
+      "available": false,
+      "player": {
+        "player_id": "3214",
+        "full_name": "Hunter Henry",
+        "first_name": "Hunter",
+        "last_name": "Henry",
+        "position": "TE",
+        "team": "NE",
+        "status": "Active",
+        "search_rank": 92,
+        "depth_chart_order": 1,
+        "fantasy_positions": [
+          "TE"
+        ],
+        "active": true,
+        "name": "Hunter Henry"
       }
     }
   ],
   "trending_drops_48h": [
     {
-      "count": 2038393,
+      "count": 2095156,
       "available": false,
       "player": {
         "player_id": "11729",
@@ -48205,7 +48218,7 @@
       }
     },
     {
-      "count": 1155024,
+      "count": 1117116,
       "available": true,
       "player": {
         "player_id": "10219",
@@ -48225,7 +48238,7 @@
       }
     },
     {
-      "count": 635868,
+      "count": 651292,
       "available": false,
       "player": {
         "player_id": "9484",
@@ -48246,7 +48259,7 @@
       }
     },
     {
-      "count": 612213,
+      "count": 644679,
       "available": false,
       "player": {
         "player_id": "CLE",
@@ -48262,7 +48275,7 @@
       }
     },
     {
-      "count": 503016,
+      "count": 520926,
       "available": true,
       "player": {
         "player_id": "LV",
@@ -48278,7 +48291,7 @@
       }
     },
     {
-      "count": 473058,
+      "count": 496602,
       "available": true,
       "player": {
         "player_id": "6130",
@@ -48298,7 +48311,7 @@
       }
     },
     {
-      "count": 455985,
+      "count": 471726,
       "available": true,
       "player": {
         "player_id": "9480",
@@ -48318,7 +48331,7 @@
       }
     },
     {
-      "count": 433904,
+      "count": 463256,
       "available": false,
       "player": {
         "player_id": "8205",
@@ -48338,7 +48351,23 @@
       }
     },
     {
-      "count": 405784,
+      "count": 420618,
+      "available": true,
+      "player": {
+        "player_id": "JAX",
+        "first_name": "Jacksonville",
+        "last_name": "Jaguars",
+        "position": "DEF",
+        "team": "JAX",
+        "fantasy_positions": [
+          "DEF"
+        ],
+        "active": true,
+        "name": "Jacksonville Jaguars"
+      }
+    },
+    {
+      "count": 418000,
       "available": false,
       "player": {
         "player_id": "13269",
@@ -48358,23 +48387,7 @@
       }
     },
     {
-      "count": 397860,
-      "available": true,
-      "player": {
-        "player_id": "JAX",
-        "first_name": "Jacksonville",
-        "last_name": "Jaguars",
-        "position": "DEF",
-        "team": "JAX",
-        "fantasy_positions": [
-          "DEF"
-        ],
-        "active": true,
-        "name": "Jacksonville Jaguars"
-      }
-    },
-    {
-      "count": 335848,
+      "count": 348660,
       "available": true,
       "player": {
         "player_id": "11557",
@@ -48394,7 +48407,7 @@
       }
     },
     {
-      "count": 317355,
+      "count": 324888,
       "available": true,
       "player": {
         "player_id": "11579",
@@ -48414,7 +48427,7 @@
       }
     },
     {
-      "count": 312690,
+      "count": 322658,
       "available": true,
       "player": {
         "player_id": "13322",
@@ -48434,7 +48447,27 @@
       }
     },
     {
-      "count": 308268,
+      "count": 320895,
+      "available": false,
+      "player": {
+        "player_id": "13337",
+        "full_name": "Emmett Johnson",
+        "first_name": "Emmett",
+        "last_name": "Johnson",
+        "position": "RB",
+        "team": "KC",
+        "status": "Active",
+        "search_rank": 113,
+        "depth_chart_order": 2,
+        "fantasy_positions": [
+          "RB"
+        ],
+        "active": true,
+        "name": "Emmett Johnson"
+      }
+    },
+    {
+      "count": 319905,
       "available": true,
       "player": {
         "player_id": "2505",
@@ -48455,7 +48488,7 @@
       }
     },
     {
-      "count": 306696,
+      "count": 316026,
       "available": true,
       "player": {
         "player_id": "11603",
@@ -48475,27 +48508,7 @@
       }
     },
     {
-      "count": 301149,
-      "available": false,
-      "player": {
-        "player_id": "13337",
-        "full_name": "Emmett Johnson",
-        "first_name": "Emmett",
-        "last_name": "Johnson",
-        "position": "RB",
-        "team": "KC",
-        "status": "Active",
-        "search_rank": 113,
-        "depth_chart_order": 2,
-        "fantasy_positions": [
-          "RB"
-        ],
-        "active": true,
-        "name": "Emmett Johnson"
-      }
-    },
-    {
-      "count": 294777,
+      "count": 307566,
       "available": true,
       "player": {
         "player_id": "9482",
@@ -48515,7 +48528,7 @@
       }
     },
     {
-      "count": 290133,
+      "count": 300483,
       "available": true,
       "player": {
         "player_id": "12718",
@@ -48525,6 +48538,7 @@
         "position": "WR",
         "team": "LAR",
         "status": "Active",
+        "injury_status": "Questionable",
         "search_rank": 678,
         "depth_chart_order": 1,
         "fantasy_positions": [
@@ -48535,7 +48549,7 @@
       }
     },
     {
-      "count": 250645,
+      "count": 257870,
       "available": false,
       "player": {
         "player_id": "13285",
@@ -48555,7 +48569,7 @@
       }
     },
     {
-      "count": 245768,
+      "count": 257064,
       "available": true,
       "player": {
         "player_id": "6650",
@@ -48575,7 +48589,7 @@
       }
     },
     {
-      "count": 245394,
+      "count": 256923,
       "available": true,
       "player": {
         "player_id": "11435",
@@ -48595,7 +48609,7 @@
       }
     },
     {
-      "count": 241776,
+      "count": 254520,
       "available": true,
       "player": {
         "player_id": "9502",
@@ -48605,6 +48619,7 @@
         "position": "WR",
         "team": "HOU",
         "status": "Active",
+        "injury_status": "Questionable",
         "search_rank": 187,
         "depth_chart_order": 4,
         "fantasy_positions": [
@@ -48615,7 +48630,7 @@
       }
     },
     {
-      "count": 218466,
+      "count": 236934,
       "available": true,
       "player": {
         "player_id": "DET",
@@ -48631,7 +48646,7 @@
       }
     },
     {
-      "count": 215965,
+      "count": 227990,
       "available": false,
       "player": {
         "player_id": "6083",
@@ -48651,7 +48666,7 @@
       }
     },
     {
-      "count": 203824,
+      "count": 219528,
       "available": true,
       "player": {
         "player_id": "11539",
@@ -48671,27 +48686,7 @@
       }
     },
     {
-      "count": 193320,
-      "available": true,
-      "player": {
-        "player_id": "12491",
-        "full_name": "Corey Kiner",
-        "first_name": "Corey",
-        "last_name": "Kiner",
-        "position": "RB",
-        "team": "NE",
-        "status": "Active",
-        "search_rank": 487,
-        "depth_chart_order": 2,
-        "fantasy_positions": [
-          "RB"
-        ],
-        "active": true,
-        "name": "Corey Kiner"
-      }
-    },
-    {
-      "count": 193032,
+      "count": 205872,
       "available": true,
       "player": {
         "player_id": "4035",
@@ -48711,47 +48706,27 @@
       }
     },
     {
-      "count": 192724,
+      "count": 204222,
       "available": true,
       "player": {
-        "player_id": "13421",
-        "full_name": "Eli Raridon",
-        "first_name": "Eli",
-        "last_name": "Raridon",
-        "position": "TE",
+        "player_id": "12491",
+        "full_name": "Corey Kiner",
+        "first_name": "Corey",
+        "last_name": "Kiner",
+        "position": "RB",
         "team": "NE",
         "status": "Active",
-        "search_rank": 363,
+        "search_rank": 487,
         "depth_chart_order": 2,
         "fantasy_positions": [
-          "TE"
+          "RB"
         ],
         "active": true,
-        "name": "Eli Raridon"
+        "name": "Corey Kiner"
       }
     },
     {
-      "count": 190442,
-      "available": true,
-      "player": {
-        "player_id": "8135",
-        "full_name": "Treylon Burks",
-        "first_name": "Treylon",
-        "last_name": "Burks",
-        "position": "WR",
-        "team": "WAS",
-        "status": "Active",
-        "search_rank": 679,
-        "depth_chart_order": 2,
-        "fantasy_positions": [
-          "WR"
-        ],
-        "active": true,
-        "name": "Treylon Burks"
-      }
-    },
-    {
-      "count": 189420,
+      "count": 201558,
       "available": false,
       "player": {
         "player_id": "2020",
@@ -48771,7 +48746,47 @@
       }
     },
     {
-      "count": 183789,
+      "count": 196721,
+      "available": true,
+      "player": {
+        "player_id": "13421",
+        "full_name": "Eli Raridon",
+        "first_name": "Eli",
+        "last_name": "Raridon",
+        "position": "TE",
+        "team": "NE",
+        "status": "Active",
+        "search_rank": 363,
+        "depth_chart_order": 2,
+        "fantasy_positions": [
+          "TE"
+        ],
+        "active": true,
+        "name": "Eli Raridon"
+      }
+    },
+    {
+      "count": 195398,
+      "available": true,
+      "player": {
+        "player_id": "8135",
+        "full_name": "Treylon Burks",
+        "first_name": "Treylon",
+        "last_name": "Burks",
+        "position": "WR",
+        "team": "WAS",
+        "status": "Active",
+        "search_rank": 679,
+        "depth_chart_order": 2,
+        "fantasy_positions": [
+          "WR"
+        ],
+        "active": true,
+        "name": "Treylon Burks"
+      }
+    },
+    {
+      "count": 191187,
       "available": true,
       "player": {
         "player_id": "5012",
@@ -48791,7 +48806,7 @@
       }
     },
     {
-      "count": 174680,
+      "count": 181911,
       "available": true,
       "player": {
         "player_id": "CHI",
@@ -48807,47 +48822,7 @@
       }
     },
     {
-      "count": 170545,
-      "available": false,
-      "player": {
-        "player_id": "7042",
-        "full_name": "Tyler Bass",
-        "first_name": "Tyler",
-        "last_name": "Bass",
-        "position": "K",
-        "team": "BUF",
-        "status": "Active",
-        "search_rank": 288,
-        "depth_chart_order": 1,
-        "fantasy_positions": [
-          "K"
-        ],
-        "active": true,
-        "name": "Tyler Bass"
-      }
-    },
-    {
-      "count": 164896,
-      "available": false,
-      "player": {
-        "player_id": "13281",
-        "full_name": "Jordyn Tyson",
-        "first_name": "Jordyn",
-        "last_name": "Tyson",
-        "position": "WR",
-        "team": "NO",
-        "status": "Active",
-        "search_rank": 62,
-        "depth_chart_order": 3,
-        "fantasy_positions": [
-          "WR"
-        ],
-        "active": true,
-        "name": "Jordyn Tyson"
-      }
-    },
-    {
-      "count": 161032,
+      "count": 180440,
       "available": true,
       "player": {
         "player_id": "12472",
@@ -48867,7 +48842,47 @@
       }
     },
     {
-      "count": 157920,
+      "count": 178710,
+      "available": false,
+      "player": {
+        "player_id": "7042",
+        "full_name": "Tyler Bass",
+        "first_name": "Tyler",
+        "last_name": "Bass",
+        "position": "K",
+        "team": "BUF",
+        "status": "Active",
+        "search_rank": 288,
+        "depth_chart_order": 1,
+        "fantasy_positions": [
+          "K"
+        ],
+        "active": true,
+        "name": "Tyler Bass"
+      }
+    },
+    {
+      "count": 177192,
+      "available": false,
+      "player": {
+        "player_id": "13281",
+        "full_name": "Jordyn Tyson",
+        "first_name": "Jordyn",
+        "last_name": "Tyson",
+        "position": "WR",
+        "team": "NO",
+        "status": "Active",
+        "search_rank": 62,
+        "depth_chart_order": 3,
+        "fantasy_positions": [
+          "WR"
+        ],
+        "active": true,
+        "name": "Jordyn Tyson"
+      }
+    },
+    {
+      "count": 162960,
       "available": true,
       "player": {
         "player_id": "9225",
@@ -48887,7 +48902,7 @@
       }
     },
     {
-      "count": 151768,
+      "count": 160408,
       "available": false,
       "player": {
         "player_id": "12524",
@@ -48907,7 +48922,7 @@
       }
     },
     {
-      "count": 144475,
+      "count": 154005,
       "available": true,
       "player": {
         "player_id": "12469",
@@ -48927,7 +48942,7 @@
       }
     },
     {
-      "count": 144172,
+      "count": 151116,
       "available": false,
       "player": {
         "player_id": "11834",
@@ -48947,7 +48962,7 @@
       }
     },
     {
-      "count": 142256,
+      "count": 150144,
       "available": true,
       "player": {
         "player_id": "11783",
@@ -48967,7 +48982,7 @@
       }
     },
     {
-      "count": 135300,
+      "count": 144642,
       "available": true,
       "player": {
         "player_id": "5892",
@@ -48988,7 +49003,7 @@
       }
     },
     {
-      "count": 131598,
+      "count": 136962,
       "available": true,
       "player": {
         "player_id": "6783",
@@ -49008,27 +49023,44 @@
       }
     },
     {
-      "count": 125552,
+      "count": 133952,
       "available": true,
       "player": {
-        "player_id": "6918",
-        "full_name": "Salvon Ahmed",
-        "first_name": "Salvon",
-        "last_name": "Ahmed",
-        "position": "RB",
-        "team": "CHI",
+        "player_id": "11625",
+        "full_name": "Adonai Mitchell",
+        "first_name": "Adonai",
+        "last_name": "Mitchell",
+        "position": "WR",
+        "team": "NYJ",
         "status": "Active",
-        "search_rank": 528,
+        "injury_status": "Questionable",
+        "search_rank": 162,
         "depth_chart_order": 2,
         "fantasy_positions": [
-          "RB"
+          "WR"
         ],
         "active": true,
-        "name": "Salvon Ahmed"
+        "name": "Adonai Mitchell"
       }
     },
     {
-      "count": 124968,
+      "count": 131885,
+      "available": true,
+      "player": {
+        "player_id": "HOU",
+        "first_name": "Houston",
+        "last_name": "Texans",
+        "position": "DEF",
+        "team": "HOU",
+        "fantasy_positions": [
+          "DEF"
+        ],
+        "active": true,
+        "name": "Houston Texans"
+      }
+    },
+    {
+      "count": 131816,
       "available": false,
       "player": {
         "player_id": "13294",
@@ -49048,63 +49080,27 @@
       }
     },
     {
-      "count": 124864,
+      "count": 129864,
       "available": true,
       "player": {
-        "player_id": "11625",
-        "full_name": "Adonai Mitchell",
-        "first_name": "Adonai",
-        "last_name": "Mitchell",
-        "position": "WR",
-        "team": "NYJ",
+        "player_id": "6918",
+        "full_name": "Salvon Ahmed",
+        "first_name": "Salvon",
+        "last_name": "Ahmed",
+        "position": "RB",
+        "team": "CHI",
         "status": "Active",
-        "search_rank": 162,
+        "search_rank": 528,
         "depth_chart_order": 2,
         "fantasy_positions": [
-          "WR"
+          "RB"
         ],
         "active": true,
-        "name": "Adonai Mitchell"
+        "name": "Salvon Ahmed"
       }
     },
     {
-      "count": 123540,
-      "available": true,
-      "player": {
-        "player_id": "HOU",
-        "first_name": "Houston",
-        "last_name": "Texans",
-        "position": "DEF",
-        "team": "HOU",
-        "fantasy_positions": [
-          "DEF"
-        ],
-        "active": true,
-        "name": "Houston Texans"
-      }
-    },
-    {
-      "count": 122192,
-      "available": false,
-      "player": {
-        "player_id": "13276",
-        "full_name": "Omar Cooper Jr.",
-        "first_name": "Omar",
-        "last_name": "Cooper Jr.",
-        "position": "WR",
-        "team": "NYJ",
-        "status": "Active",
-        "search_rank": 151,
-        "depth_chart_order": 3,
-        "fantasy_positions": [
-          "WR"
-        ],
-        "active": true,
-        "name": "Omar Cooper Jr."
-      }
-    },
-    {
-      "count": 120897,
+      "count": 128556,
       "available": true,
       "player": {
         "player_id": "3271",
@@ -49124,47 +49120,27 @@
       }
     },
     {
-      "count": 116642,
-      "available": true,
+      "count": 125968,
+      "available": false,
       "player": {
-        "player_id": "13394",
-        "full_name": "Josh Cameron",
-        "first_name": "Josh",
-        "last_name": "Cameron",
+        "player_id": "13276",
+        "full_name": "Omar Cooper Jr.",
+        "first_name": "Omar",
+        "last_name": "Cooper Jr.",
         "position": "WR",
-        "team": "JAX",
+        "team": "NYJ",
         "status": "Active",
-        "search_rank": 656,
-        "depth_chart_order": 2,
+        "search_rank": 151,
+        "depth_chart_order": 3,
         "fantasy_positions": [
           "WR"
         ],
         "active": true,
-        "name": "Josh Cameron"
+        "name": "Omar Cooper Jr."
       }
     },
     {
-      "count": 115443,
-      "available": true,
-      "player": {
-        "player_id": "9511",
-        "full_name": "Keaton Mitchell",
-        "first_name": "Keaton",
-        "last_name": "Mitchell",
-        "position": "RB",
-        "team": "LAC",
-        "status": "Active",
-        "search_rank": 148,
-        "depth_chart_order": 2,
-        "fantasy_positions": [
-          "RB"
-        ],
-        "active": true,
-        "name": "Keaton Mitchell"
-      }
-    },
-    {
-      "count": 112364,
+      "count": 121800,
       "available": false,
       "player": {
         "player_id": "7553",
@@ -49185,7 +49161,47 @@
       }
     },
     {
-      "count": 111968,
+      "count": 121688,
+      "available": true,
+      "player": {
+        "player_id": "13394",
+        "full_name": "Josh Cameron",
+        "first_name": "Josh",
+        "last_name": "Cameron",
+        "position": "WR",
+        "team": "JAX",
+        "status": "Active",
+        "search_rank": 656,
+        "depth_chart_order": 2,
+        "fantasy_positions": [
+          "WR"
+        ],
+        "active": true,
+        "name": "Josh Cameron"
+      }
+    },
+    {
+      "count": 120807,
+      "available": true,
+      "player": {
+        "player_id": "9511",
+        "full_name": "Keaton Mitchell",
+        "first_name": "Keaton",
+        "last_name": "Mitchell",
+        "position": "RB",
+        "team": "LAC",
+        "status": "Active",
+        "search_rank": 148,
+        "depth_chart_order": 2,
+        "fantasy_positions": [
+          "RB"
+        ],
+        "active": true,
+        "name": "Keaton Mitchell"
+      }
+    },
+    {
+      "count": 116640,
       "available": false,
       "player": {
         "player_id": "1166",
@@ -49205,7 +49221,7 @@
       }
     },
     {
-      "count": 109935,
+      "count": 115345,
       "available": false,
       "player": {
         "player_id": "7021",
@@ -49225,7 +49241,7 @@
       }
     },
     {
-      "count": 106884,
+      "count": 114732,
       "available": true,
       "player": {
         "player_id": "12540",
@@ -49237,7 +49253,7 @@
         "status": "Inactive",
         "injury_status": "IR",
         "search_rank": 175,
-        "depth_chart_order": 6,
+        "depth_chart_order": 9,
         "fantasy_positions": [
           "WR"
         ],
@@ -49246,7 +49262,7 @@
       }
     },
     {
-      "count": 106722,
+      "count": 114417,
       "available": true,
       "player": {
         "player_id": "11624",
@@ -49266,7 +49282,7 @@
       }
     },
     {
-      "count": 103912,
+      "count": 111128,
       "available": true,
       "player": {
         "player_id": "8121",
@@ -49286,7 +49302,7 @@
       }
     },
     {
-      "count": 100917,
+      "count": 106857,
       "available": true,
       "player": {
         "player_id": "11637",
@@ -49306,7 +49322,7 @@
       }
     },
     {
-      "count": 100812,
+      "count": 106352,
       "available": false,
       "player": {
         "player_id": "4993",
@@ -49326,7 +49342,7 @@
       }
     },
     {
-      "count": 99459,
+      "count": 105048,
       "available": true,
       "player": {
         "player_id": "11581",
@@ -49346,7 +49362,7 @@
       }
     },
     {
-      "count": 98010,
+      "count": 101601,
       "available": true,
       "player": {
         "player_id": "421",
@@ -49366,7 +49382,7 @@
       }
     },
     {
-      "count": 95760,
+      "count": 101400,
       "available": true,
       "player": {
         "player_id": "1264",
@@ -49377,6 +49393,7 @@
         "team": "KC",
         "status": "Active",
         "search_rank": 660,
+        "depth_chart_order": 2,
         "fantasy_positions": [
           "K"
         ],
@@ -49385,47 +49402,7 @@
       }
     },
     {
-      "count": 95346,
-      "available": true,
-      "player": {
-        "player_id": "2359",
-        "full_name": "Ameer Abdullah",
-        "first_name": "Ameer",
-        "last_name": "Abdullah",
-        "position": "RB",
-        "team": "JAX",
-        "status": "Active",
-        "search_rank": 599,
-        "depth_chart_order": 2,
-        "fantasy_positions": [
-          "RB"
-        ],
-        "active": true,
-        "name": "Ameer Abdullah"
-      }
-    },
-    {
-      "count": 94012,
-      "available": true,
-      "player": {
-        "player_id": "1479",
-        "full_name": "Keenan Allen",
-        "first_name": "Keenan",
-        "last_name": "Allen",
-        "position": "WR",
-        "team": "SF",
-        "status": "Active",
-        "search_rank": 180,
-        "depth_chart_order": 3,
-        "fantasy_positions": [
-          "WR"
-        ],
-        "active": true,
-        "name": "Keenan Allen"
-      }
-    },
-    {
-      "count": 92115,
+      "count": 98784,
       "available": false,
       "player": {
         "player_id": "5045",
@@ -49445,7 +49422,7 @@
       }
     },
     {
-      "count": 91536,
+      "count": 98192,
       "available": false,
       "player": {
         "player_id": "12545",
@@ -49466,27 +49443,67 @@
       }
     },
     {
-      "count": 88640,
+      "count": 97564,
       "available": true,
       "player": {
-        "player_id": "4147",
-        "full_name": "Samaje Perine",
-        "first_name": "Samaje",
-        "last_name": "Perine",
-        "position": "RB",
-        "team": "CIN",
+        "player_id": "1479",
+        "full_name": "Keenan Allen",
+        "first_name": "Keenan",
+        "last_name": "Allen",
+        "position": "WR",
+        "team": "SF",
         "status": "Active",
-        "search_rank": 456,
+        "search_rank": 180,
+        "depth_chart_order": 3,
+        "fantasy_positions": [
+          "WR"
+        ],
+        "active": true,
+        "name": "Keenan Allen"
+      }
+    },
+    {
+      "count": 96801,
+      "available": true,
+      "player": {
+        "player_id": "2359",
+        "full_name": "Ameer Abdullah",
+        "first_name": "Ameer",
+        "last_name": "Abdullah",
+        "position": "RB",
+        "team": "JAX",
+        "status": "Active",
+        "search_rank": 599,
         "depth_chart_order": 2,
         "fantasy_positions": [
           "RB"
         ],
         "active": true,
-        "name": "Samaje Perine"
+        "name": "Ameer Abdullah"
       }
     },
     {
-      "count": 86280,
+      "count": 92241,
+      "available": true,
+      "player": {
+        "player_id": "5995",
+        "full_name": "Justice Hill",
+        "first_name": "Justice",
+        "last_name": "Hill",
+        "position": "RB",
+        "team": "BAL",
+        "status": "Active",
+        "search_rank": 220,
+        "depth_chart_order": 2,
+        "fantasy_positions": [
+          "RB"
+        ],
+        "active": true,
+        "name": "Justice Hill"
+      }
+    },
+    {
+      "count": 91496,
       "available": true,
       "player": {
         "player_id": "13296",
@@ -49507,27 +49524,27 @@
       }
     },
     {
-      "count": 85392,
+      "count": 91036,
       "available": true,
       "player": {
-        "player_id": "5995",
-        "full_name": "Justice Hill",
-        "first_name": "Justice",
-        "last_name": "Hill",
+        "player_id": "4147",
+        "full_name": "Samaje Perine",
+        "first_name": "Samaje",
+        "last_name": "Perine",
         "position": "RB",
-        "team": "BAL",
+        "team": "CIN",
         "status": "Active",
-        "search_rank": 220,
+        "search_rank": 456,
         "depth_chart_order": 2,
         "fantasy_positions": [
           "RB"
         ],
         "active": true,
-        "name": "Justice Hill"
+        "name": "Samaje Perine"
       }
     },
     {
-      "count": 81792,
+      "count": 85410,
       "available": true,
       "player": {
         "player_id": "11630",
@@ -49547,7 +49564,7 @@
       }
     },
     {
-      "count": 81584,
+      "count": 84792,
       "available": true,
       "player": {
         "player_id": "12499",
@@ -49567,27 +49584,7 @@
       }
     },
     {
-      "count": 81552,
-      "available": true,
-      "player": {
-        "player_id": "4037",
-        "full_name": "Chris Godwin Jr.",
-        "first_name": "Chris",
-        "last_name": "Godwin Jr.",
-        "position": "WR",
-        "team": "TB",
-        "status": "Active",
-        "search_rank": 88,
-        "depth_chart_order": 6,
-        "fantasy_positions": [
-          "WR"
-        ],
-        "active": true,
-        "name": "Chris Godwin Jr."
-      }
-    },
-    {
-      "count": 79079,
+      "count": 84777,
       "available": false,
       "player": {
         "player_id": "12495",
@@ -49608,7 +49605,27 @@
       }
     },
     {
-      "count": 78664,
+      "count": 84342,
+      "available": true,
+      "player": {
+        "player_id": "4037",
+        "full_name": "Chris Godwin Jr.",
+        "first_name": "Chris",
+        "last_name": "Godwin Jr.",
+        "position": "WR",
+        "team": "TB",
+        "status": "Active",
+        "search_rank": 88,
+        "depth_chart_order": 6,
+        "fantasy_positions": [
+          "WR"
+        ],
+        "active": true,
+        "name": "Chris Godwin Jr."
+      }
+    },
+    {
+      "count": 83432,
       "available": false,
       "player": {
         "player_id": "13424",
@@ -49629,27 +49646,7 @@
       }
     },
     {
-      "count": 74492,
-      "available": true,
-      "player": {
-        "player_id": "12520",
-        "full_name": "Xavier Restrepo",
-        "first_name": "Xavier",
-        "last_name": "Restrepo",
-        "position": "WR",
-        "team": "TEN",
-        "status": "Active",
-        "search_rank": 633,
-        "depth_chart_order": 4,
-        "fantasy_positions": [
-          "WR"
-        ],
-        "active": true,
-        "name": "Xavier Restrepo"
-      }
-    },
-    {
-      "count": 74070,
+      "count": 79623,
       "available": false,
       "player": {
         "player_id": "13286",
@@ -49670,7 +49667,27 @@
       }
     },
     {
-      "count": 72892,
+      "count": 75820,
+      "available": true,
+      "player": {
+        "player_id": "12520",
+        "full_name": "Xavier Restrepo",
+        "first_name": "Xavier",
+        "last_name": "Restrepo",
+        "position": "WR",
+        "team": "TEN",
+        "status": "Active",
+        "search_rank": 633,
+        "depth_chart_order": 4,
+        "fantasy_positions": [
+          "WR"
+        ],
+        "active": true,
+        "name": "Xavier Restrepo"
+      }
+    },
+    {
+      "count": 75488,
       "available": true,
       "player": {
         "player_id": "11577",
@@ -49690,27 +49707,7 @@
       }
     },
     {
-      "count": 70965,
-      "available": true,
-      "player": {
-        "player_id": "9506",
-        "full_name": "Sean Tucker",
-        "first_name": "Sean",
-        "last_name": "Tucker",
-        "position": "RB",
-        "team": "TB",
-        "status": "Active",
-        "search_rank": 155,
-        "depth_chart_order": 3,
-        "fantasy_positions": [
-          "RB"
-        ],
-        "active": true,
-        "name": "Sean Tucker"
-      }
-    },
-    {
-      "count": 68008,
+      "count": 72408,
       "available": true,
       "player": {
         "player_id": "7567",
@@ -49731,7 +49728,27 @@
       }
     },
     {
-      "count": 65612,
+      "count": 70947,
+      "available": false,
+      "player": {
+        "player_id": "9506",
+        "full_name": "Sean Tucker",
+        "first_name": "Sean",
+        "last_name": "Tucker",
+        "position": "RB",
+        "team": "TB",
+        "status": "Active",
+        "search_rank": 155,
+        "depth_chart_order": 3,
+        "fantasy_positions": [
+          "RB"
+        ],
+        "active": true,
+        "name": "Sean Tucker"
+      }
+    },
+    {
+      "count": 68096,
       "available": true,
       "player": {
         "player_id": "13545",
@@ -49751,7 +49768,7 @@
       }
     },
     {
-      "count": 63546,
+      "count": 67836,
       "available": true,
       "player": {
         "player_id": "4039",
@@ -49771,27 +49788,7 @@
       }
     },
     {
-      "count": 62307,
-      "available": true,
-      "player": {
-        "player_id": "11533",
-        "full_name": "Brandon Aubrey",
-        "first_name": "Brandon",
-        "last_name": "Aubrey",
-        "position": "K",
-        "team": "DAL",
-        "status": "Active",
-        "search_rank": 91,
-        "depth_chart_order": 1,
-        "fantasy_positions": [
-          "K"
-        ],
-        "active": true,
-        "name": "Brandon Aubrey"
-      }
-    },
-    {
-      "count": 62199,
+      "count": 66636,
       "available": true,
       "player": {
         "player_id": "9756",
@@ -49811,23 +49808,27 @@
       }
     },
     {
-      "count": 61858,
+      "count": 65737,
       "available": true,
       "player": {
-        "player_id": "CAR",
-        "first_name": "Carolina",
-        "last_name": "Panthers",
-        "position": "DEF",
-        "team": "CAR",
+        "player_id": "11533",
+        "full_name": "Brandon Aubrey",
+        "first_name": "Brandon",
+        "last_name": "Aubrey",
+        "position": "K",
+        "team": "DAL",
+        "status": "Active",
+        "search_rank": 91,
+        "depth_chart_order": 1,
         "fantasy_positions": [
-          "DEF"
+          "K"
         ],
         "active": true,
-        "name": "Carolina Panthers"
+        "name": "Brandon Aubrey"
       }
     },
     {
-      "count": 60905,
+      "count": 65085,
       "available": true,
       "player": {
         "player_id": "2747",
@@ -49847,27 +49848,23 @@
       }
     },
     {
-      "count": 60904,
-      "available": false,
+      "count": 65036,
+      "available": true,
       "player": {
-        "player_id": "11566",
-        "full_name": "Jayden Daniels",
-        "first_name": "Jayden",
-        "last_name": "Daniels",
-        "position": "QB",
-        "team": "WAS",
-        "status": "Active",
-        "search_rank": 20,
-        "depth_chart_order": 1,
+        "player_id": "CAR",
+        "first_name": "Carolina",
+        "last_name": "Panthers",
+        "position": "DEF",
+        "team": "CAR",
         "fantasy_positions": [
-          "QB"
+          "DEF"
         ],
         "active": true,
-        "name": "Jayden Daniels"
+        "name": "Carolina Panthers"
       }
     },
     {
-      "count": 60011,
+      "count": 64512,
       "available": false,
       "player": {
         "player_id": "9758",
@@ -49887,7 +49884,47 @@
       }
     },
     {
-      "count": 59227,
+      "count": 64278,
+      "available": true,
+      "player": {
+        "player_id": "12787",
+        "full_name": "Josh Williams",
+        "first_name": "Josh",
+        "last_name": "Williams",
+        "position": "RB",
+        "team": "TB",
+        "status": "Active",
+        "search_rank": 655,
+        "depth_chart_order": 2,
+        "fantasy_positions": [
+          "RB"
+        ],
+        "active": true,
+        "name": "Josh Williams"
+      }
+    },
+    {
+      "count": 63872,
+      "available": false,
+      "player": {
+        "player_id": "11566",
+        "full_name": "Jayden Daniels",
+        "first_name": "Jayden",
+        "last_name": "Daniels",
+        "position": "QB",
+        "team": "WAS",
+        "status": "Active",
+        "search_rank": 20,
+        "depth_chart_order": 1,
+        "fantasy_positions": [
+          "QB"
+        ],
+        "active": true,
+        "name": "Jayden Daniels"
+      }
+    },
+    {
+      "count": 63189,
       "available": true,
       "player": {
         "player_id": "13414",
@@ -49907,27 +49944,27 @@
       }
     },
     {
-      "count": 57654,
-      "available": true,
+      "count": 62211,
+      "available": false,
       "player": {
-        "player_id": "10226",
-        "full_name": "Andrei Iosivas",
-        "first_name": "Andrei",
-        "last_name": "Iosivas",
-        "position": "WR",
-        "team": "CIN",
+        "player_id": "3214",
+        "full_name": "Hunter Henry",
+        "first_name": "Hunter",
+        "last_name": "Henry",
+        "position": "TE",
+        "team": "NE",
         "status": "Active",
-        "search_rank": 503,
-        "depth_chart_order": 3,
+        "search_rank": 92,
+        "depth_chart_order": 1,
         "fantasy_positions": [
-          "WR"
+          "TE"
         ],
         "active": true,
-        "name": "Andrei Iosivas"
+        "name": "Hunter Henry"
       }
     },
     {
-      "count": 57400,
+      "count": 61944,
       "available": true,
       "player": {
         "player_id": "11610",
@@ -49948,87 +49985,7 @@
       }
     },
     {
-      "count": 57375,
-      "available": false,
-      "player": {
-        "player_id": "3214",
-        "full_name": "Hunter Henry",
-        "first_name": "Hunter",
-        "last_name": "Henry",
-        "position": "TE",
-        "team": "NE",
-        "status": "Active",
-        "search_rank": 92,
-        "depth_chart_order": 1,
-        "fantasy_positions": [
-          "TE"
-        ],
-        "active": true,
-        "name": "Hunter Henry"
-      }
-    },
-    {
-      "count": 56250,
-      "available": true,
-      "player": {
-        "player_id": "12787",
-        "full_name": "Josh Williams",
-        "first_name": "Josh",
-        "last_name": "Williams",
-        "position": "RB",
-        "team": "TB",
-        "status": "Active",
-        "search_rank": 655,
-        "depth_chart_order": 2,
-        "fantasy_positions": [
-          "RB"
-        ],
-        "active": true,
-        "name": "Josh Williams"
-      }
-    },
-    {
-      "count": 55116,
-      "available": false,
-      "player": {
-        "player_id": "11628",
-        "full_name": "Marvin Harrison Jr.",
-        "first_name": "Marvin",
-        "last_name": "Harrison Jr.",
-        "position": "WR",
-        "team": "HOU",
-        "status": "Active",
-        "search_rank": 73,
-        "depth_chart_order": 2,
-        "fantasy_positions": [
-          "WR"
-        ],
-        "active": true,
-        "name": "Marvin Harrison Jr."
-      }
-    },
-    {
-      "count": 54495,
-      "available": false,
-      "player": {
-        "player_id": "9500",
-        "full_name": "Josh Downs",
-        "first_name": "Josh",
-        "last_name": "Downs",
-        "position": "WR",
-        "team": "KC",
-        "status": "Active",
-        "search_rank": 111,
-        "depth_chart_order": 2,
-        "fantasy_positions": [
-          "WR"
-        ],
-        "active": true,
-        "name": "Josh Downs"
-      }
-    },
-    {
-      "count": 54042,
+      "count": 60078,
       "available": false,
       "player": {
         "player_id": "12534",
@@ -50048,7 +50005,103 @@
       }
     },
     {
-      "count": 51882,
+      "count": 59040,
+      "available": true,
+      "player": {
+        "player_id": "10226",
+        "full_name": "Andrei Iosivas",
+        "first_name": "Andrei",
+        "last_name": "Iosivas",
+        "position": "WR",
+        "team": "CIN",
+        "status": "Active",
+        "search_rank": 503,
+        "depth_chart_order": 3,
+        "fantasy_positions": [
+          "WR"
+        ],
+        "active": true,
+        "name": "Andrei Iosivas"
+      }
+    },
+    {
+      "count": 57905,
+      "available": false,
+      "player": {
+        "player_id": "9500",
+        "full_name": "Josh Downs",
+        "first_name": "Josh",
+        "last_name": "Downs",
+        "position": "WR",
+        "team": "KC",
+        "status": "Active",
+        "search_rank": 111,
+        "depth_chart_order": 2,
+        "fantasy_positions": [
+          "WR"
+        ],
+        "active": true,
+        "name": "Josh Downs"
+      }
+    },
+    {
+      "count": 57252,
+      "available": true,
+      "player": {
+        "player_id": "11628",
+        "full_name": "Marvin Harrison Jr.",
+        "first_name": "Marvin",
+        "last_name": "Harrison Jr.",
+        "position": "WR",
+        "team": "HOU",
+        "status": "Active",
+        "search_rank": 73,
+        "depth_chart_order": 2,
+        "fantasy_positions": [
+          "WR"
+        ],
+        "active": true,
+        "name": "Marvin Harrison Jr."
+      }
+    },
+    {
+      "count": 56280,
+      "available": true,
+      "player": {
+        "player_id": "WAS",
+        "first_name": "Washington",
+        "last_name": "Commanders",
+        "position": "DEF",
+        "team": "WAS",
+        "fantasy_positions": [
+          "DEF"
+        ],
+        "active": true,
+        "name": "Washington Commanders"
+      }
+    },
+    {
+      "count": 55758,
+      "available": true,
+      "player": {
+        "player_id": "10213",
+        "full_name": "Tre Tucker",
+        "first_name": "Tre",
+        "last_name": "Tucker",
+        "position": "WR",
+        "team": "LV",
+        "status": "Active",
+        "search_rank": 184,
+        "depth_chart_order": 1,
+        "fantasy_positions": [
+          "WR"
+        ],
+        "active": true,
+        "name": "Tre Tucker"
+      }
+    },
+    {
+      "count": 55692,
       "available": true,
       "player": {
         "player_id": "8111",
@@ -50068,7 +50121,7 @@
       }
     },
     {
-      "count": 51793,
+      "count": 54334,
       "available": true,
       "player": {
         "player_id": "10236",
@@ -50088,7 +50141,7 @@
       }
     },
     {
-      "count": 51612,
+      "count": 52886,
       "available": false,
       "player": {
         "player_id": "13346",
@@ -50109,59 +50162,23 @@
       }
     },
     {
-      "count": 51275,
-      "available": true,
+      "count": 52563,
+      "available": false,
       "player": {
-        "player_id": "WAS",
-        "first_name": "Washington",
-        "last_name": "Commanders",
-        "position": "DEF",
-        "team": "WAS",
-        "fantasy_positions": [
-          "DEF"
-        ],
-        "active": true,
-        "name": "Washington Commanders"
-      }
-    },
-    {
-      "count": 50856,
-      "available": true,
-      "player": {
-        "player_id": "12496",
-        "full_name": "Tai Felton",
-        "first_name": "Tai",
-        "last_name": "Felton",
-        "position": "WR",
+        "player_id": "11792",
+        "full_name": "Will Reichard",
+        "first_name": "Will",
+        "last_name": "Reichard",
+        "position": "K",
         "team": "MIN",
         "status": "Active",
-        "search_rank": 693,
-        "depth_chart_order": 3,
-        "fantasy_positions": [
-          "WR"
-        ],
-        "active": true,
-        "name": "Tai Felton"
-      }
-    },
-    {
-      "count": 50832,
-      "available": true,
-      "player": {
-        "player_id": "10213",
-        "full_name": "Tre Tucker",
-        "first_name": "Tre",
-        "last_name": "Tucker",
-        "position": "WR",
-        "team": "LV",
-        "status": "Active",
-        "search_rank": 184,
+        "search_rank": 171,
         "depth_chart_order": 1,
         "fantasy_positions": [
-          "WR"
+          "K"
         ],
         "active": true,
-        "name": "Tre Tucker"
+        "name": "Will Reichard"
       }
     }
   ],
