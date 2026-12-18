@@ -1,5 +1,5 @@
 # MartensiteMafia Sleeper league snapshot
-**Captured (UTC):** 2026-12-18T10:01:23+00:00
+**Captured (UTC):** 2026-12-18T18:12:31+00:00
 **NFL week:** 15 | **League:** Salary Cap League  (1313649591102500864)
 **Data:** Sleeper public read-only API; not live. Check capture time before advice.
 
@@ -14,7 +14,7 @@
 - FLEX: Ashton Jeanty (RB, LV, Active)
 - K: Ka'imi Fairbairn (K, HOU, Active)
 - DEF: Cleveland Browns (DEF, CLE)
-- Bench: Bucky Irving (RB, TB, Questionable), Shedeur Sanders (QB, CLE, Active), Jacory Croskey-Merritt (RB, WAS, Active), Mike Evans (WR, SF, Out), Justin Herbert (QB, LAC, Active), Trevor Lawrence (QB, JAX, Questionable), Jaylen Warren (RB, PIT, Active)
+- Bench: Bucky Irving (RB, TB, Out), Shedeur Sanders (QB, CLE, Active), Jacory Croskey-Merritt (RB, WAS, Active), Mike Evans (WR, SF, Out), Justin Herbert (QB, LAC, Active), Trevor Lawrence (QB, JAX, Out), Jaylen Warren (RB, PIT, Active)
 - Reserve: Michael Wilson (WR, ARI, IR), Jadarian Price (RB, SEA, IR), Tucker Kraft (TE, GB, IR)
 - Taxi: none
 
@@ -136,46 +136,46 @@
 - Jalen Nailor (WR, LV, Questionable)
 
 ## Trending additions (48h)
-- Josh Williams (RB, TB, Active) | adds: 2647152 | AVAILABLE
-- Sean Tucker (RB, TB, Active) | adds: 2637207 | rostered
-- Washington Commanders (DEF, WAS) | adds: 596603 | AVAILABLE
-- Cade Otton (TE, TB, Active) | adds: 592764 | AVAILABLE
-- Tommy Tremble (TE, CAR, Active) | adds: 521856 | AVAILABLE
-- Raheim Sanders (RB, CLE, Active) | adds: 471816 | AVAILABLE
-- Ted Hurst III (WR, TB, Active) | adds: 452664 | AVAILABLE
-- Jason Sanders (K, NYJ, Active) | adds: 424445 | AVAILABLE
-- Quentin Johnston (WR, LAC, Active) | adds: 297871 | AVAILABLE
-- Tyler Higbee (TE, LAR, Active) | adds: 193716 | AVAILABLE
-- Tampa Bay Buccaneers (DEF, TB) | adds: 175140 | rostered
-- Pat Bryant (WR, DEN, Active) | adds: 159888 | rostered
-- Shedeur Sanders (QB, CLE, Active) | adds: 154424 | rostered
-- Emanuel Wilson (RB, SEA, Active) | adds: 154035 | AVAILABLE
-- Konata Mumpfield (WR, LAR, Active) | adds: 139545 | AVAILABLE
-- Matthew Stafford (QB, LAR, Active) | adds: 136242 | AVAILABLE
-- Jonnu Smith (TE, GB, Active) | adds: 126497 | AVAILABLE
-- New York Jets (DEF, NYJ) | adds: 120286 | AVAILABLE
-- Isiah Pacheco (RB, DET, Questionable) | adds: 116240 | rostered
-- Justice Hill (RB, BAL, Active) | adds: 114651 | AVAILABLE
-- Khalil Shakir (WR, BUF, Active) | adds: 112662 | AVAILABLE
-- Omar Cooper Jr. (WR, NYJ, Active) | adds: 108184 | rostered
-- Geno Smith (QB, NYJ, Active) | adds: 107424 | AVAILABLE
-- Kaelon Black (RB, SF, Active) | adds: 95102 | AVAILABLE
-- Green Bay Packers (DEF, GB) | adds: 87311 | rostered
-- Jacory Croskey-Merritt (RB, WAS, Active) | adds: 86634 | rostered
-- Xavier Hutchinson (WR, HOU, Questionable) | adds: 82551 | AVAILABLE
-- Quinn Ewers (QB, JAX, Active) | adds: 76356 | AVAILABLE
-- Spencer Rattler (QB, NO, Active) | adds: 74416 | AVAILABLE
-- Bryce Young (QB, CAR, Active) | adds: 70648 | rostered
-- New York Giants (DEF, NYG) | adds: 70052 | AVAILABLE
-- San Francisco 49ers (DEF, SF) | adds: 69441 | rostered
-- Houston Texans (DEF, HOU) | adds: 67655 | AVAILABLE
-- Cleveland Browns (DEF, CLE) | adds: 59276 | rostered
-- Brenton Strange (TE, JAX, Active) | adds: 59103 | AVAILABLE
-- Samaje Perine (RB, CIN, Questionable) | adds: 58968 | AVAILABLE
-- Trey Smack (K, GB, Active) | adds: 57860 | AVAILABLE
-- Jordan Addison (WR, MIN, Active) | adds: 56484 | AVAILABLE
-- Blake Corum (RB, LAR, Active) | adds: 54400 | rostered
-- Anthony Gould (WR, IND, Active) | adds: 54264 | AVAILABLE
+- Josh Williams (RB, TB, Active) | adds: 1771380 | AVAILABLE
+- Sean Tucker (RB, TB, Active) | adds: 1310310 | rostered
+- Tommy Tremble (TE, CAR, Active) | adds: 533452 | AVAILABLE
+- Cade Otton (TE, TB, Active) | adds: 447666 | AVAILABLE
+- Washington Commanders (DEF, WAS) | adds: 408037 | AVAILABLE
+- Raheim Sanders (RB, CLE, Active) | adds: 318632 | AVAILABLE
+- Jason Sanders (K, NYJ, Active) | adds: 314050 | AVAILABLE
+- Ted Hurst III (WR, TB, Active) | adds: 305580 | AVAILABLE
+- Quentin Johnston (WR, LAC, Active) | adds: 175266 | AVAILABLE
+- Emanuel Wilson (RB, SEA, Active) | adds: 158859 | AVAILABLE
+- Konata Mumpfield (WR, LAR, Active) | adds: 150786 | AVAILABLE
+- Shedeur Sanders (QB, CLE, Active) | adds: 141232 | rostered
+- Tyler Higbee (TE, LAR, Active) | adds: 133002 | AVAILABLE
+- Quinn Ewers (QB, JAX, Active) | adds: 132651 | AVAILABLE
+- Pat Bryant (WR, DEN, Active) | adds: 122984 | rostered
+- Matthew Stafford (QB, LAR, Active) | adds: 121329 | AVAILABLE
+- Tampa Bay Buccaneers (DEF, TB) | adds: 118500 | rostered
+- Geno Smith (QB, NYJ, Active) | adds: 97868 | AVAILABLE
+- Jonnu Smith (TE, GB, Active) | adds: 90741 | AVAILABLE
+- Khalil Shakir (WR, BUF, Active) | adds: 80721 | AVAILABLE
+- New York Jets (DEF, NYJ) | adds: 80010 | AVAILABLE
+- Omar Cooper Jr. (WR, NYJ, Active) | adds: 79032 | rostered
+- Justice Hill (RB, BAL, Active) | adds: 77229 | AVAILABLE
+- Isiah Pacheco (RB, DET, Questionable) | adds: 76408 | rostered
+- Jacory Croskey-Merritt (RB, WAS, Active) | adds: 71127 | rostered
+- Kaelon Black (RB, SF, Active) | adds: 69734 | AVAILABLE
+- Bryce Young (QB, CAR, Active) | adds: 59520 | rostered
+- Spencer Rattler (QB, NO, Active) | adds: 59184 | AVAILABLE
+- Kedon Slovis (QB, ARI, Active) | adds: 58706 | AVAILABLE
+- Houston Texans (DEF, HOU) | adds: 53280 | AVAILABLE
+- New York Giants (DEF, NYG) | adds: 52876 | AVAILABLE
+- Green Bay Packers (DEF, GB) | adds: 51703 | rostered
+- Cleveland Browns (DEF, CLE) | adds: 48643 | rostered
+- Brenton Strange (TE, JAX, Active) | adds: 48474 | AVAILABLE
+- Blake Corum (RB, LAR, Active) | adds: 46792 | rostered
+- Trey Smack (K, GB, Active) | adds: 46732 | AVAILABLE
+- Sam Darnold (QB, SEA, Active) | adds: 46254 | rostered
+- Brandon McManus (K, LAR, Active) | adds: 45600 | AVAILABLE
+- Xavier Hutchinson (WR, HOU, Questionable) | adds: 44478 | AVAILABLE
+- Anthony Gould (WR, IND, Active) | adds: 44086 | AVAILABLE
 
 ## All league rosters
 ### SenorAJBrown (roster 1)
@@ -263,7 +263,7 @@
 - Taxi: none
 
 ### No Punt Intended (roster 8)
-- QB: Joe Burrow (QB, CIN, Questionable)
+- QB: Joe Burrow (QB, CIN, Active)
 - RB: Jonathan Taylor (RB, IND, Active)
 - RB: Blake Corum (RB, LAR, Active)
 - WR: Drake London (WR, ATL, Active)
