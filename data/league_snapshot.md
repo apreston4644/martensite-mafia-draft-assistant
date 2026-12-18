@@ -1,5 +1,5 @@
 # MartensiteMafia Sleeper league snapshot
-**Captured (UTC):** 2026-12-18T01:33:12+00:00
+**Captured (UTC):** 2026-12-18T02:43:23+00:00
 **NFL week:** 15 | **League:** Salary Cap League  (1313649591102500864)
 **Data:** Sleeper public read-only API; not live. Check capture time before advice.
 
@@ -136,46 +136,46 @@
 - Jalen Nailor (WR, LV, Questionable)
 
 ## Trending additions (48h)
-- Sean Tucker (RB, TB, Active) | adds: 6082371 | rostered
-- Josh Williams (RB, TB, Active) | adds: 3679254 | AVAILABLE
-- Raheim Sanders (RB, CLE, Active) | adds: 985448 | AVAILABLE
-- Cade Otton (TE, TB, Active) | adds: 826806 | AVAILABLE
-- Ted Hurst III (WR, TB, Active) | adds: 777696 | AVAILABLE
-- Washington Commanders (DEF, WAS) | adds: 700049 | AVAILABLE
-- Tommy Tremble (TE, CAR, Active) | adds: 574132 | AVAILABLE
-- Jason Sanders (K, NYJ, Active) | adds: 543025 | AVAILABLE
-- Quentin Johnston (WR, LAC, Active) | adds: 496034 | AVAILABLE
-- Tyler Higbee (TE, LAR, Active) | adds: 248787 | AVAILABLE
-- Tampa Bay Buccaneers (DEF, TB) | adds: 232800 | rostered
-- Pat Bryant (WR, DEN, Active) | adds: 217616 | rostered
-- Jonnu Smith (TE, GB, Active) | adds: 207984 | AVAILABLE
-- Isiah Pacheco (RB, DET, Questionable) | adds: 183744 | rostered
-- Shedeur Sanders (QB, CLE, Active) | adds: 180472 | rostered
-- Xavier Hutchinson (WR, HOU, Questionable) | adds: 162204 | AVAILABLE
-- Justice Hill (RB, BAL, Active) | adds: 161028 | AVAILABLE
-- Emanuel Wilson (RB, SEA, Active) | adds: 158274 | AVAILABLE
-- New York Jets (DEF, NYJ) | adds: 149764 | AVAILABLE
-- Matthew Stafford (QB, LAR, Active) | adds: 149139 | AVAILABLE
-- Khalil Shakir (WR, BUF, Active) | adds: 144387 | AVAILABLE
-- Omar Cooper Jr. (WR, NYJ, Active) | adds: 127552 | rostered
-- Konata Mumpfield (WR, LAR, Active) | adds: 125910 | AVAILABLE
-- Kaelon Black (RB, SF, Active) | adds: 124194 | AVAILABLE
-- Green Bay Packers (DEF, GB) | adds: 123409 | rostered
-- Geno Smith (QB, NYJ, Active) | adds: 117532 | AVAILABLE
-- Spencer Rattler (QB, NO, Active) | adds: 104352 | AVAILABLE
-- Quinn Ewers (QB, JAX, Active) | adds: 102312 | AVAILABLE
-- Jacory Croskey-Merritt (RB, WAS, Active) | adds: 100332 | rostered
-- San Francisco 49ers (DEF, SF) | adds: 94014 | rostered
-- Houston Texans (DEF, HOU) | adds: 88570 | AVAILABLE
-- Bryce Young (QB, CAR, Active) | adds: 81292 | rostered
-- Jordan Addison (WR, MIN, Active) | adds: 78534 | AVAILABLE
-- Anthony Gould (WR, IND, Active) | adds: 77672 | AVAILABLE
-- New York Giants (DEF, NYG) | adds: 75980 | AVAILABLE
-- Samaje Perine (RB, CIN, Questionable) | adds: 73612 | AVAILABLE
-- Kenny Gainwell (RB, TB, IR) | adds: 69880 | AVAILABLE
-- New Orleans Saints (DEF, NO) | adds: 68955 | AVAILABLE
-- Brenton Strange (TE, JAX, Active) | adds: 65007 | AVAILABLE
-- Brandon Aubrey (K, DAL, Active) | adds: 64736 | AVAILABLE
+- Sean Tucker (RB, TB, Active) | adds: 5941809 | rostered
+- Josh Williams (RB, TB, Active) | adds: 3671991 | AVAILABLE
+- Raheim Sanders (RB, CLE, Active) | adds: 930792 | AVAILABLE
+- Cade Otton (TE, TB, Active) | adds: 799314 | AVAILABLE
+- Ted Hurst III (WR, TB, Active) | adds: 738372 | AVAILABLE
+- Washington Commanders (DEF, WAS) | adds: 696493 | AVAILABLE
+- Tommy Tremble (TE, CAR, Active) | adds: 587988 | AVAILABLE
+- Jason Sanders (K, NYJ, Active) | adds: 532610 | AVAILABLE
+- Quentin Johnston (WR, LAC, Active) | adds: 471611 | AVAILABLE
+- Tyler Higbee (TE, LAR, Active) | adds: 242991 | AVAILABLE
+- Tampa Bay Buccaneers (DEF, TB) | adds: 227810 | rostered
+- Pat Bryant (WR, DEN, Active) | adds: 211336 | rostered
+- Jonnu Smith (TE, GB, Active) | adds: 197848 | AVAILABLE
+- Shedeur Sanders (QB, CLE, Active) | adds: 179728 | rostered
+- Isiah Pacheco (RB, DET, Questionable) | adds: 176080 | rostered
+- Emanuel Wilson (RB, SEA, Active) | adds: 158949 | AVAILABLE
+- Justice Hill (RB, BAL, Active) | adds: 155997 | AVAILABLE
+- Xavier Hutchinson (WR, HOU, Questionable) | adds: 151928 | AVAILABLE
+- Matthew Stafford (QB, LAR, Active) | adds: 149859 | AVAILABLE
+- New York Jets (DEF, NYJ) | adds: 147730 | AVAILABLE
+- Khalil Shakir (WR, BUF, Active) | adds: 141399 | AVAILABLE
+- Konata Mumpfield (WR, LAR, Active) | adds: 131400 | AVAILABLE
+- Omar Cooper Jr. (WR, NYJ, Active) | adds: 126184 | rostered
+- Kaelon Black (RB, SF, Active) | adds: 124985 | AVAILABLE
+- Green Bay Packers (DEF, GB) | adds: 119307 | rostered
+- Geno Smith (QB, NYJ, Active) | adds: 118292 | AVAILABLE
+- Spencer Rattler (QB, NO, Active) | adds: 101392 | AVAILABLE
+- Quinn Ewers (QB, JAX, Active) | adds: 100341 | AVAILABLE
+- Jacory Croskey-Merritt (RB, WAS, Active) | adds: 99891 | rostered
+- San Francisco 49ers (DEF, SF) | adds: 90744 | rostered
+- Houston Texans (DEF, HOU) | adds: 86470 | AVAILABLE
+- Bryce Young (QB, CAR, Active) | adds: 81012 | rostered
+- New York Giants (DEF, NYG) | adds: 76620 | AVAILABLE
+- Jordan Addison (WR, MIN, Active) | adds: 75933 | AVAILABLE
+- Anthony Gould (WR, IND, Active) | adds: 75173 | AVAILABLE
+- Samaje Perine (RB, CIN, Questionable) | adds: 72256 | AVAILABLE
+- Kenny Gainwell (RB, TB, IR) | adds: 69592 | AVAILABLE
+- New Orleans Saints (DEF, NO) | adds: 66950 | AVAILABLE
+- Brenton Strange (TE, JAX, Active) | adds: 64737 | AVAILABLE
+- Caleb Douglas (WR, MIA, Active) | adds: 63400 | AVAILABLE
 
 ## All league rosters
 ### SenorAJBrown (roster 1)
