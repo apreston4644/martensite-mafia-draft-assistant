@@ -1,5 +1,5 @@
 # MartensiteMafia Sleeper league snapshot
-**Captured (UTC):** 2026-12-22T19:56:58+00:00
+**Captured (UTC):** 2026-12-23T02:36:03+00:00
 **NFL week:** 16 | **League:** Salary Cap League  (1313649591102500864)
 **Data:** Sleeper public read-only API; not live. Check capture time before advice.
 
@@ -105,7 +105,7 @@ No opponent returned for this week.
 - Keaton Mitchell (RB, LAC, Active)
 - Rashid Shaheed (WR, SEA, Active)
 - Gunnar Helm (TE, TEN, Active)
-- Antonio Williams (WR, WAS, Active)
+- Antonio Williams (WR, WAS, Questionable)
 - Kaytron Allen (RB, MIA, Active)
 - Jerry Jeudy (WR, CLE, Active)
 - Alshon Jeffery (WR, FA, Active)
@@ -124,46 +124,46 @@ No opponent returned for this week.
 - Jalen Nailor (WR, LV, Active)
 
 ## Trending additions (48h)
-- Emanuel Wilson (RB, SEA, Active) | adds: 1008981 | AVAILABLE
-- New Orleans Saints (DEF, NO) | adds: 483030 | AVAILABLE
-- Brian Robinson Jr. (RB, ATL, Active) | adds: 478326 | AVAILABLE
-- Elic Ayomanor (WR, TEN, Active) | adds: 343876 | AVAILABLE
-- Fernando Mendoza (QB, LV, Active) | adds: 336176 | rostered
-- Tommy Tremble (TE, CAR, Active) | adds: 318232 | AVAILABLE
-- Gunnar Helm (TE, TEN, Active) | adds: 289226 | AVAILABLE
-- Will Howard (QB, PIT, Active) | adds: 190170 | AVAILABLE
-- Houston Texans (DEF, HOU) | adds: 172855 | AVAILABLE
-- Matt Gay (K, LV, Active) | adds: 163895 | rostered
-- Detroit Lions (DEF, DET) | adds: 145386 | AVAILABLE
-- Samaje Perine (RB, CIN, Active) | adds: 138816 | AVAILABLE
-- Pat Bryant (WR, DEN, Active) | adds: 135560 | rostered
-- Jordan Addison (WR, MIN, Active) | adds: 124101 | AVAILABLE
-- Tanner McKee (QB, PHI, Active) | adds: 100464 | AVAILABLE
-- Tank Bigsby (RB, PHI, Active) | adds: 96376 | AVAILABLE
-- Spencer Rattler (QB, NO, Active) | adds: 95976 | AVAILABLE
-- Quentin Johnston (WR, LAC, Active) | adds: 93009 | AVAILABLE
-- Raheim Sanders (RB, CLE, Active) | adds: 81952 | rostered
-- Khalil Shakir (WR, BUF, Active) | adds: 77652 | AVAILABLE
-- Sean Tucker (RB, TB, Active) | adds: 77139 | rostered
-- Kyle Pitts Sr. (TE, ATL, Active) | adds: 76076 | rostered
-- Xavier Restrepo (WR, TEN, Active) | adds: 65732 | AVAILABLE
-- Braelon Allen (RB, NYJ, Active) | adds: 57268 | AVAILABLE
-- Eli Raridon (TE, NE, Active) | adds: 56378 | AVAILABLE
-- Isaac TeSlaa (WR, DET, Active) | adds: 50568 | AVAILABLE
-- Jason Sanders (K, NYJ, Active) | adds: 50560 | AVAILABLE
-- Jake Bates (K, DET, Active) | adds: 47424 | AVAILABLE
-- Audric Estime (RB, NO, Active) | adds: 47421 | AVAILABLE
-- Jason Myers (K, SEA, Active) | adds: 45845 | AVAILABLE
-- Baltimore Ravens (DEF, BAL) | adds: 41565 | AVAILABLE
-- Colby Parkinson (TE, LAR, Active) | adds: 40746 | AVAILABLE
-- Davante Adams (WR, LAR, IR) | adds: 40072 | rostered
-- Justice Hill (RB, BAL, Questionable) | adds: 39483 | AVAILABLE
-- Brenton Strange (TE, JAX, Active) | adds: 39420 | AVAILABLE
-- New England Patriots (DEF, NE) | adds: 38612 | AVAILABLE
-- Seth McGowan (RB, IND, Active) | adds: 36336 | rostered
-- Tre Tucker (WR, LV, Active) | adds: 35364 | AVAILABLE
-- Zachariah Branch (WR, ATL, Active) | adds: 34680 | AVAILABLE
-- Jahan Dotson (WR, ATL, Active) | adds: 30990 | AVAILABLE
+- Emanuel Wilson (RB, SEA, Active) | adds: 1329228 | AVAILABLE
+- New Orleans Saints (DEF, NO) | adds: 682305 | AVAILABLE
+- Brian Robinson Jr. (RB, ATL, Active) | adds: 629124 | AVAILABLE
+- Elic Ayomanor (WR, TEN, Active) | adds: 459680 | AVAILABLE
+- Fernando Mendoza (QB, LV, Active) | adds: 426552 | rostered
+- Gunnar Helm (TE, TEN, Active) | adds: 390838 | AVAILABLE
+- Tommy Tremble (TE, CAR, Active) | adds: 328540 | AVAILABLE
+- Will Howard (QB, PIT, Active) | adds: 247445 | AVAILABLE
+- Houston Texans (DEF, HOU) | adds: 239565 | AVAILABLE
+- Samaje Perine (RB, CIN, Questionable) | adds: 213784 | AVAILABLE
+- Matt Gay (K, LV, Active) | adds: 213730 | rostered
+- Detroit Lions (DEF, DET) | adds: 203139 | AVAILABLE
+- Tank Bigsby (RB, PHI, Active) | adds: 169778 | AVAILABLE
+- Pat Bryant (WR, DEN, Active) | adds: 164696 | rostered
+- Tanner McKee (QB, PHI, Active) | adds: 148616 | AVAILABLE
+- Jordan Addison (WR, MIN, Active) | adds: 145836 | AVAILABLE
+- Spencer Rattler (QB, NO, Active) | adds: 124952 | AVAILABLE
+- Quentin Johnston (WR, LAC, Active) | adds: 118272 | AVAILABLE
+- Xavier Restrepo (WR, TEN, Active) | adds: 92042 | AVAILABLE
+- Kyle Pitts Sr. (TE, ATL, Active) | adds: 88165 | rostered
+- Khalil Shakir (WR, BUF, Active) | adds: 76302 | AVAILABLE
+- Isaac TeSlaa (WR, DET, Active) | adds: 74704 | AVAILABLE
+- Eli Raridon (TE, NE, Active) | adds: 72303 | AVAILABLE
+- Sean Tucker (RB, TB, Active) | adds: 70605 | rostered
+- Braelon Allen (RB, NYJ, Active) | adds: 68048 | AVAILABLE
+- Jake Bates (K, DET, Active) | adds: 64816 | AVAILABLE
+- Justice Hill (RB, BAL, Questionable) | adds: 62145 | AVAILABLE
+- Baltimore Ravens (DEF, BAL) | adds: 58755 | AVAILABLE
+- Raheim Sanders (RB, CLE, Active) | adds: 57496 | rostered
+- Jason Myers (K, SEA, Active) | adds: 57365 | AVAILABLE
+- Audric Estime (RB, NO, Active) | adds: 57165 | AVAILABLE
+- Davante Adams (WR, LAR, IR) | adds: 55136 | rostered
+- Brenton Strange (TE, JAX, Active) | adds: 54153 | AVAILABLE
+- Jason Sanders (K, NYJ, Active) | adds: 50345 | AVAILABLE
+- Juwan Johnson (TE, NO, Active) | adds: 45462 | AVAILABLE
+- New England Patriots (DEF, NE) | adds: 44555 | AVAILABLE
+- Rico Dowdle (RB, PIT, Active) | adds: 42345 | rostered
+- Charlie Smyth (K, NO, Active) | adds: 41880 | AVAILABLE
+- Tre Tucker (WR, LV, Active) | adds: 41208 | AVAILABLE
+- Seth McGowan (RB, IND, Active) | adds: 41064 | rostered
 
 ## All league rosters
 ### SenorAJBrown (roster 1)
@@ -197,15 +197,15 @@ No opponent returned for this week.
 ### BaldimoreRavens (roster 3)
 - QB: Caleb Williams (QB, CHI, Active)
 - RB: Tony Pollard (RB, TEN, Active)
-- RB: Saquon Barkley (RB, PHI, Out)
+- RB: Josh Jacobs (RB, GB, Questionable)
 - WR: Garrett Wilson (WR, NYJ, Active)
 - WR: Tee Higgins (WR, CIN, Active)
 - TE: Sam LaPorta (TE, DET, Active)
-- FLEX: Josh Jacobs (RB, GB, Questionable)
+- FLEX: CeeDee Lamb (WR, DAL, Active)
 - K: Spencer Shrader (K, IND, Active)
 - DEF: Pittsburgh Steelers (DEF, PIT)
-- Bench: Ladd McConkey (WR, LAC, Active), Sione Vaki (RB, DET, Out), Makai Lemon (WR, PHI, Active), DK Metcalf (WR, PIT, Active), CeeDee Lamb (WR, DAL, Active), Travis Etienne Jr. (RB, NO, Active), Breece Hall (RB, NYJ, Active)
-- Reserve: Seth McGowan (RB, IND, Active), Lamar Jackson (QB, BAL, IR)
+- Bench: Ladd McConkey (WR, LAC, Active), Makai Lemon (WR, PHI, Active), Seth McGowan (RB, IND, Active), DK Metcalf (WR, PIT, Active), Travis Etienne Jr. (RB, NO, Active), Breece Hall (RB, NYJ, Active)
+- Reserve: Sione Vaki (RB, DET, Out), Saquon Barkley (RB, PHI, Out), Lamar Jackson (QB, BAL, IR)
 - Taxi: none
 
 ### From The Back (roster 4)
@@ -214,11 +214,11 @@ No opponent returned for this week.
 - RB: Kyle Monangai (RB, CHI, Active)
 - WR: KC Concepcion Jr. (WR, CLE, Active)
 - WR: Chris Olave (WR, NO, Active)
-- TE: T.J. Hockenson (TE, MIN, Active)
+- TE: T.J. Hockenson (TE, MIN, Questionable)
 - FLEX: Raheim Sanders (RB, CLE, Active)
 - K: Tyler Bass (K, BUF, Active)
 - DEF: Tampa Bay Buccaneers (DEF, TB)
-- Bench: Pat Bryant (WR, DEN, Active), Malachi Fields (WR, NYG, Active), Jared Goff (QB, DET, Active), Aaron Jones Sr. (RB, MIN, Active), Mike Gesicki (TE, CIN, Active), George Pickens (WR, DAL, Active), Green Bay Packers (DEF, GB)
+- Bench: Pat Bryant (WR, DEN, Active), Malachi Fields (WR, NYG, Active), Jared Goff (QB, DET, Active), Aaron Jones Sr. (RB, MIN, Questionable), Mike Gesicki (TE, CIN, Active), George Pickens (WR, DAL, Active), Green Bay Packers (DEF, GB)
 - Reserve: De'Zhaun Stribling (WR, SF, IR), Puka Nacua (WR, LAR, IR)
 - Taxi: none
 
@@ -229,7 +229,7 @@ No opponent returned for this week.
 - WR: Zay Flowers (WR, BAL, Active)
 - WR: Matthew Golden (WR, GB, Active)
 - TE: Kyle Pitts Sr. (TE, ATL, Active)
-- FLEX: Christian Watson (WR, GB, Active)
+- FLEX: Christian Watson (WR, GB, Questionable)
 - K: Will Reichard (K, MIN, Active)
 - DEF: Minnesota Vikings (DEF, MIN)
 - Bench: Colston Loveland (TE, CHI, Out), Fernando Mendoza (QB, LV, Active), Jordyn Tyson (WR, NO, Active), Rhamondre Stevenson (RB, NE, Active), Isiah Pacheco (RB, DET, Out), Jahmyr Gibbs (RB, DET, Active), Denver Broncos (DEF, DEN)
@@ -255,7 +255,7 @@ No opponent returned for this week.
 - RB: Jonathan Taylor (RB, IND, Active)
 - RB: Blake Corum (RB, LAR, Active)
 - WR: Drake London (WR, ATL, Out)
-- WR: Stefon Diggs (WR, WAS, Active)
+- WR: Stefon Diggs (WR, WAS, Questionable)
 - TE: George Kittle (TE, SF, Active)
 - FLEX: Derrick Henry (RB, BAL, Active)
 - K: Evan McPherson (K, CIN, Active)
