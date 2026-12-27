@@ -1,5 +1,5 @@
 # MartensiteMafia Sleeper league snapshot
-**Captured (UTC):** 2026-12-27T08:59:37+00:00
+**Captured (UTC):** 2026-12-27T18:30:26+00:00
 **NFL week:** 16 | **League:** Salary Cap League  (1313649591102500864)
 **Data:** Sleeper public read-only API; not live. Check capture time before advice.
 
@@ -14,8 +14,8 @@
 - FLEX: Ashton Jeanty (RB, LV, Active)
 - K: Ka'imi Fairbairn (K, HOU, Active)
 - DEF: Cleveland Browns (DEF, CLE)
-- Bench: Jayden Daniels (QB, WAS, Active), Bucky Irving (RB, TB, Out), Marvin Harrison Jr. (WR, HOU, Active), Harrison Wallace III (WR, ARI, Active), Mike Evans (WR, SF, Out), Justin Herbert (QB, LAC, Active), Jaylen Warren (RB, PIT, Active)
-- Reserve: Michael Wilson (WR, ARI, IR), Jadarian Price (RB, SEA, IR), Tucker Kraft (TE, GB, IR)
+- Bench: Jayden Daniels (QB, WAS, Active), Bucky Irving (RB, TB, Out), Marvin Harrison Jr. (WR, HOU, Active), Isaac TeSlaa (WR, DET, Active), Harrison Wallace III (WR, ARI, Active), Justin Herbert (QB, LAC, Active), Jaylen Warren (RB, PIT, Active)
+- Reserve: Michael Wilson (WR, ARI, IR), Jadarian Price (RB, SEA, IR), Mike Evans (WR, SF, Out)
 - Taxi: none
 
 ## Current opponent
@@ -29,7 +29,7 @@
 - FLEX: DeVonta Smith (WR, PHI, Active)
 - K: Cairo Santos (K, CHI, Active)
 - DEF: Seattle Seahawks (DEF, SEA)
-- Bench: Jalen Coker (WR, CAR, Questionable), Omar Cooper Jr. (WR, NYJ, Active), Jeremiyah Love (RB, ARI, Active), Denzel Boston (WR, CLE, Active), Jameson Williams (WR, DET, Active), Bryce Young (QB, CAR, Active), Bijan Robinson (RB, ATL, Out)
+- Bench: Jalen Coker (WR, CAR, Active), Omar Cooper Jr. (WR, NYJ, Active), Jeremiyah Love (RB, ARI, Active), Denzel Boston (WR, CLE, Active), Jameson Williams (WR, DET, Active), Bryce Young (QB, CAR, Active), Bijan Robinson (RB, ATL, Out)
 - Reserve: Davante Adams (WR, LAR, IR)
 - Taxi: none
 
@@ -43,6 +43,7 @@
 - Bo Nix (QB, DEN, Active)
 - Terry McLaurin (WR, WAS, IR)
 - Matthew Stafford (QB, LAR, Active)
+- Tucker Kraft (TE, GB, IR)
 - J.K. Dobbins (RB, JAX, Active)
 - Tom Brady (QB, FA, Active)
 - Brian Thomas Jr. (WR, JAX, Active)
@@ -100,7 +101,7 @@
 - Jayden Higgins (WR, HOU, IR)
 - Bryce Love (RB, FA, Inactive)
 - Dylan Sampson (RB, CLE, Active)
-- David Njoku (TE, LAC, Questionable)
+- David Njoku (TE, LAC, Active)
 - Tyler Lockett (WR, FA, Active)
 - Daniel Jones (QB, ATL, Active)
 - Braelon Allen (RB, NYJ, Active)
@@ -108,7 +109,7 @@
 - Chig Okonkwo (TE, WAS, Active)
 - Mason Taylor (TE, NYJ, Active)
 - Eli Stowers (TE, PHI, Active)
-- Kimani Vidal (RB, LAC, Questionable)
+- Kimani Vidal (RB, LAC, Active)
 - Terrance Ferguson (TE, LAR, IR)
 - Theo Johnson (TE, NYG, Active)
 - Tyreek Hill (WR, FA, Sus)
@@ -133,49 +134,48 @@
 - Ray Davis (RB, BUF, Active)
 - Devin Neal (RB, WAS, Active)
 - Najee Harris (RB, FA, Active)
-- Jalen Nailor (WR, LV, Active)
 
 ## Trending additions (48h)
-- Brian Robinson Jr. (RB, ATL, Active) | adds: 991488 | AVAILABLE
-- Elic Ayomanor (WR, TEN, Active) | adds: 316864 | AVAILABLE
-- Isaac TeSlaa (WR, DET, Active) | adds: 274384 | AVAILABLE
-- Gunnar Helm (TE, TEN, Active) | adds: 237699 | AVAILABLE
-- Samaje Perine (RB, CIN, Active) | adds: 194224 | AVAILABLE
-- Emanuel Wilson (RB, SEA, Active) | adds: 178947 | rostered
-- New Orleans Saints (DEF, NO) | adds: 156645 | AVAILABLE
-- Sean Tucker (RB, TB, Active) | adds: 134307 | rostered
-- Justice Hill (RB, BAL, Active) | adds: 122157 | AVAILABLE
-- Jahan Dotson (WR, ATL, Active) | adds: 118857 | AVAILABLE
-- Charlie Smyth (K, NO, Active) | adds: 118712 | AVAILABLE
-- Fernando Mendoza (QB, LV, Active) | adds: 115752 | rostered
-- Quentin Johnston (WR, LAC, Active) | adds: 113498 | AVAILABLE
-- Joe Mixon (RB, SEA, Active) | adds: 104270 | AVAILABLE
-- Xavier Restrepo (WR, TEN, Active) | adds: 104254 | AVAILABLE
-- Keenan Allen (WR, SF, Active) | adds: 95672 | AVAILABLE
-- Caleb Douglas (WR, MIA, Active) | adds: 93072 | AVAILABLE
-- Detroit Lions (DEF, DET) | adds: 87417 | AVAILABLE
-- Spencer Rattler (QB, NO, Active) | adds: 78104 | AVAILABLE
-- Tommy Tremble (TE, CAR, Active) | adds: 72788 | AVAILABLE
-- Brenton Strange (TE, JAX, Active) | adds: 71442 | AVAILABLE
-- Savion Williams (WR, GB, Active) | adds: 70343 | AVAILABLE
-- Kyle Pitts Sr. (TE, ATL, Active) | adds: 68740 | rostered
-- Pat Bryant (WR, DEN, Active) | adds: 64248 | rostered
-- Rico Dowdle (RB, PIT, Active) | adds: 55915 | rostered
-- Tampa Bay Buccaneers (DEF, TB) | adds: 52910 | rostered
-- Matt Gay (K, LV, Active) | adds: 51680 | rostered
-- Jordan Addison (WR, MIN, Active) | adds: 49095 | AVAILABLE
-- Khalil Herbert (RB, ATL, Active) | adds: 45009 | AVAILABLE
-- Baltimore Ravens (DEF, BAL) | adds: 43719 | AVAILABLE
-- Khalil Shakir (WR, BUF, Active) | adds: 41733 | rostered
-- Zachariah Branch (WR, ATL, Active) | adds: 39944 | AVAILABLE
-- Tank Bigsby (RB, PHI, Active) | adds: 39151 | AVAILABLE
-- Tre Tucker (WR, LV, Active) | adds: 38826 | AVAILABLE
-- Jake Bates (K, DET, Active) | adds: 38464 | AVAILABLE
-- Josh Williams (RB, TB, Active) | adds: 37710 | AVAILABLE
-- Audric Estime (RB, NO, Active) | adds: 37269 | AVAILABLE
-- Chase McLaughlin (K, TB, Active) | adds: 32664 | AVAILABLE
-- Tyrone Tracy Jr. (RB, NYG, Active) | adds: 31394 | AVAILABLE
-- Calvin Ridley (WR, TEN, Active) | adds: 31292 | AVAILABLE
+- Brian Robinson Jr. (RB, ATL, Active) | adds: 1033152 | AVAILABLE
+- Isaac TeSlaa (WR, DET, Active) | adds: 379688 | rostered
+- Elic Ayomanor (WR, TEN, Active) | adds: 335592 | AVAILABLE
+- Gunnar Helm (TE, TEN, Active) | adds: 256340 | AVAILABLE
+- Samaje Perine (RB, CIN, Active) | adds: 196056 | AVAILABLE
+- Quentin Johnston (WR, LAC, Active) | adds: 139706 | AVAILABLE
+- New Orleans Saints (DEF, NO) | adds: 138890 | AVAILABLE
+- Sean Tucker (RB, TB, Active) | adds: 129915 | rostered
+- Justice Hill (RB, BAL, Active) | adds: 128052 | AVAILABLE
+- Jahan Dotson (WR, ATL, Active) | adds: 127545 | AVAILABLE
+- Emanuel Wilson (RB, SEA, Active) | adds: 123984 | rostered
+- Xavier Restrepo (WR, TEN, Active) | adds: 114776 | AVAILABLE
+- Fernando Mendoza (QB, LV, Active) | adds: 113016 | rostered
+- Keenan Allen (WR, SF, Active) | adds: 111852 | AVAILABLE
+- Charlie Smyth (K, NO, Active) | adds: 108152 | AVAILABLE
+- Caleb Douglas (WR, MIA, Active) | adds: 97136 | AVAILABLE
+- Detroit Lions (DEF, DET) | adds: 82836 | AVAILABLE
+- Kyle Pitts Sr. (TE, ATL, Active) | adds: 82453 | rostered
+- Spencer Rattler (QB, NO, Active) | adds: 78504 | AVAILABLE
+- Brenton Strange (TE, JAX, Active) | adds: 76149 | AVAILABLE
+- Savion Williams (WR, GB, Active) | adds: 74515 | AVAILABLE
+- Tommy Tremble (TE, CAR, Active) | adds: 73420 | AVAILABLE
+- Pat Bryant (WR, DEN, Active) | adds: 58360 | rostered
+- Rico Dowdle (RB, PIT, Active) | adds: 58060 | rostered
+- Khalil Herbert (RB, ATL, Active) | adds: 51300 | AVAILABLE
+- Joe Mixon (RB, SEA, Active) | adds: 50894 | AVAILABLE
+- Tampa Bay Buccaneers (DEF, TB) | adds: 49465 | rostered
+- Zachariah Branch (WR, ATL, Active) | adds: 47040 | AVAILABLE
+- Josh Williams (RB, TB, Active) | adds: 45450 | AVAILABLE
+- Matt Gay (K, LV, Active) | adds: 44960 | rostered
+- Jordan Addison (WR, MIN, Active) | adds: 43848 | AVAILABLE
+- Baltimore Ravens (DEF, BAL) | adds: 40209 | AVAILABLE
+- Tre Tucker (WR, LV, Active) | adds: 39654 | AVAILABLE
+- Khalil Shakir (WR, BUF, Active) | adds: 38790 | rostered
+- Audric Estime (RB, NO, Active) | adds: 38154 | AVAILABLE
+- Calvin Ridley (WR, TEN, Active) | adds: 37080 | AVAILABLE
+- Tyrone Tracy Jr. (RB, NYG, Active) | adds: 36292 | AVAILABLE
+- Tank Bigsby (RB, PHI, Active) | adds: 35028 | AVAILABLE
+- Jake Bates (K, DET, Active) | adds: 35024 | AVAILABLE
+- Cleveland Browns (DEF, CLE) | adds: 34909 | rostered
 
 ## All league rosters
 ### SenorAJBrown (roster 1)
@@ -202,7 +202,7 @@
 - FLEX: DeVonta Smith (WR, PHI, Active)
 - K: Cairo Santos (K, CHI, Active)
 - DEF: Seattle Seahawks (DEF, SEA)
-- Bench: Jalen Coker (WR, CAR, Questionable), Omar Cooper Jr. (WR, NYJ, Active), Jeremiyah Love (RB, ARI, Active), Denzel Boston (WR, CLE, Active), Jameson Williams (WR, DET, Active), Bryce Young (QB, CAR, Active), Bijan Robinson (RB, ATL, Out)
+- Bench: Jalen Coker (WR, CAR, Active), Omar Cooper Jr. (WR, NYJ, Active), Jeremiyah Love (RB, ARI, Active), Denzel Boston (WR, CLE, Active), Jameson Williams (WR, DET, Active), Bryce Young (QB, CAR, Active), Bijan Robinson (RB, ATL, Out)
 - Reserve: Davante Adams (WR, LAR, IR)
 - Taxi: none
 
@@ -244,7 +244,7 @@
 - FLEX: Christian Watson (WR, GB, Active)
 - K: Will Reichard (K, MIN, Active)
 - DEF: Minnesota Vikings (DEF, MIN)
-- Bench: Colston Loveland (TE, CHI, Active), Fernando Mendoza (QB, LV, Active), Jordyn Tyson (WR, NO, Active), Christian McCaffrey (RB, SF, Active), Rhamondre Stevenson (RB, NE, Questionable), Isiah Pacheco (RB, DET, Questionable), Denver Broncos (DEF, DEN)
+- Bench: Colston Loveland (TE, CHI, Active), Fernando Mendoza (QB, LV, Active), Jordyn Tyson (WR, NO, Active), Christian McCaffrey (RB, SF, Active), Rhamondre Stevenson (RB, NE, Active), Isiah Pacheco (RB, DET, Questionable), Denver Broncos (DEF, DEN)
 - Reserve: Drake Maye (QB, NE, Out), TreVeyon Henderson (RB, NE, IR), De'Von Achane (RB, MIA, IR)
 - Taxi: none
 
@@ -266,13 +266,13 @@
 - QB: Jordan Love (QB, GB, Active)
 - RB: Jonathan Taylor (RB, IND, Active)
 - RB: Derrick Henry (RB, BAL, Active)
-- WR: Drake London (WR, ATL, Out)
+- WR: Josh Downs (WR, KC, Active)
 - WR: Stefon Diggs (WR, WAS, Active)
 - TE: George Kittle (TE, SF, Active)
 - FLEX: Blake Corum (RB, LAR, Active)
 - K: Evan McPherson (K, CIN, Active)
 - DEF: Buffalo Bills (DEF, BUF)
-- Bench: RJ Harvey (RB, DEN, Active), Hunter Henry (TE, NE, Active), Courtland Sutton (WR, DEN, Active), Deebo Samuel Sr. (WR, SF, Out), Joe Burrow (QB, CIN, Active), Rico Dowdle (RB, PIT, Active), Josh Downs (WR, KC, Active)
+- Bench: RJ Harvey (RB, DEN, Active), Hunter Henry (TE, NE, Active), Courtland Sutton (WR, DEN, Active), Deebo Samuel Sr. (WR, SF, Out), Joe Burrow (QB, CIN, Active), Rico Dowdle (RB, PIT, Active), Drake London (WR, ATL, Out)
 - Reserve: none
 - Taxi: none
 
