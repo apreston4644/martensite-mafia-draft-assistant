@@ -1,5 +1,5 @@
 # MartensiteMafia Sleeper league snapshot
-**Captured (UTC):** 2026-12-27T01:41:45+00:00
+**Captured (UTC):** 2026-12-27T08:59:37+00:00
 **NFL week:** 16 | **League:** Salary Cap League  (1313649591102500864)
 **Data:** Sleeper public read-only API; not live. Check capture time before advice.
 
@@ -136,46 +136,46 @@
 - Jalen Nailor (WR, LV, Active)
 
 ## Trending additions (48h)
-- Brian Robinson Jr. (RB, ATL, Active) | adds: 985020 | AVAILABLE
-- Elic Ayomanor (WR, TEN, Active) | adds: 316076 | AVAILABLE
-- Emanuel Wilson (RB, SEA, Active) | adds: 283644 | rostered
-- Isaac TeSlaa (WR, DET, Active) | adds: 257472 | AVAILABLE
-- Gunnar Helm (TE, TEN, Active) | adds: 243957 | AVAILABLE
-- New Orleans Saints (DEF, NO) | adds: 193340 | AVAILABLE
-- Samaje Perine (RB, CIN, Active) | adds: 191404 | AVAILABLE
-- Sean Tucker (RB, TB, Active) | adds: 150768 | rostered
-- Charlie Smyth (K, NO, Active) | adds: 137352 | AVAILABLE
-- Fernando Mendoza (QB, LV, Active) | adds: 131864 | rostered
-- Justice Hill (RB, BAL, Active) | adds: 125703 | AVAILABLE
-- Jahan Dotson (WR, ATL, Active) | adds: 114519 | AVAILABLE
-- Quentin Johnston (WR, LAC, Active) | adds: 107457 | AVAILABLE
-- Joe Mixon (RB, SEA, Active) | adds: 104399 | AVAILABLE
-- Xavier Restrepo (WR, TEN, Active) | adds: 103102 | AVAILABLE
-- Detroit Lions (DEF, DET) | adds: 101727 | AVAILABLE
-- Caleb Douglas (WR, MIA, Active) | adds: 96136 | AVAILABLE
-- Keenan Allen (WR, SF, Active) | adds: 89796 | AVAILABLE
-- Spencer Rattler (QB, NO, Active) | adds: 86488 | AVAILABLE
-- Tommy Tremble (TE, CAR, Active) | adds: 79780 | AVAILABLE
-- Brenton Strange (TE, JAX, Active) | adds: 75321 | AVAILABLE
-- Pat Bryant (WR, DEN, Active) | adds: 73272 | rostered
-- Savion Williams (WR, GB, Active) | adds: 65954 | AVAILABLE
-- Kyle Pitts Sr. (TE, ATL, Active) | adds: 64029 | rostered
-- Matt Gay (K, LV, Active) | adds: 62165 | rostered
-- Tampa Bay Buccaneers (DEF, TB) | adds: 59645 | rostered
-- Rico Dowdle (RB, PIT, Active) | adds: 57865 | rostered
-- Tank Bigsby (RB, PHI, Active) | adds: 54964 | AVAILABLE
-- Jordan Addison (WR, MIN, Active) | adds: 54540 | AVAILABLE
-- Baltimore Ravens (DEF, BAL) | adds: 51924 | AVAILABLE
-- Khalil Shakir (WR, BUF, Active) | adds: 45342 | rostered
-- Jake Bates (K, DET, Active) | adds: 44984 | AVAILABLE
-- Khalil Herbert (RB, ATL, Active) | adds: 42021 | AVAILABLE
-- Tre Tucker (WR, LV, Active) | adds: 40920 | AVAILABLE
-- Audric Estime (RB, NO, Active) | adds: 38700 | AVAILABLE
-- Josh Williams (RB, TB, Active) | adds: 36657 | AVAILABLE
-- Zachariah Branch (WR, ATL, Active) | adds: 36368 | AVAILABLE
-- Chase McLaughlin (K, TB, Active) | adds: 36152 | AVAILABLE
-- New England Patriots (DEF, NE) | adds: 33005 | AVAILABLE
-- Brandon Aubrey (K, DAL, Active) | adds: 32858 | AVAILABLE
+- Brian Robinson Jr. (RB, ATL, Active) | adds: 991488 | AVAILABLE
+- Elic Ayomanor (WR, TEN, Active) | adds: 316864 | AVAILABLE
+- Isaac TeSlaa (WR, DET, Active) | adds: 274384 | AVAILABLE
+- Gunnar Helm (TE, TEN, Active) | adds: 237699 | AVAILABLE
+- Samaje Perine (RB, CIN, Active) | adds: 194224 | AVAILABLE
+- Emanuel Wilson (RB, SEA, Active) | adds: 178947 | rostered
+- New Orleans Saints (DEF, NO) | adds: 156645 | AVAILABLE
+- Sean Tucker (RB, TB, Active) | adds: 134307 | rostered
+- Justice Hill (RB, BAL, Active) | adds: 122157 | AVAILABLE
+- Jahan Dotson (WR, ATL, Active) | adds: 118857 | AVAILABLE
+- Charlie Smyth (K, NO, Active) | adds: 118712 | AVAILABLE
+- Fernando Mendoza (QB, LV, Active) | adds: 115752 | rostered
+- Quentin Johnston (WR, LAC, Active) | adds: 113498 | AVAILABLE
+- Joe Mixon (RB, SEA, Active) | adds: 104270 | AVAILABLE
+- Xavier Restrepo (WR, TEN, Active) | adds: 104254 | AVAILABLE
+- Keenan Allen (WR, SF, Active) | adds: 95672 | AVAILABLE
+- Caleb Douglas (WR, MIA, Active) | adds: 93072 | AVAILABLE
+- Detroit Lions (DEF, DET) | adds: 87417 | AVAILABLE
+- Spencer Rattler (QB, NO, Active) | adds: 78104 | AVAILABLE
+- Tommy Tremble (TE, CAR, Active) | adds: 72788 | AVAILABLE
+- Brenton Strange (TE, JAX, Active) | adds: 71442 | AVAILABLE
+- Savion Williams (WR, GB, Active) | adds: 70343 | AVAILABLE
+- Kyle Pitts Sr. (TE, ATL, Active) | adds: 68740 | rostered
+- Pat Bryant (WR, DEN, Active) | adds: 64248 | rostered
+- Rico Dowdle (RB, PIT, Active) | adds: 55915 | rostered
+- Tampa Bay Buccaneers (DEF, TB) | adds: 52910 | rostered
+- Matt Gay (K, LV, Active) | adds: 51680 | rostered
+- Jordan Addison (WR, MIN, Active) | adds: 49095 | AVAILABLE
+- Khalil Herbert (RB, ATL, Active) | adds: 45009 | AVAILABLE
+- Baltimore Ravens (DEF, BAL) | adds: 43719 | AVAILABLE
+- Khalil Shakir (WR, BUF, Active) | adds: 41733 | rostered
+- Zachariah Branch (WR, ATL, Active) | adds: 39944 | AVAILABLE
+- Tank Bigsby (RB, PHI, Active) | adds: 39151 | AVAILABLE
+- Tre Tucker (WR, LV, Active) | adds: 38826 | AVAILABLE
+- Jake Bates (K, DET, Active) | adds: 38464 | AVAILABLE
+- Josh Williams (RB, TB, Active) | adds: 37710 | AVAILABLE
+- Audric Estime (RB, NO, Active) | adds: 37269 | AVAILABLE
+- Chase McLaughlin (K, TB, Active) | adds: 32664 | AVAILABLE
+- Tyrone Tracy Jr. (RB, NYG, Active) | adds: 31394 | AVAILABLE
+- Calvin Ridley (WR, TEN, Active) | adds: 31292 | AVAILABLE
 
 ## All league rosters
 ### SenorAJBrown (roster 1)
