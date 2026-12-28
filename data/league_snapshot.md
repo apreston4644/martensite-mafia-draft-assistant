@@ -1,5 +1,5 @@
 # MartensiteMafia Sleeper league snapshot
-**Captured (UTC):** 2026-12-28T07:27:00+00:00
+**Captured (UTC):** 2026-12-28T09:57:53+00:00
 **NFL week:** 16 | **League:** Salary Cap League  (1313649591102500864)
 **Data:** Sleeper public read-only API; not live. Check capture time before advice.
 
@@ -136,46 +136,46 @@
 - Najee Harris (RB, FA, Active)
 
 ## Trending additions (48h)
-- Isaac TeSlaa (WR, DET, Active) | adds: 468944 | rostered
-- Brian Robinson Jr. (RB, ATL, Active) | adds: 380214 | AVAILABLE
-- Gunnar Helm (TE, TEN, Active) | adds: 193655 | AVAILABLE
-- Samaje Perine (RB, CIN, Active) | adds: 191228 | AVAILABLE
-- Elic Ayomanor (WR, TEN, Active) | adds: 149024 | AVAILABLE
-- Quentin Johnston (WR, LAC, Active) | adds: 117250 | AVAILABLE
-- Justice Hill (RB, BAL, Active) | adds: 115776 | AVAILABLE
-- Cade Klubnik (QB, NYJ, Active) | adds: 106812 | AVAILABLE
-- Keenan Allen (WR, SF, Active) | adds: 85376 | AVAILABLE
-- Spencer Rattler (QB, NO, Active) | adds: 83608 | AVAILABLE
-- Fernando Mendoza (QB, LV, Active) | adds: 71880 | rostered
-- Brenton Strange (TE, JAX, Active) | adds: 65034 | AVAILABLE
-- Xavier Restrepo (WR, TEN, Active) | adds: 64606 | AVAILABLE
-- Audric Estime (RB, NO, Active) | adds: 63786 | AVAILABLE
-- Detroit Lions (DEF, DET) | adds: 63657 | AVAILABLE
-- New Orleans Saints (DEF, NO) | adds: 61795 | AVAILABLE
-- Drew Allar (QB, PIT, Active) | adds: 60858 | AVAILABLE
-- Savion Williams (WR, GB, Active) | adds: 60711 | AVAILABLE
-- Caleb Douglas (WR, MIA, Active) | adds: 60272 | AVAILABLE
-- Sean Tucker (RB, TB, Active) | adds: 59454 | rostered
-- Kyle Pitts Sr. (TE, ATL, Active) | adds: 57757 | rostered
-- Malachi Fields (WR, NYG, Active) | adds: 54860 | AVAILABLE
-- Charlie Smyth (K, NO, Active) | adds: 52336 | AVAILABLE
-- Jahan Dotson (WR, ATL, Active) | adds: 46206 | AVAILABLE
-- Cleveland Browns (DEF, CLE) | adds: 45626 | rostered
-- Tommy Tremble (TE, CAR, Active) | adds: 45568 | AVAILABLE
-- Tyrone Tracy Jr. (RB, NYG, Active) | adds: 36932 | AVAILABLE
-- Calvin Ridley (WR, TEN, Active) | adds: 35956 | AVAILABLE
-- Jacory Croskey-Merritt (RB, WAS, Active) | adds: 35712 | AVAILABLE
-- Zachariah Branch (WR, ATL, Active) | adds: 32640 | AVAILABLE
-- Darnell Washington (TE, PIT, Active) | adds: 32170 | AVAILABLE
-- Demarcus Robinson (WR, SF, Active) | adds: 31470 | AVAILABLE
-- Rico Dowdle (RB, PIT, Active) | adds: 31015 | rostered
-- Josh Williams (RB, TB, Active) | adds: 30816 | AVAILABLE
-- Khalil Herbert (RB, ATL, Active) | adds: 30294 | AVAILABLE
-- Jacksonville Jaguars (DEF, JAX) | adds: 26526 | AVAILABLE
-- Pat Bryant (WR, DEN, Active) | adds: 25936 | rostered
-- Emanuel Wilson (RB, SEA, Active) | adds: 25443 | rostered
-- Tank Bigsby (RB, PHI, Active) | adds: 25389 | AVAILABLE
-- Tay Martin (WR, DET, Active) | adds: 23432 | AVAILABLE
+- Isaac TeSlaa (WR, DET, Active) | adds: 469264 | rostered
+- Brian Robinson Jr. (RB, ATL, Active) | adds: 366156 | AVAILABLE
+- Samaje Perine (RB, CIN, Active) | adds: 191264 | AVAILABLE
+- Gunnar Helm (TE, TEN, Active) | adds: 190694 | AVAILABLE
+- Elic Ayomanor (WR, TEN, Active) | adds: 144656 | AVAILABLE
+- Justice Hill (RB, BAL, Active) | adds: 116307 | AVAILABLE
+- Quentin Johnston (WR, LAC, Active) | adds: 115521 | AVAILABLE
+- Cade Klubnik (QB, NYJ, Active) | adds: 111636 | AVAILABLE
+- Spencer Rattler (QB, NO, Active) | adds: 84600 | AVAILABLE
+- Keenan Allen (WR, SF, Active) | adds: 83272 | AVAILABLE
+- Fernando Mendoza (QB, LV, Active) | adds: 70560 | rostered
+- Audric Estime (RB, NO, Active) | adds: 65508 | AVAILABLE
+- Brenton Strange (TE, JAX, Active) | adds: 64773 | AVAILABLE
+- Xavier Restrepo (WR, TEN, Active) | adds: 63042 | AVAILABLE
+- Detroit Lions (DEF, DET) | adds: 62874 | AVAILABLE
+- Drew Allar (QB, PIT, Active) | adds: 62505 | AVAILABLE
+- Savion Williams (WR, GB, Active) | adds: 60494 | AVAILABLE
+- New Orleans Saints (DEF, NO) | adds: 60245 | AVAILABLE
+- Caleb Douglas (WR, MIA, Active) | adds: 59968 | AVAILABLE
+- Sean Tucker (RB, TB, Active) | adds: 57924 | rostered
+- Kyle Pitts Sr. (TE, ATL, Active) | adds: 57050 | rostered
+- Malachi Fields (WR, NYG, Active) | adds: 55385 | AVAILABLE
+- Charlie Smyth (K, NO, Active) | adds: 51272 | AVAILABLE
+- Cleveland Browns (DEF, CLE) | adds: 46431 | rostered
+- Tommy Tremble (TE, CAR, Active) | adds: 44620 | AVAILABLE
+- Jahan Dotson (WR, ATL, Active) | adds: 44418 | AVAILABLE
+- Tyrone Tracy Jr. (RB, NYG, Active) | adds: 36996 | AVAILABLE
+- Jacory Croskey-Merritt (RB, WAS, Active) | adds: 36045 | AVAILABLE
+- Calvin Ridley (WR, TEN, Active) | adds: 35544 | AVAILABLE
+- Darnell Washington (TE, PIT, Active) | adds: 32165 | AVAILABLE
+- Zachariah Branch (WR, ATL, Active) | adds: 31424 | AVAILABLE
+- Demarcus Robinson (WR, SF, Active) | adds: 30786 | AVAILABLE
+- Rico Dowdle (RB, PIT, Active) | adds: 30495 | rostered
+- Josh Williams (RB, TB, Active) | adds: 30123 | AVAILABLE
+- Khalil Herbert (RB, ATL, Active) | adds: 29214 | AVAILABLE
+- Jacksonville Jaguars (DEF, JAX) | adds: 26460 | AVAILABLE
+- Pat Bryant (WR, DEN, Active) | adds: 25648 | rostered
+- Tank Bigsby (RB, PHI, Active) | adds: 25564 | AVAILABLE
+- Emanuel Wilson (RB, SEA, Active) | adds: 25083 | rostered
+- Tay Martin (WR, DET, Active) | adds: 23704 | AVAILABLE
 
 ## All league rosters
 ### SenorAJBrown (roster 1)
