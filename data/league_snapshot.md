@@ -1,11 +1,11 @@
 # MartensiteMafia Sleeper league snapshot
-**Captured (UTC):** 2026-12-29T04:56:07+00:00
-**NFL week:** 16 | **League:** Salary Cap League  (1313649591102500864)
+**Captured (UTC):** 2026-12-29T09:45:01+00:00
+**NFL week:** 17 | **League:** Salary Cap League  (1313649591102500864)
 **Data:** Sleeper public read-only API; not live. Check capture time before advice.
 
 ## My current lineup
 ### MartensiteMafia (roster 5)
-- QB: Trevor Lawrence (QB, JAX, Active)
+- QB: Justin Herbert (QB, LAC, Active)
 - RB: Chuba Hubbard (RB, CAR, Active)
 - RB: Sean Tucker (RB, TB, Active)
 - WR: Amon-Ra St. Brown (WR, DET, Active)
@@ -14,7 +14,7 @@
 - FLEX: Ashton Jeanty (RB, LV, Active)
 - K: Ka'imi Fairbairn (K, HOU, Active)
 - DEF: Cleveland Browns (DEF, CLE)
-- Bench: Jayden Daniels (QB, WAS, Active), Bucky Irving (RB, TB, Out), Marvin Harrison Jr. (WR, HOU, Active), Isaac TeSlaa (WR, DET, Out), Harrison Wallace III (WR, ARI, Active), Justin Herbert (QB, LAC, Active), Jaylen Warren (RB, PIT, Active)
+- Bench: Jayden Daniels (QB, WAS, Active), Bucky Irving (RB, TB, Out), Marvin Harrison Jr. (WR, HOU, Active), Isaac TeSlaa (WR, DET, Out), Harrison Wallace III (WR, ARI, Active), Trevor Lawrence (QB, JAX, Active), Jaylen Warren (RB, PIT, Active)
 - Reserve: Michael Wilson (WR, ARI, IR), Mike Evans (WR, SF, Out)
 - Taxi: none
 
@@ -136,46 +136,46 @@
 - Devin Neal (RB, WAS, Active)
 
 ## Trending additions (48h)
-- Isaac TeSlaa (WR, DET, Out) | adds: 409528 | rostered
-- Cade Klubnik (QB, NYJ, Active) | adds: 229068 | AVAILABLE
-- Spencer Rattler (QB, NO, Active) | adds: 121024 | AVAILABLE
-- Audric Estime (RB, NO, Active) | adds: 120600 | AVAILABLE
-- Justice Hill (RB, BAL, Active) | adds: 117081 | AVAILABLE
-- Drew Allar (QB, PIT, Active) | adds: 108576 | AVAILABLE
-- Brian Robinson Jr. (RB, ATL, Active) | adds: 98394 | AVAILABLE
-- Savion Williams (WR, GB, Active) | adds: 94234 | AVAILABLE
-- Gunnar Helm (TE, TEN, Active) | adds: 74228 | AVAILABLE
-- Malachi Fields (WR, NYG, Active) | adds: 72740 | AVAILABLE
-- Quentin Johnston (WR, LAC, Active) | adds: 72023 | AVAILABLE
-- Cleveland Browns (DEF, CLE) | adds: 71379 | rostered
-- Samaje Perine (RB, CIN, Questionable) | adds: 67716 | AVAILABLE
-- Caleb Douglas (WR, MIA, Active) | adds: 60736 | AVAILABLE
-- Elic Ayomanor (WR, TEN, Active) | adds: 55644 | AVAILABLE
-- Las Vegas Raiders (DEF, LV) | adds: 53670 | AVAILABLE
-- Fernando Mendoza (QB, LV, Active) | adds: 53568 | rostered
-- Keenan Allen (WR, SF, Active) | adds: 45276 | AVAILABLE
-- Detroit Lions (DEF, DET) | adds: 43740 | AVAILABLE
-- Brenton Strange (TE, JAX, Active) | adds: 38646 | AVAILABLE
-- Jacory Croskey-Merritt (RB, WAS, Active) | adds: 38070 | AVAILABLE
-- Sione Vaki (RB, DET, Active) | adds: 34468 | rostered
-- Tyrone Tracy Jr. (RB, NYG, Active) | adds: 34388 | AVAILABLE
-- Tay Martin (WR, DET, Active) | adds: 32152 | AVAILABLE
-- Khalil Shakir (WR, BUF, Active) | adds: 31167 | rostered
-- Xavier Restrepo (WR, TEN, Active) | adds: 30032 | AVAILABLE
-- Emanuel Wilson (RB, SEA, Active) | adds: 28422 | rostered
-- Jacksonville Jaguars (DEF, JAX) | adds: 28224 | AVAILABLE
-- San Francisco 49ers (DEF, SF) | adds: 27993 | rostered
-- New Orleans Saints (DEF, NO) | adds: 27945 | AVAILABLE
-- Sean Tucker (RB, TB, Active) | adds: 27684 | rostered
-- Pat Bryant (WR, DEN, Active) | adds: 27656 | rostered
-- Tank Bigsby (RB, PHI, Active) | adds: 27461 | AVAILABLE
-- Ryan Flournoy (WR, DAL, Active) | adds: 26688 | AVAILABLE
-- Calvin Ridley (WR, TEN, Active) | adds: 25716 | AVAILABLE
-- Jeremiyah Love (RB, ARI, Active) | adds: 25245 | rostered
-- Kyle Pitts Sr. (TE, ATL, Active) | adds: 24374 | rostered
-- Antonio Williams (WR, WAS, Active) | adds: 23516 | AVAILABLE
-- Demarcus Robinson (WR, SF, Active) | adds: 23166 | AVAILABLE
-- Buffalo Bills (DEF, BUF) | adds: 22025 | rostered
+- Isaac TeSlaa (WR, DET, Out) | adds: 394968 | rostered
+- Cade Klubnik (QB, NYJ, Active) | adds: 261000 | AVAILABLE
+- Audric Estime (RB, NO, Active) | adds: 167760 | AVAILABLE
+- Spencer Rattler (QB, NO, Active) | adds: 155016 | AVAILABLE
+- Justice Hill (RB, BAL, Active) | adds: 132498 | AVAILABLE
+- Drew Allar (QB, PIT, Active) | adds: 127251 | AVAILABLE
+- Savion Williams (WR, GB, Active) | adds: 120820 | AVAILABLE
+- Cleveland Browns (DEF, CLE) | adds: 100898 | rostered
+- Brian Robinson Jr. (RB, ATL, Active) | adds: 86298 | AVAILABLE
+- Las Vegas Raiders (DEF, LV) | adds: 81366 | AVAILABLE
+- Malachi Fields (WR, NYG, Active) | adds: 72230 | AVAILABLE
+- Quentin Johnston (WR, LAC, Active) | adds: 71141 | AVAILABLE
+- Caleb Douglas (WR, MIA, Active) | adds: 70272 | AVAILABLE
+- Samaje Perine (RB, CIN, Questionable) | adds: 69632 | AVAILABLE
+- Gunnar Helm (TE, TEN, Active) | adds: 66577 | AVAILABLE
+- Fernando Mendoza (QB, LV, Active) | adds: 63312 | rostered
+- Elic Ayomanor (WR, TEN, Active) | adds: 49692 | AVAILABLE
+- Sione Vaki (RB, DET, Active) | adds: 46312 | rostered
+- Keenan Allen (WR, SF, Active) | adds: 43428 | AVAILABLE
+- Jacory Croskey-Merritt (RB, WAS, Active) | adds: 42453 | AVAILABLE
+- Brenton Strange (TE, JAX, Active) | adds: 41535 | AVAILABLE
+- Detroit Lions (DEF, DET) | adds: 41256 | AVAILABLE
+- San Francisco 49ers (DEF, SF) | adds: 40299 | rostered
+- Khalil Shakir (WR, BUF, Active) | adds: 39186 | rostered
+- Konata Mumpfield (WR, LAR, Active) | adds: 38259 | AVAILABLE
+- Tyrone Tracy Jr. (RB, NYG, Active) | adds: 36660 | AVAILABLE
+- Jacksonville Jaguars (DEF, JAX) | adds: 35748 | AVAILABLE
+- Buffalo Bills (DEF, BUF) | adds: 35463 | rostered
+- Ryan Flournoy (WR, DAL, Active) | adds: 35328 | AVAILABLE
+- Emanuel Wilson (RB, SEA, Active) | adds: 34695 | rostered
+- Antonio Williams (WR, WAS, Active) | adds: 32523 | AVAILABLE
+- Pat Bryant (WR, DEN, Active) | adds: 31992 | rostered
+- Tay Martin (WR, DET, Active) | adds: 31392 | AVAILABLE
+- Tank Bigsby (RB, PHI, Active) | adds: 30611 | AVAILABLE
+- Jeremiyah Love (RB, ARI, Active) | adds: 29820 | rostered
+- Sean Tucker (RB, TB, Active) | adds: 28413 | rostered
+- Xavier Restrepo (WR, TEN, Active) | adds: 27290 | AVAILABLE
+- Calvin Ridley (WR, TEN, Active) | adds: 26396 | AVAILABLE
+- New Orleans Saints (DEF, NO) | adds: 26205 | AVAILABLE
+- Demarcus Robinson (WR, SF, Active) | adds: 24834 | AVAILABLE
 
 ## All league rosters
 ### SenorAJBrown (roster 1)
@@ -236,15 +236,15 @@
 
 ### The Narrator (roster 6)
 - QB: Brock Purdy (QB, SF, Active)
-- RB: Zach Charbonnet (RB, SEA, Out)
-- RB: Jahmyr Gibbs (RB, DET, Active)
+- RB: Christian McCaffrey (RB, SF, Active)
+- RB: Jahmyr Gibbs (RB, DET, Questionable)
 - WR: Zay Flowers (WR, BAL, Active)
 - WR: Matthew Golden (WR, GB, Active)
 - TE: Kyle Pitts Sr. (TE, ATL, Active)
 - FLEX: Christian Watson (WR, GB, Active)
 - K: Will Reichard (K, MIN, Active)
 - DEF: Minnesota Vikings (DEF, MIN)
-- Bench: Colston Loveland (TE, CHI, Active), Fernando Mendoza (QB, LV, Active), Jordyn Tyson (WR, NO, Active), Christian McCaffrey (RB, SF, Active), Rhamondre Stevenson (RB, NE, Active), Isiah Pacheco (RB, DET, Out), Denver Broncos (DEF, DEN)
+- Bench: Colston Loveland (TE, CHI, Active), Fernando Mendoza (QB, LV, Active), Jordyn Tyson (WR, NO, Active), Rhamondre Stevenson (RB, NE, Active), Isiah Pacheco (RB, DET, Out), Zach Charbonnet (RB, SEA, Out), Denver Broncos (DEF, DEN)
 - Reserve: Drake Maye (QB, NE, Out), TreVeyon Henderson (RB, NE, IR), De'Von Achane (RB, MIA, IR)
 - Taxi: none
 
